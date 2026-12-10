@@ -12,23 +12,30 @@ REIWA = [
         "motif": "Grasshopper and artificial intelligence",
         "device": "Hiden Zero-One Driver and Progrise Keys",
         "synopsis": [
-            "Aruto Hiden, a failing comedian, inherits the Hiden Intelligence company, which makes humanoid AI robots called Humagears. When the terrorist group MetsubouJinrai.net hacks Humagears into monsters, Aruto becomes Kamen Rider Zero-One with the help of his Humagear secretary, Is.",
+            "Aruto Hiden is a struggling comedian who inherits Hiden Intelligence, the company his grandfather founded. The company makes Humagears, humanoid AI robots that work as teachers, doctors, and receptionists. On his first day as president, the terrorist group MetsubouJinrai.net hacks Humagears and turns them into monsters, and Aruto becomes Kamen Rider Zero-One with help from his Humagear secretary, Is.",
+            "Aruto is not the only one fighting. A.I.M.S., a government unit that hunts rogue AI, sends Isamu Fuwa, who hates all Humagears, and Yua Yaiba, who has orders she keeps to herself. Later, Gai Amatsu of the rival company ZAIA tries to take Hiden Intelligence for himself. Through it all, Aruto keeps insisting that humans and Humagears can live together.",
         ],
         "production": [
-            "Zero-One opened the Reiwa era and brought back the grasshopper motif of the original Rider. Production was paused in 2020 because of the COVID-19 pandemic, and the series was shortened to 45 episodes.",
+            "Zero-One opened the Reiwa era and brought back the grasshopper motif of the original Rider. Japan's COVID-19 state of emergency stopped filming in April 2020 after episode 39 had wrapped, and shooting started again under new safety rules after the emergency ended in late May. The series ran 45 episodes.",
+            "The gimmick is the <strong>Progrise Keys</strong>, key-shaped items holding data from animals. Aruto presses a key's button, scans it on his belt, then opens it and slots it in, and each key gives Zero-One a different animal-based form.",
         ],
-        "background": [
-            "The series asks whether AI can have a heart and what humans and machines owe each other, themes that feel even more relevant today.",
+        "legacy": [
+            "The series asks whether an AI can have a heart and what humans and machines owe each other. In 2021, Shout! Factory released Zero-One on Blu-ray in North America, the first Kamen Rider series to get that kind of release there.",
+            "Its film, <em>REAL×TIME</em>, was meant to open in July 2020 but was pushed to December 18 because of the pandemic. A spin-off film starring Vulcan and Valkyrie followed in 2021.",
+        ],
+        "films": [
+            ("Kamen Rider Zero-One the Movie: REAL×TIME", "2020", "delayed from July to December by the pandemic"),
+            ("Zero-One Others: Kamen Rider Vulcan & Valkyrie", "2021", "a spin-off film about Fuwa and Yua"),
         ],
         "riders": [
             {"name": "Kamen Rider Zero-One", "user": "Aruto Hiden", "actor": "Fumiya Takahashi", "role": "Main Rider",
-             "desc": "A young company president who dreams of a world where humans and Humagears laugh together."},
+             "desc": "A young company president who dreams of a world where humans and Humagears laugh together. He still tells terrible jokes, and Is patiently explains every one of them."},
             {"name": "Is", "user": "Is", "actor": "Noa Tsurushima", "role": "Hero ally",
-             "desc": "Aruto's loyal Humagear secretary."},
+             "desc": "Aruto's Humagear secretary, who stays at his side through every fight. Her growth from helpful assistant to a person with her own feelings is at the center of the story."},
             {"name": "Kamen Rider Vulcan", "user": "Isamu Fuwa", "actor": "Ryutaro Okada", "role": "Secondary Rider",
-             "desc": "A soldier who hates Humagears."},
+             "desc": "A blunt A.I.M.S. captain who hates Humagears. He is known for forcing open a locked Progrise Key with his bare hands."},
             {"name": "Kamen Rider Valkyrie", "user": "Yua Yaiba", "actor": "Hiroe Igeta", "role": "Secondary Rider",
-             "desc": "A cool-headed agent with secret orders."},
+             "desc": "A cool-headed A.I.M.S. technical officer with secret orders. She slowly sides with Aruto and Fuwa."},
         ],
     },
     {
@@ -44,21 +51,30 @@ REIWA = [
         "motif": "Books and swords",
         "device": "Seiken Swordriver and Wonder Ride Books",
         "synopsis": [
-            "Touma Kamiyama, a novelist and bookstore owner, becomes Kamen Rider Saber, one of the swordsmen of the Sword of Logos, who protect the world from the Megid, monsters who want to steal a powerful book.",
+            "Touma Kamiyama is a novelist who runs a small bookstore. When monsters called Megid pull part of his city into a strange world, he draws a holy sword and becomes Kamen Rider Saber. He learns he is one of the swordsmen of the Sword of Logos, an old order that protects the world's books.",
+            "The Megid want the Almighty Book, which can rewrite the world. Touma fights alongside other swordsmen, including the loyal Rintaro and his childhood friend Kento, while his editor Mei Sudo gets dragged along. As the story goes on, Touma also tries to remember a promise he made to a girl named Luna when they were children.",
         ],
         "production": [
-            "Saber was filmed during the COVID-19 pandemic under strict safety rules. Its 2021 run overlapped with the 50th anniversary of the franchise.",
+            "Saber was filmed during the COVID-19 pandemic under strict safety rules. Its run overlapped with the franchise's 50th anniversary in 2021.",
+            "The gimmick is the <strong>Wonder Ride Books</strong>, small books based on fairy tales, animals, and legends. The swordsmen load them into their sword belts to transform, and they can share books with each other.",
         ],
-        "background": [
+        "legacy": [
             "Saber has one of the largest Rider casts in the franchise, with many swordsmen.",
+            "The crossover film <em>Saber + Zenkaiger: Superhero Senki</em> marked both the 50th anniversary of Kamen Rider and the 45th of Super Sentai.",
+        ],
+        "films": [
+            ("Kamen Rider Saber: The Phoenix Swordsman and the Book of Ruin", "2020", "a short film released together with Zero-One's REAL×TIME"),
+            ("Saber + Zenkaiger: Superhero Senki", "2021", "a crossover for the Kamen Rider and Super Sentai anniversaries"),
         ],
         "riders": [
             {"name": "Kamen Rider Saber", "user": "Touma Kamiyama", "actor": "Shuichiro Naito", "role": "Main Rider",
-             "desc": "A writer who wants to protect the world's stories."},
+             "desc": "A novelist who wants to protect the world's stories. He fights with the fire sword Kaenken Rekka."},
             {"name": "Kamen Rider Blades", "user": "Rintaro Shindo", "actor": "Takaya Yamaguchi", "role": "Secondary Rider",
-             "desc": "A loyal, earnest swordsman."},
+             "desc": "A loyal, earnest swordsman of water who follows the rules of his order. He becomes one of Touma's closest friends."},
             {"name": "Kamen Rider Espada", "user": "Kento Fukamachi", "actor": "Ryo Aoki", "role": "Secondary Rider",
-             "desc": "Touma's childhood friend."},
+             "desc": "Touma's childhood friend, a swordsman of lightning. He leaves the order and returns with plans of his own."},
+            {"name": "Kamen Rider Buster", "user": "Ryo Ogami", "actor": "Yuki Ikushima", "role": "Secondary Rider",
+             "desc": "A veteran swordsman of earth who swings a huge sword. He is also a father raising a young son."},
         ],
     },
     {
@@ -74,23 +90,33 @@ REIWA = [
         "motif": "Demons, contracts, and dinosaurs",
         "device": "Revice Driver and Vistamps",
         "synopsis": [
-            "Ikki Igarashi, the oldest son of a family that runs a bathhouse, makes a contract with Vice, a demon who lives inside him. Together they become Kamen Riders Revi and Vice to protect his family from Deadman, a cult that uses demons.",
+            "Ikki Igarashi is the oldest son of a family that runs a public bathhouse, and he will do anything for them. When a cult called Deadman attacks, he makes a contract with Vice, a demon that lives inside him. Together they become two Riders at once, Revi and Vice.",
+            "Ikki's younger brother Daiji joins Fenix, a government group fighting Deadman, and his sister Sakura has her own secrets. All three siblings eventually become Riders. Through it all, Vice keeps pushing to take over Ikki's body, and the family slowly learns the truth behind Deadman.",
         ],
         "production": [
-            "Revice was the franchise's 50th anniversary series. Its main Rider is two characters at once: Ikki as Revi and Vice as his demon partner.",
+            "Revice was the franchise's 50th anniversary series. Its main Rider is two characters at once: Ikki as Revi and his demon partner Vice, who appears beside him in a separate suit.",
+            "The gimmick is the <strong>Vistamps</strong>, stamp-shaped items holding the genes of animals and dinosaurs. Ikki presses a Vistamp onto his belt like an office stamp to transform, and the family's Riders can trade Vistamps with each other.",
         ],
-        "background": [
+        "legacy": [
             "The series focuses on family, with all three Igarashi siblings becoming Riders.",
+            "After the series ended, the spin-off film <em>Revice Forward</em> centered on Daiji and on Hiromi Kadota, Kamen Rider Demons.",
+        ],
+        "films": [
+            ("Kamen Rider Revice: Battle Familia", "2022", "the summer film"),
+            ("Kamen Rider Geats × Revice: Movie Battle Royale", "2022", "a crossover with the next series"),
+            ("Revice Forward: Kamen Rider Live & Evil & Demons", "2023", "a spin-off film"),
         ],
         "riders": [
             {"name": "Kamen Rider Revi", "user": "Ikki Igarashi", "actor": "Kentaro Maeda", "role": "Main Rider",
-             "desc": "A family-loving son who protects his family."},
+             "desc": "A cheerful son who puts his family first. He fights side by side with his own inner demon."},
             {"name": "Kamen Rider Vice", "user": "Vice", "actor": "Subaru Kimura (voice)", "role": "Main Rider",
-             "desc": "Ikki's playful inner demon."},
+             "desc": "Ikki's playful inner demon, who jokes and talks to the audience. He fights with Ikki but has wishes of his own."},
             {"name": "Kamen Rider Live", "user": "Daiji Igarashi", "actor": "Wataru Hyuga", "role": "Secondary Rider",
-             "desc": "Ikki's serious younger brother."},
+             "desc": "Ikki's serious younger brother, who joins Fenix. He has a demon of his own named Kagero."},
             {"name": "Kamen Rider Jeanne", "user": "Sakura Igarashi", "actor": "Ayaka Imoto", "role": "Secondary Rider",
-             "desc": "The youngest sibling, a karate fighter."},
+             "desc": "The youngest sibling, a karate fighter. She learns to accept her own inner demon."},
+            {"name": "Kamen Rider Demons", "user": "Hiromi Kadota", "actor": "Junya Komatsu", "role": "Secondary Rider",
+             "desc": "A Fenix captain and Daiji's mentor. His Rider system is powerful but very hard on his body."},
         ],
     },
     {
@@ -106,23 +132,31 @@ REIWA = [
         "motif": "Foxes and survival games",
         "device": "Desire Driver and Raise Buckles",
         "synopsis": [
-            "Ordinary people are chosen to compete in the Desire Grand Prix, a hidden survival game where Riders protect the world from monsters called Jyamato. The winner can have any wish granted. Ace Ukiyo, the undefeated champion, fights as Kamen Rider Geats for a secret goal.",
+            "Ordinary people are secretly chosen to compete in the Desire Grand Prix, a survival game in which Riders protect towns from monsters called Jyamato. The winner can have any wish granted, and when a game ends, the damage is undone and ordinary people forget it happened. Ace Ukiyo, an unbeaten champion and a famous celebrity, fights as Kamen Rider Geats.",
+            "Ace keeps winning because he is searching for his long-lost mother. His rivals include Keiwa Sakurai, who wishes for world peace, and Neon Kurama, a sheltered influencer. As the seasons of the game go on, the players learn who is really running it, and why.",
         ],
         "production": [
-            "Yuya Takahashi returned as head writer after Ex-Aid and Zero-One. Each arc of the series is one Desire Grand Prix tournament, with new rules each time.",
+            "Yuya Takahashi returned as head writer after Ex-Aid and Zero-One. Each arc is one Desire Grand Prix tournament, with new rules each time.",
+            "The gimmick is the <strong>Raise Buckles</strong>. Players get random buckles, and each one adds armor to either the upper or the lower half of the body. Mixing them makes combinations, such as Magnum on top and Boost on the bottom.",
         ],
-        "background": [
-            "Geats is one of the best-received Reiwa series, praised for its game-show structure and twists.",
+        "legacy": [
+            "Geats appeared with the Revice cast in a crossover film before its own series began.",
+            "The cast returned for <em>Jyamato Awaking</em> in 2024, set after the series.",
+        ],
+        "films": [
+            ("Kamen Rider Geats × Revice: Movie Battle Royale", "2022", "a crossover that introduced Geats"),
+            ("Kamen Rider Geats: 4 Aces and the Black Fox", "2023", "four Aces from different worlds"),
+            ("Kamen Rider Geats: Jyamato Awaking", "2024", "a follow-up set after the series"),
         ],
         "riders": [
             {"name": "Kamen Rider Geats", "user": "Ace Ukiyo", "actor": "Hideyoshi Kan", "role": "Main Rider",
-             "desc": "A calm, confident champion with a hidden past."},
+             "desc": "A calm, confident champion who always seems one step ahead. He is fighting to find his mother."},
             {"name": "Kamen Rider Tycoon", "user": "Keiwa Sakurai", "actor": "Ruga Sato", "role": "Secondary Rider",
-             "desc": "A kind young man who hates fighting."},
+             "desc": "A kind young man who hates fighting but joins the game to wish for world peace."},
             {"name": "Kamen Rider Na-Go", "user": "Neon Kurama", "actor": "Yuna Hoshino", "role": "Secondary Rider",
-             "desc": "A sheltered influencer who wants to choose her own life."},
+             "desc": "A sheltered influencer from a rich family who wants to choose her own life."},
             {"name": "Kamen Rider Buffa", "user": "Michinaga Azuma", "actor": "Kazuto Mokudai", "role": "Secondary Rider",
-             "desc": "A Rider who hates other Riders."},
+             "desc": "A bitter player who wants to crush every other Rider. He becomes an uneasy ally."},
         ],
     },
     {
@@ -138,21 +172,27 @@ REIWA = [
         "motif": "Alchemy and trading cards",
         "device": "Gotcha Driver and Ride Chemy Cards",
         "synopsis": [
-            "Long ago, alchemists sealed 101 artificial creatures called Chemies into cards. When the cards are released, Hotaro Ichinose, a high school student, becomes Kamen Rider Gotchard and must recover all of them before they fall into the wrong hands.",
+            "Long ago, alchemists sealed 101 artificial creatures called Chemies into cards. When the cards are set loose, high school student Hotaro Ichinose becomes Kamen Rider Gotchard and sets out to collect all of them. Hotaro has been friends with a Chemy since he was a child.",
+            "He learns that his school hides a secret academy for alchemists, where he trains with the serious Rinne Kudo. Villains merge Chemies with people's negative feelings to create monsters called Malgam. Hotaro treats each Chemy as a friend and wants to protect both people and Chemies.",
         ],
         "production": [
-            "Yuko Hasegawa was head writer. The series used collectible cards as its main gimmick, with each Rider form combining two Chemies.",
+            "Yuko Hasegawa was head writer.",
+            "The gimmick is the <strong>Ride Chemy Cards</strong>. Each Chemy lives in a card, and Gotchard loads two at a time into his belt, so his form depends on which two Chemies he pairs.",
         ],
-        "background": [
+        "legacy": [
             "Gotchard has a bright, school-based setting, with friendship between humans and Chemies at its center.",
+            "Its film, <em>The Future Daybreak</em>, introduced a version of Hotaro from twenty years in the future, played by DAIGO.",
+        ],
+        "films": [
+            ("Kamen Rider Gotchard: The Future Daybreak", "2024", "Hotaro meets his future self, Gotchard Daybreak"),
         ],
         "riders": [
             {"name": "Kamen Rider Gotchard", "user": "Hotaro Ichinose", "actor": "Junsei Motojima", "role": "Main Rider",
-             "desc": "A cheerful student who befriends the Chemies."},
+             "desc": "A cheerful student who befriends every Chemy he finds. He wants to build a world where people and Chemies get along."},
             {"name": "Kamen Rider Majade", "user": "Rinne Kudo", "actor": "Nao Matsumoto", "role": "Secondary Rider",
-             "desc": "A serious alchemist student."},
-            {"name": "Kamen Rider Valvarad", "user": "Supana Kurogane", "actor": "", "role": "Secondary Rider",
-             "desc": "A powerful alchemist who joins the fight."},
+             "desc": "A serious, top-ranked alchemy student. She starts by scolding Hotaro and ends up as his partner."},
+            {"name": "Kamen Rider Valvarad", "user": "Supana Kurogane", "actor": "Yasunari Fujibayashi", "role": "Secondary Rider",
+             "desc": "An elite alchemist sent to watch over Hotaro. He is proud and stern but becomes a reliable ally."},
         ],
     },
     {
@@ -168,21 +208,28 @@ REIWA = [
         "motif": "Sweets and snacks",
         "device": "Gavv belt (stomach) and Gochizo",
         "synopsis": [
-            "Shoma is half human and half Granute, a race of monsters who hunt humans to turn them into ingredients for their snacks. He escapes to the human world and becomes Kamen Rider Gavv using the Gochizo, small snack creatures. He is taken in by Sachika, who runs a general store, and he fights his own family's business while trying to find a place in the human world.",
+            "Shoma is half human and half Granute, a race of monsters who hunt humans and turn them into ingredients for their snacks. His human mother helped him escape to the human world. There he becomes Kamen Rider Gavv, using small snack creatures called Gochizo.",
+            "Shoma is taken in by Sachika, who runs a general store. He fights the Granute business run by his own family, the Stomach family, while trying to find a place among humans. Freelance writer Hanto Karakida, who has his own reasons to hate the Granute, joins the fight.",
         ],
         "production": [
-            "Junko Kōmura was head writer, with Teruaki Sugihara as main director. Gavv was the first Rider to transform using sweets, and its cute snack theme hides a dark horror story.",
+            "Junko Kōmura was head writer, with Teruaki Sugihara as main director. Its cute snack theme hides a dark horror story.",
+            "The gimmick is the <strong>Gochizo</strong>, little creatures born when Shoma eats sweets. He feeds them into the mouth-shaped belt on his stomach to transform, and each snack, such as gummies or chips, gives a different form.",
         ],
-        "background": [
-            "The series ended in August 2025 with Shoma defeating his brother Lango, and the finale was popular with fans.",
+        "legacy": [
+            "The series ended in August 2025 with Shoma defeating his brother Lango.",
+            "A follow-up film, <em>Guilty Parfait</em>, came out in November 2025.",
+        ],
+        "films": [
+            ("Kamen Rider Gavv: Invaders of the House of Snacks", "2025", "the summer film"),
+            ("Kamen Rider Gavv: Guilty Parfait", "2025", "a follow-up film released in November"),
         ],
         "riders": [
             {"name": "Kamen Rider Gavv", "user": "Shoma Stomach", "actor": "Hidekazu Chinen", "role": "Main Rider",
-             "desc": "A half-Granute who loves snacks and protects humans."},
+             "desc": "A half-Granute who loves snacks and protects the humans who were kind to him."},
             {"name": "Kamen Rider Valen", "user": "Hanto Karakida", "actor": "Yusuke Hino", "role": "Secondary Rider",
-             "desc": "A freelance writer who investigates the Granute."},
+             "desc": "A freelance writer who investigates the Granute and becomes Shoma's partner."},
             {"name": "Kamen Rider Vram", "user": "Rakia Amarga", "actor": "Kohei Shoji", "role": "Secondary Rider",
-             "desc": "A Granute who becomes Shoma's ally."},
+             "desc": "A Granute who turns against his own people and becomes Shoma's ally."},
         ],
     },
     {
@@ -198,17 +245,23 @@ REIWA = [
         "motif": "Dreams and spies",
         "device": "ZEZTZ Driver (worn on the chest) and Capsems",
         "synopsis": [
-            "Baku Yorozu is an unlucky young man who dreams of becoming a secret agent. After he meets monsters called Nightmares, a mysterious commander named Zero recruits him into the secret organization CODE. Using the ZEZTZ Driver and capsules called Capsems, Baku becomes Kamen Rider ZEZTZ and fights Nightmares in both the dream world and the real world.",
+            "Baku Yorozu is an unlucky young man who dreams of becoming a secret agent. After he meets monsters called Nightmares, a mysterious commander named Zero recruits him into a secret organization called CODE.",
+            "Using the ZEZTZ Driver and capsules called Capsems, Baku becomes Kamen Rider ZEZTZ. He fights Nightmares both in the dream world and in the real world, and soon finds that other Riders have their own missions.",
         ],
         "production": [
-            "Yuya Takahashi wrote every episode, and Kazuya Kamihoriuchi was main director. ZEZTZ was the first Kamen Rider series to get a global simulcast, released at the same time in North America, the UK, Australia, and New Zealand. It was also the first series where the main Rider wears the Driver across the chest.",
+            "Yuya Takahashi wrote every episode, and Kazuya Kamihoriuchi was main director. ZEZTZ was the first Kamen Rider series to get a global simulcast, airing at the same time in North America, the UK, Australia, and New Zealand.",
+            "The gimmick is the <strong>Capsems</strong>, capsules that Baku loads into the ZEZTZ Driver. He was the first main Rider to wear his Driver across the chest instead of the waist.",
         ],
-        "background": [
-            "ZEZTZ was the last Rider series to air alongside a Super Sentai show. Its producers designed it with first-time international viewers in mind while borrowing from Heisei-era classics.",
+        "legacy": [
+            "ZEZTZ was the last Rider series to air alongside a Super Sentai show. Its producers designed it with first-time international viewers in mind.",
+            "Its summer film, <em>Farewell Mission</em>, was written by Takahashi and directed by Kamihoriuchi, and it gave the next hero, My-Th, his first appearance.",
+        ],
+        "films": [
+            ("Kamen Rider ZEZTZ: Farewell Mission", "2026", "Baku is framed for a bombing, and My-Th makes his debut"),
         ],
         "riders": [
             {"name": "Kamen Rider ZEZTZ", "user": "Baku Yorozu", "actor": "Ryutaro Imai", "role": "Main Rider",
-             "desc": "A dreamer who becomes a real secret agent."},
+             "desc": "A daydreamer who finally gets to be a real secret agent."},
             {"name": "Kamen Rider Nox", "user": "Nox (Kensei Odaka)", "actor": "Yuki Furukawa", "role": "Secondary Rider",
              "desc": "A mysterious former agent who also fights as Nox Knight."},
             {"name": "Kamen Rider Dawn", "user": "Sieg", "actor": "Kousei Amano", "role": "Secondary Rider",
@@ -226,22 +279,27 @@ REIWA = [
         "network": "TV Asahi",
         "writer": "Naruhisa Arakawa",
         "motif": "Mouse and the Chinese zodiac",
-        "device": "My-Th Driver (worn on the chest) and Rider Eggs",
+        "device": "My-Th Driver (worn on the chest) and Ride Eggs",
         "synopsis": [
             "Sora Otosumi, the butler of the Mizuki family, has fought monsters called the Inexplicables since childhood. He transforms into Kamen Rider My-Th to protect Yuna, the young lady of the family and his childhood friend.",
             "A century-old group of Riders called the Zodiac Alliance (Zyunishi Doumei) has awakened, led by a cat. Their Riders include the red cat Kamen Rider Maou and the black cat Kamen Rider Rido, who stand against My-Th.",
         ],
         "production": [
-            "My-Th is the 55th anniversary series of the franchise and the eighth Reiwa series. Head writer Naruhisa Arakawa previously led Kamen Rider Kuuga. My-Th is the first main Rider based on a mouse, and like ZEZTZ, he wears his belt on his chest, while the Zodiac Alliance Riders wear theirs on the waist.",
+            "My-Th is the 55th anniversary series of the franchise and the eighth Reiwa series. Head writer Naruhisa Arakawa previously led Kamen Rider Kuuga. My-Th is the first main Rider based on a mouse.",
+            "The gimmick is the <strong>Ride Eggs</strong>. Worn on the chest, the My-Th Driver turns Sora into My-Th when he inserts a Ride Egg. Worn on the waist with a separate buckle, the same Driver creates a different Rider.",
         ],
-        "background": [
-            "The series plays with the Chinese zodiac legend in which the rat tricks the cat. Here, the cat leads the zodiac and the mouse is the hero. My-Th first appeared in the film Kamen Rider ZEZTZ: Farewell Mission in July 2026.",
+        "legacy": [
+            "The series plays with the Chinese zodiac legend in which the rat tricks the cat. Here, the cat leads the zodiac and the mouse is the hero.",
+            "My-Th first appeared in the film <em>Kamen Rider ZEZTZ: Farewell Mission</em> in July 2026, two months before his own series began.",
+        ],
+        "films": [
+            ("Kamen Rider ZEZTZ: Farewell Mission", "2026", "My-Th's first appearance"),
         ],
         "riders": [
             {"name": "Kamen Rider My-Th", "user": "Sora Otosumi", "actor": "Ikuho Akiya", "role": "Main Rider",
-             "desc": "A skilled butler and experienced fighter who protects Yuna."},
+             "desc": "A skilled butler and experienced fighter who protects Yuna. He has been fighting the Inexplicables since he was a child."},
             {"name": "Yuna Mizuki", "user": "Yuna Mizuki", "actor": "Riko Horikawa", "role": "Hero ally",
-             "desc": "The young lady of the Mizuki family and Sora's childhood friend."},
+             "desc": "The young lady of the Mizuki family and Sora's childhood friend. Protecting her is the reason Sora fights."},
         ],
     },
 ]

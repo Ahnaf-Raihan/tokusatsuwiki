@@ -93,3 +93,5 @@ zeztz-kamen-rider-zeztz.jpg  |  https://www.kamen-rider-official.com/uploads/kam
 zeztz-kamen-rider-nox.jpg  |  https://www.tv-asahi.co.jp/zeztz/character/nox/img/img_main02.webp  |  https://www.tv-asahi.co.jp/zeztz/character/nox/
 zeztz-kamen-rider-dawn.jpg  |  https://www.tv-asahi.co.jp/zeztz/character/sieg/img/img_main02.webp  |  https://www.tv-asahi.co.jp/zeztz/character/sieg/
 my-th-kamen-rider-my-th.jpg  |  https://static.wikia.nocookie.net/kamenrider/images/7/7b/KRMT-My-Th.png  |  https://kamenrider.fandom.com/wiki/Kamen_Rider_My-Th_(Rider) (Kamen Rider Fandom wiki)
+saber-kamen-rider-buster.jpg  |  https://www.kamen-rider-official.com/uploads/kamen_rider_member/s3_list_image/357/bc78df1c-3a49-4ef8-8960-dae7a978aa1a.png  |  https://www.kamen-rider-official.com/zukan/kamen_rider_members/357
+revice-kamen-rider-demons.jpg  |  https://www.kamen-rider-official.com/uploads/kamen_rider_member/s3_list_image/392/10eaa198-1d2c-4c83-aac9-ef891488ccd0.png  |  https://www.kamen-rider-official.com/zukan/kamen_rider_members/392

@@ -17,7 +17,7 @@ SHOWA = [
         ],
         "production": [
             "In 1970, MBS asked Toei for a new show that would pull in viewers. Toei producer Toru Hirayama proposed a masked hero and brought in manga artist Shotaro Ishinomori to design him. Early concepts included a skull-faced hero called Skull Man before the design settled on a grasshopper, a creature tied to nature that fit the show's theme of a hero fighting for the natural world against a technology-driven enemy. Masaru Igami was the main writer.",
-            "During production, lead actor Hiroshi Fujioka was badly injured in a motorcycle accident on set. Rather than end the show, the staff introduced Hayato Ichimonji as Kamen Rider 2. Ichimonji's transformation was given a dramatic pose and the spoken cue \"Henshin!\", which became the franchise's most famous tradition. Fujioka later returned, and the two Riders appeared together as the \"Double Riders\".",
+            "During production, lead actor Hiroshi Fujioka was badly injured in a motorcycle accident on set. The staff kept the show going by introducing Hayato Ichimonji as Kamen Rider 2. Ichimonji's transformation was given a dramatic pose and the spoken cue \"Henshin!\". Calling out that word while posing has been part of the franchise ever since. Fujioka later returned, and the two Riders appeared together as the \"Double Riders\".",
             "The <strong>Typhoon belt</strong> was the show's big toy. Popy, a Bandai company, sold a light-up version that is commonly reported to have sold about 3.8 million units. The theme song, \"Let's Go!! Rider Kick,\" was composed by Shunsuke Kikuchi with lyrics by Ishinomori, and Fujioka sang the original version.",
         ],
         "legacy": [
@@ -60,7 +60,7 @@ SHOWA = [
             "The series' gimmick was mystery. Instead of showing all of V3's abilities at once, the show revealed his <strong>26 secret powers</strong> gradually, which gave each new episode a reason to watch for the next trick.",
         ],
         "legacy": [
-            "V3 is often remembered as one of the strongest Showa entries. Riderman, a Rider who starts on the wrong side and only partly matches the others, was an early version of the conflicted secondary Rider that later series made central.",
+            "V3 also introduced Riderman, who starts out working for the villains and has only part of a Rider's powers. Later series would often give their secondary Riders this kind of mixed loyalty.",
             "Shiro Kazami was reimagined in the film <em>Kamen Rider: The Next</em> (2007), a sequel to <em>The First</em> that borrows elements from V3. Kazuki Kato, who had played Kamen Rider Drake in <a href=\"kabuto.html\">Kabuto</a>, took the role.",
         ],
         "films": [
@@ -160,7 +160,7 @@ SHOWA = [
             "The series' upgrade gimmick is <strong>Charge Up</strong>. After surgery in episode 31, Stronger can power up into a stronger form, but he must use the extra power within a minute or he will explode.",
         ],
         "legacy": [
-            "Tackle is remembered as one of the first female hero partners in the franchise, and her sacrifice is one of the most emotional moments of the Showa era.",
+            "Tackle was one of the first women to fight beside a Kamen Rider as a hero, and she gives her life protecting Stronger.",
         ],
         "films": [
             ("Kamen Rider Stronger: The Movie", "1975", "a short theatrical film written by Masaru Igami"),
@@ -194,7 +194,7 @@ SHOWA = [
             "The new mentor, Genjiro Tani, was created because the actor who played the earlier mentor Tobei Tachibana declined to return.",
         ],
         "legacy": [
-            "Skyrider proved that the franchise could come back after a hiatus, a pattern that repeated with Black in 1987 and Kuuga in 2000.",
+            "Skyrider brought the franchise back to TV after a break, something that happened again with Black in 1987 and Kuuga in 2000.",
             "Genjiro Tani carried over into <a href=\"super-1.html\">Super-1</a>, linking the two series.",
         ],
         "films": [
@@ -202,7 +202,7 @@ SHOWA = [
         ],
         "riders": [
             {"name": "Skyrider", "user": "Hiroshi Tsukuba", "actor": "Hiroaki Murakami", "role": "Main Rider",
-             "desc": "The eighth Rider and the first who can truly fly, thanks to the Sailing Jump. Along the way he learns from all seven Riders who came before him."},
+             "desc": "The eighth Rider and the first who can actually fly, thanks to the Sailing Jump. Along the way he learns from all seven Riders who came before him."},
         ],
     },
     {
@@ -290,8 +290,8 @@ SHOWA = [
             "Shozo Uehara wrote the early episodes, and Noboru Sugimura took over as main writer from episode 13. The series' gimmick is the <strong>Kingstone</strong>, a power source built into Kotaro's body rather than a removable device.",
         ],
         "legacy": [
-            "Black is one of the most beloved Showa series. It was reimagined in 2022 as <em>Kamen Rider Black Sun</em>, a mature ten-episode streaming series directed by Kazuya Shiraishi.",
-            "Shadow Moon became one of the franchise's best-known rivals and returned to fight Kotaro again in <a href=\"black-rx.html\">Black RX</a>.",
+            "Black was reimagined in 2022 as <em>Kamen Rider Black Sun</em>, a mature ten-episode streaming series directed by Kazuya Shiraishi.",
+            "Shadow Moon returned to fight Kotaro again in <a href=\"black-rx.html\">Black RX</a>.",
         ],
         "films": [
             ("Kamen Rider Black: Hurry to Onigashima", "1988", "Kotaro rescues children kidnapped by Gorgom"),
@@ -324,7 +324,7 @@ SHOWA = [
             "RX's gimmick is <strong>form changes</strong>: in a fight he can switch between RX, the armored Robo Rider, and the liquid Bio Rider to match the enemy.",
         ],
         "legacy": [
-            "RX is famous among fans for how overpowered its hero is. After it ended, the franchise moved to films such as Shin Kamen Rider: Prologue (1992), Kamen Rider ZO (1993), and Kamen Rider J (1994) before returning to TV with Kuuga in 2000.",
+            "RX has a reputation among fans for how overpowered its hero is, since he gains new forms for almost every problem. After it ended, the franchise moved to films such as Shin Kamen Rider: Prologue (1992), Kamen Rider ZO (1993), and Kamen Rider J (1994) before returning to TV with Kuuga in 2000.",
             "RX's footage was used for Saban's <em>Masked Rider</em> (1995 to 1996) in the United States, which told a new story about an alien prince named Dex living with an American family.",
         ],
         "films": [

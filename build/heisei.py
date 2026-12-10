@@ -12,15 +12,15 @@ HEISEI = [
         "motif": "Stag beetle",
         "device": "Arcle (inside the body)",
         "synopsis": [
-            "Archaeologists in Nagano uncover an ancient tomb, and the excavation awakens the Gurongi, a race of ancient beings who begin killing people as part of a ritual game. Yusuke Godai, a cheerful wanderer, puts on a belt found in the tomb, the Arcle, and it fuses with his body, allowing him to become the ancient warrior Kuuga.",
-            "Working alongside police detective Kaoru Ichijo, Yusuke fights the Gurongi to protect everyone's smiles, even though every battle takes a toll on him.",
+            "Archaeologists in Nagano uncover an ancient tomb, and the excavation awakens the Gurongi, a race of ancient beings who begin killing people as part of a ritual game. Yusuke Godai, a cheerful wanderer, puts on a belt found in the tomb, the Arcle, and it fuses with his body, allowing him to become the ancient warrior Kuuga. An earlier Kuuga sealed the Gurongi away long ago. Yusuke has just come back from traveling the world, and his business card calls him a man of 2,000 skills.",
+            "Working alongside police detective Kaoru Ichijo, Yusuke fights the Gurongi to protect everyone's smiles, even though every battle takes a toll on him. The Gurongi follow strict rules for each killing, so the police study those rules to predict the next attack. Yusuke's friend Sakurako Sawatari, a researcher, decodes the ancient writing from the tomb to learn how his powers work.",
         ],
         "production": [
             "Kuuga brought Kamen Rider back to weekly TV after more than ten years and moved it to TV Asahi. Producer Shigenori Takatera and head writer Naruhisa Arakawa built the show like a police procedural, with realistic investigations, forensic detail, and violence treated as something serious rather than fun.",
             "Kuuga's gimmick is <strong>color-coded forms</strong>: Mighty, Dragon, Pegasus, and Titan, each with different abilities and weapons. Form changes became a standard feature of nearly every series that followed.",
         ],
         "legacy": [
-            "Kuuga launched the Heisei era and proved the franchise could appeal to adults as well as children. Its head writer Arakawa returned 26 years later as the head writer of Kamen Rider My-Th.",
+            "Kuuga was the first series of the Heisei era. Its head writer Arakawa returned 26 years later as the head writer of Kamen Rider My-Th.",
             "A manga retelling written by Toshiki Inoue mixes in elements of Agito, and Titan Manga began publishing it in English in 2021. For the 25th anniversary in 2025, the \"Super Kuuga Exhibition\" toured Japan with Joe Odagiri as its audio guide.",
         ],
         "films": [
@@ -46,15 +46,15 @@ HEISEI = [
         "motif": "Awakening and evolution",
         "device": "Alter Ring (inside the body)",
         "synopsis": [
-            "A series of impossible murders begins, carried out by mysterious beings called the Lords. Their targets are people who have the potential to awaken as Agito, a being of light. Shouichi Tsugami, a young man with amnesia, has already awakened and fights the Lords as Kamen Rider Agito.",
-            "Two other heroes are drawn into the conflict: police officer Makoto Hikawa, who wears the G3 powered armor, and Ryo Ashihara, whose transformation into Gills is painful and unstable. The three slowly uncover the truth about the Agito power.",
+            "A series of impossible murders begins, carried out by mysterious beings called the Lords. Their targets are people who could awaken as Agito, a being of light. Shouichi Tsugami has already awakened and fights the Lords as Kamen Rider Agito, though he has amnesia and no idea why he can transform. He lives with the family of university professor Yoshihiko Misugi and spends his days cooking and gardening.",
+            "Two other heroes are drawn into the conflict. Police officer Makoto Hikawa wears the G3 powered armor, built by the sharp-tongued engineer Sumiko Ozawa, and Ryo Ashihara's transformation into Gills is painful and unstable. The Lords answer to a godlike being who sees the people awakening as Agito as a threat, and the three heroes slowly uncover why.",
         ],
         "production": [
             "Agito was written by Toshiki Inoue and kept Kuuga's mature tone while introducing a three-Rider structure.",
             "The series' gimmick is <strong>three kinds of Rider</strong>, each with a completely different origin: Agito's power is mystical, G3 is a police-built armor suit, and Gills is a biological change in Ryo's body.",
         ],
         "legacy": [
-            "Agito showed that a Kamen Rider show could balance several heroes with separate stories. The idea of multiple Riders who do not fully trust each other became a defining feature of the Heisei shows.",
+            "Agito splits its story between three heroes who do not fully trust each other. Many later Heisei shows also gave their extra Riders separate goals.",
             "Its film, <em>Project G4</em>, was described as the first Heisei Rider film and was made for the franchise's 30th anniversary and Toei's 50th. It earned over one billion yen in Japan.",
         ],
         "films": [
@@ -82,8 +82,8 @@ HEISEI = [
         "motif": "Dragon and mirrors",
         "device": "Advent Deck and V-Buckle",
         "synopsis": [
-            "People are vanishing, pulled into the Mirror World by monsters that live inside reflections. Junior reporter Shinji Kido discovers a card deck that lets him enter the Mirror World and become Kamen Rider Ryuki.",
-            "He soon learns that there are thirteen Riders, and that they are meant to fight each other until only one is left, who will receive a single wish. Shinji refuses to play along and tries to stop the Rider War, while others fight for revenge, money, or to save someone they love.",
+            "People are vanishing, pulled into the Mirror World by monsters that live inside reflections. Junior reporter Shinji Kido discovers a card deck that lets him enter the Mirror World and become Kamen Rider Ryuki. Shinji works for ORE Journal, a small online news site. The card decks come from Shiro Kanzaki, a mysterious man who appears in mirrors.",
+            "He soon learns that there are thirteen Riders, and that they are meant to fight each other until only one is left, who will receive a single wish. Shinji refuses to play along and tries to stop the Rider War, while others fight for revenge, money, or to save someone they love. Every Rider has a contract with a Mirror Monster and has to keep feeding it, or the monster will eat the Rider instead. Kanzaki runs the war for his own reasons, which involve his sister Yui.",
         ],
         "production": [
             "Ryuki was written mainly by Yasuko Kobayashi. Its battle royale premise was controversial at the time, since it showed Riders fighting and killing each other.",
@@ -91,7 +91,7 @@ HEISEI = [
         ],
         "legacy": [
             "Ryuki was adapted for American TV as <em>Kamen Rider: Dragon Knight</em>, which won the 2010 Daytime Emmy Award for Outstanding Stunt Coordination.",
-            "Its idea of many Riders with conflicting goals influenced later series such as Gaim and Geats.",
+            "Later series such as Gaim and Geats also built their stories around many Riders with conflicting goals.",
         ],
         "films": [
             ("Kamen Rider Ryuki: Episode Final", "2002", "a film that shows an alternate ending after episode 46"),
@@ -118,15 +118,15 @@ HEISEI = [
         "motif": "Mobile phones and the Greek letter phi",
         "device": "Faiz Driver and Faiz Phone",
         "synopsis": [
-            "The Smart Brain corporation secretly controls the Orphnoch, humans who died and came back as monsters. Smart Brain built three Rider Gears to protect the Orphnoch king, but one of them, the Faiz Gear, falls into the hands of Mari Sonoda. A drifter named Takumi Inui ends up using it to become Kamen Rider Faiz.",
-            "The series follows Takumi and his companions, while also following Yuji Kiba, an Orphnoch who wants humans and Orphnoch to live in peace. It asks who the real monsters are.",
+            "The Smart Brain corporation secretly controls the Orphnoch, humans who died and came back as monsters. Smart Brain built three Rider Gears to protect the Orphnoch king, but one of them, the Faiz Gear, falls into the hands of Mari Sonoda. A drifter named Takumi Inui uses it to become Kamen Rider Faiz, and he and Mari end up living and working at a laundry run by the family of Keitaro Kikuchi. Smart Brain wants the Gear back and keeps sending Orphnoch after them.",
+            "The series also follows Yuji Kiba, who died in an accident and woke up as an Orphnoch. Smart Brain tries to recruit him, but he wants humans and Orphnoch to live in peace. Kiba and Takumi become friends as ordinary people without knowing each other's secrets, and the story keeps asking who the real monsters are.",
         ],
         "production": [
-            "Toshiki Inoue wrote the entire series. Its sharp suit design and techno-styled battles made it a fan favorite.",
-            "Faiz's gimmick is the <strong>Faiz Phone</strong>: the hero transforms by dialing the code 5-5-5 into a mobile phone and slotting it into his belt, a gimmick that made the toys very popular.",
+            "Toshiki Inoue wrote the entire series. Faiz's suit has glowing red lines, called the Photon Stream, that carry energy around his body.",
+            "Faiz's gimmick is the <strong>Faiz Phone</strong>: the hero transforms by dialing the code 5-5-5 into a mobile phone and slotting it into his belt.",
         ],
         "legacy": [
-            "Faiz is remembered for its morally gray story, in which many of the monsters are sympathetic and many of the humans are not.",
+            "Faiz tells a morally gray story, in which many of the monsters are sympathetic and many of the humans are not.",
             "It received a sequel film, <em>Kamen Rider 555 20th: Paradise Regained</em>, in 2024, with much of the original cast returning.",
         ],
         "films": [
@@ -153,15 +153,15 @@ HEISEI = [
         "motif": "Playing cards",
         "device": "Blay Buckle and Rouse Cards",
         "synopsis": [
-            "Ten thousand years ago, 53 immortal creatures called Undead fought a Battle Fight for control of the Earth. When the research group BOARD accidentally frees them, it creates Rider Systems that can seal the Undead into cards.",
-            "Kazuma Kenzaki becomes Kamen Rider Blade and must stop the Undead from winning a new Battle Fight, while learning the truth about his fellow Rider Hajime Aikawa.",
+            "Ten thousand years ago, 53 immortal creatures called Undead fought a Battle Fight for control of the Earth. The winner decides which species rules the planet, and humans won the last one. Each Undead matches a card in a deck, and a beaten Undead can be sealed into a blank card. When the research group BOARD accidentally frees them, it builds Rider Systems that use those cards.",
+            "Kazuma Kenzaki becomes Kamen Rider Blade and must stop the Undead from winning a new Battle Fight. He fights alongside Sakuya Tachibana, the first BOARD Rider, and researcher Shiori Hirose. He also has to learn the truth about Hajime Aikawa, a quiet Rider who keeps watch over Haruka and Amane Kurihara, a mother and daughter who lost Amane's father.",
         ],
         "production": [
-            "Blade's rough first half led to a writer change, with Sho Aikawa taking over from Shoji Imai partway through the series. The second half is widely considered much stronger and ends with one of the most famous finales in the franchise.",
+            "Blade's rough first half led to a writer change, with Sho Aikawa taking over from Shoji Imai partway through the series. The second half has a tighter story that ends with Kenzaki giving up his humanity to save a friend.",
             "The gimmick is the <strong>Rouse Cards</strong>, a deck themed on playing cards. Each sealed Undead becomes a card, and the Riders use the cards to power their attacks.",
         ],
         "legacy": [
-            "Blade's early episodes became a long-running fan meme because of muffled dialogue such as \"Ore no karada wa boroboro da\", but the series has since been reappraised as a classic.",
+            "Blade's early episodes became a long-running fan meme because of muffled dialogue such as \"Ore no karada wa boroboro da\".",
             "Kousei Amano, who played Garren, later returned to the franchise as Kamen Rider Dawn in ZEZTZ.",
         ],
         "films": [
@@ -191,8 +191,8 @@ HEISEI = [
         "motif": "Oni and music",
         "device": "Henshin Onsa (tuning fork)",
         "synopsis": [
-            "In the mountains of Japan, monsters called Makamou prey on people. They are hunted by the Oni, warriors who train their bodies and use music as a weapon to purify the monsters.",
-            "Teenager Asumu Adachi meets Hibiki, a laid-back veteran Oni, and begins to learn from him about what it means to be an adult.",
+            "In the mountains of Japan, monsters called Makamou prey on people. They are hunted by the Oni, warriors who train their bodies and use music as a weapon to purify the monsters. The Oni belong to a secret group called Takeshi, whose base is hidden behind Tachibana, a sweet shop in Shibamata, and they use small animal robots called Disk Animals to track the Makamou down.",
+            "Asumu Adachi is about to start high school and has no idea what he wants to do with his life. He meets Hibiki, a laid-back veteran Oni, and starts spending time around him and the other Oni. Watching Hibiki work, Asumu slowly figures out what kind of adult he wants to become.",
         ],
         "production": [
             "Hibiki is the most unusual series of the Heisei era. Its heroes are not called Kamen Riders in the story, and the show focused on training and everyday life rather than constant action.",
@@ -201,7 +201,7 @@ HEISEI = [
         ],
         "legacy": [
             "Hibiki is the best example of a Rider who does not use a transformation belt.",
-            "Its first half is still praised for its folklore atmosphere and its mentor relationship.",
+            "Its first half spends much of its time on folklore, training, and the bond between Hibiki and Asumu.",
         ],
         "films": [
             ("Kamen Rider Hibiki & The Seven Senki", "2005", "a historical story about the war between the Oni and the Makamou"),
@@ -228,16 +228,16 @@ HEISEI = [
         "motif": "Rhinoceros beetle",
         "device": "Kabuto Zecter",
         "synopsis": [
-            "Seven years ago, a meteorite struck Tokyo and brought the Worms, aliens who can copy humans perfectly. The secret group ZECT creates insect-themed Masked Rider Systems to fight them. Souji Tendou, an arrogant genius who has trained for this moment, takes the Kabuto Zecter and becomes Kamen Rider Kabuto.",
-            "He is joined by Arata Kagami, a ZECT recruit who eventually becomes Kamen Rider Gatack.",
+            "Seven years ago, a meteorite struck Tokyo and brought the Worms, aliens who can copy humans perfectly. The secret group ZECT creates insect-themed Masked Rider Systems to fight them. Souji Tendou, an arrogant genius who has trained for this moment, takes the Kabuto Zecter and becomes Kamen Rider Kabuto. When he is not fighting, he lives with his younger sister Juka and cooks excellent meals.",
+            "He is joined by Arata Kagami, a ZECT recruit who eventually becomes Kamen Rider Gatack. Kagami is honest and hot-headed, the opposite of Souji. Together they learn more about the Worms and about what ZECT is really hiding.",
         ],
         "production": [
             "Kabuto was the franchise's 35th anniversary series. The show used stylish effects to film its high-speed fights.",
             "Its gimmicks are the <strong>Zecters</strong>, insect-shaped devices that attach to each Rider's belt, plus two moves: <strong>Cast Off</strong>, where the Rider sheds heavy armor to reveal a faster form, and <strong>Clock Up</strong>, which lets Riders move at super speed.",
         ],
         "legacy": [
-            "Souji Tendou's catchphrase about walking the path of heaven is one of the most quoted lines in the franchise.",
-            "His confident personality made him one of the most iconic Heisei leads.",
+            "Souji often points to the sky and says he walks the path of heaven, and the line became his signature.",
+            "Its film, <em>God Speed Love</em>, was released in 2006 for the franchise's 35th anniversary.",
         ],
         "films": [
             ("Kamen Rider Kabuto: God Speed Love", "2006", "an alternate story where a meteor has dried up Earth's oceans"),
@@ -266,16 +266,16 @@ HEISEI = [
         "motif": "Trains and time travel",
         "device": "Den-O Belt and Rider Pass",
         "synopsis": [
-            "Beings called Imagin travel from the future and make contracts with humans so they can travel to the past and change history. Ryotaro Nogami, an extremely unlucky young man, becomes Kamen Rider Den-O and rides the time train DenLiner to stop them.",
-            "Ryotaro is possessed by friendly Imagin, starting with the hot-headed Momotaros, and each one gives Den-O a different form and personality.",
+            "Beings called Imagin travel from the future to change history. An Imagin takes a body from a person's imagination, then grants that person's wish, which opens a door to the past. Ryotaro Nogami, an extremely unlucky young man, becomes Kamen Rider Den-O and rides the time train DenLiner to stop them. He can do this because he is a Singularity Point, someone whose memories cannot be changed by time travel.",
+            "Ryotaro is possessed by friendly Imagin, starting with the hot-headed Momotaros, and each one gives Den-O a different form. Urataros, Kintaros, and Ryutaros join later, each with a very different personality. A fifth Imagin, Deneb, is the partner of Yuto Sakurai, who fights as Kamen Rider Zeronos.",
         ],
         "production": [
             "Den-O was written by Yasuko Kobayashi and leaned heavily into comedy, with the Imagin acting like a bickering found family. Its lighter tone surprised fans after several darker years.",
             "The gimmick is <strong>possession</strong>: Ryotaro swipes his Rider Pass over his belt, and whichever Imagin is inside him decides which form Den-O takes.",
         ],
         "legacy": [
-            "Den-O was a huge hit and kept returning in films for years after it ended, including the three-part <em>Cho-Den-O Trilogy</em> in 2010.",
-            "It also helped launch the career of lead actor Takeru Satoh, who later starred as Kenshin Himura in the live-action <em>Rurouni Kenshin</em> films.",
+            "Den-O kept returning in films for years after it ended, including the three-part <em>Cho-Den-O Trilogy</em> in 2010.",
+            "Lead actor Takeru Satoh later starred as Kenshin Himura in the live-action <em>Rurouni Kenshin</em> films.",
         ],
         "films": [
             ("Kamen Rider Den-O: I'm Born!", "2007", "the story of how Den-O, Zeronos, and the villain Gaoh began"),
@@ -303,8 +303,8 @@ HEISEI = [
         "motif": "Vampires, bats, and music",
         "device": "Kivat-bat the 3rd",
         "synopsis": [
-            "Wataru Kurenai is a shy violin maker who becomes Kamen Rider Kiva to fight the Fangires, a race of vampires who feed on human life energy.",
-            "The story moves back and forth between 2008 and 1986, following Wataru and his father Otoya, a womanizing violinist who fought the Fangires in the past.",
+            "Wataru Kurenai is a shy violin maker who barely leaves his house and avoids people. He becomes Kamen Rider Kiva with help from Kivat, a talking bat, to fight the Fangires, a race of vampires who feed on human life energy. Over the series he slowly opens up to the people around him.",
+            "The story moves back and forth between 2008 and 1986, following Wataru and his father Otoya, a womanizing violinist who fought the Fangires in the past. In 1986, Otoya meets Maya, a mysterious Fangire woman. Their relationship turns out to be the secret behind Wataru's own birth.",
         ],
         "production": [
             "Toshiki Inoue wrote the series, which uses two parallel timelines connected by music and family secrets.",
@@ -338,8 +338,8 @@ HEISEI = [
         "motif": "Cameras, barcodes, and past Riders",
         "device": "Decadriver and Rider Cards",
         "synopsis": [
-            "Tsukasa Kadoya is told that the worlds of the nine previous Heisei Riders are merging and will destroy each other.",
-            "As Kamen Rider Decade, a Rider who can turn into past Riders, he travels across these alternate worlds to find his purpose and stop the collapse.",
+            "Tsukasa Kadoya has lost his memories and lives at a photo studio run by Natsumi Hikari and her grandfather. He is told that the worlds of the nine previous Heisei Riders are merging and will destroy each other. Natsumi and her friends travel with him from world to world.",
+            "As Kamen Rider Decade, a Rider who can turn into past Riders, he travels across these alternate worlds to find his purpose and stop the collapse. In each world he takes on a new job, such as a police officer or a student, and helps that world's Rider. Along the way, a man named Narutaki keeps warning everyone that Decade is the destroyer of worlds.",
         ],
         "production": [
             "Decade was made for the tenth anniversary of the Heisei Riders. Its short 31-episode run let the next series, W, begin in September instead of January, a schedule the franchise still follows. Its cliffhanger ending pushed viewers to see a film, which frustrated many fans.",
@@ -347,7 +347,7 @@ HEISEI = [
         ],
         "legacy": [
             "Decade began the tradition of anniversary series that bring back past Riders, later continued by Zi-O.",
-            "Its ability to become other Riders also created a huge toy line built around older characters.",
+            "Tsukasa returned as Decade in later crossovers, including Zi-O ten years later.",
         ],
         "films": [
             ("Kamen Rider Decade: All Riders vs. Dai-Shocker", "2009", "a crossover with Showa and Heisei Riders that also introduced W"),
@@ -375,15 +375,15 @@ HEISEI = [
         "motif": "Detectives and USB memories",
         "device": "Double Driver and Gaia Memories",
         "synopsis": [
-            "In Futo, the windy city, criminals use USB-like Gaia Memories to turn into monsters called Dopants. Hard-boiled wannabe detective Shotaro Hidari and his mysterious partner Philip combine into one Rider, Kamen Rider W, to solve cases and stop the Dopants.",
-            "Their investigations lead them to the Sonozaki family, which secretly sells the Memories, and to Philip's own forgotten past.",
+            "In Futo, the windy city, criminals use USB-like Gaia Memories to turn into monsters called Dopants. Hard-boiled wannabe detective Shotaro Hidari and his mysterious partner Philip combine into one Rider, Kamen Rider W, to solve cases and stop the Dopants. Shotaro learned the job from his boss, Sokichi Narumi, who died on the night W was born, and Sokichi's daughter Akiko later arrives and takes over the agency.",
+            "Philip has no memory of his past, but he can search a vast mental library called the Gaia Library for facts about any case. Their investigations lead them to the Sonozaki family, which secretly sells the Memories. The closer they get, the more Philip learns about where he came from.",
         ],
         "production": [
             "W was the first series of the second phase of Heisei Riders and the first to premiere in September. It was written by Riku Sanjo, with Ryuta Tasaki as main director. Its two-episode case format made it easy for new viewers to follow.",
             "The gimmick is the <strong>Gaia Memories</strong>. Shotaro and Philip each supply a Memory to the Double Driver, and different pairs of Memories give W different forms.",
         ],
         "legacy": [
-            "W is one of the most popular series in the franchise.",
+            "Accel and Eternal later got their own stories in the spin-off <em>Kamen Rider W Returns</em>.",
             "Its story continued in the manga <em>Fuuto PI</em>, set after the series, which was adapted into an anime that aired from August to October 2022.",
         ],
         "films": [
@@ -412,15 +412,15 @@ HEISEI = [
         "motif": "Animals, medals, and desire",
         "device": "OOO Driver and Core Medals",
         "synopsis": [
-            "After 800 years, monsters called Greeed are awakened and begin creating Yummy from human desires.",
-            "Eiji Hino, a wanderer with nothing but a pair of underwear on a stick, is given a belt by the Greeed Ankh and becomes Kamen Rider OOO.",
+            "Eight hundred years ago, an ancient king sealed away monsters called Greeed, whose powers are stored in Core Medals. When they wake up, they begin creating monsters called Yummy from human desires. One of them, Ankh, wakes up as just a living arm, so he takes over the body of police detective Shingo Izumi, who is close to death.",
+            "Eiji Hino, a wanderer with nothing but a pair of underwear on a stick, is given a belt by Ankh and becomes Kamen Rider OOO. Eiji once failed to save a girl during a civil war abroad, and now he wants to help anyone he can reach. The Kougami Foundation, run by the eccentric Kousei Kougami, supports the fight while collecting medals of its own.",
         ],
         "production": [
             "Yasuko Kobayashi wrote the series, and its themes centered on desire and what people truly want.",
-            "The gimmick is the <strong>Core Medals</strong>. OOO combines three animal medals, one for the head, arms, and legs. The most famous combination is TaToBa (hawk, tiger, grasshopper).",
+            "The gimmick is the <strong>Core Medals</strong>. OOO combines three animal medals, one for the head, arms, and legs. The basic combination is TaToBa (hawk, tiger, grasshopper).",
         ],
         "legacy": [
-            "The partnership between Eiji and Ankh is one of the most beloved relationships in the franchise.",
+            "The story centers on the partnership between Eiji and Ankh, which the 10th anniversary film returned to.",
             "A 10th anniversary film, <em>Kamen Rider OOO 10th: Core Medal of Resurrection</em>, was released in March 2022.",
         ],
         "films": [
@@ -449,8 +449,8 @@ HEISEI = [
         "motif": "Space, rockets, and high school",
         "device": "Fourze Driver and Astro Switches",
         "synopsis": [
-            "At Amanogawa High School, students are being turned into monsters called Zodiarts.",
-            "Gentaro Kisaragi, a transfer student who wants to befriend everyone in the school, becomes Kamen Rider Fourze and forms the Kamen Rider Club with his classmates.",
+            "At Amanogawa High School, students are being turned into monsters called Zodiarts. Their power comes from Zodiarts Switches that someone is secretly handing out, and the school's staff seems to be hiding something.",
+            "Gentaro Kisaragi, a transfer student who wants to befriend everyone in the school, becomes Kamen Rider Fourze and forms the Kamen Rider Club with his classmates. His belt was built by the father of his classmate Kengo Utahoshi. The club meets at the Rabbit Hatch, a base on the Moon that they reach through a school locker.",
         ],
         "production": [
             "Fourze was the 40th anniversary series and was written by Kazuki Nakashima. It also marked 50 years of human spaceflight, and its school setting and friendship theme gave it a bright, energetic tone.",
@@ -482,8 +482,8 @@ HEISEI = [
         "motif": "Magic and gemstones",
         "device": "WizarDriver and Wizard Rings",
         "synopsis": [
-            "Monsters called Phantoms are born when people with magical potential, called Gates, fall into despair.",
-            "Haruto Soma survived such a ritual and gained the power to use magic. As Kamen Rider Wizard, he protects Gates and tries to be their last hope.",
+            "Monsters called Phantoms are born when people with magical potential, called Gates, fall into despair. Haruto Soma was one of many Gates caught in a ritual called the Sabbath, but he refused to give in and came out of it able to use magic.",
+            "As Kamen Rider Wizard, Haruto protects other Gates and tries to be their last hope. He lives at an antique shop called Omokageado with Koyomi, a girl who needs his magic to stay alive. His belt came from a mysterious White Wizard, whose goals stay unclear for much of the series.",
         ],
         "production": [
             "Wizard's four elemental forms were tied to gemstones, giving the suits a jewel-like design.",
@@ -516,15 +516,15 @@ HEISEI = [
         "motif": "Fruit and samurai",
         "device": "Sengoku Driver and Lockseeds",
         "synopsis": [
-            "In Zawame City, dance teams settle rivalries using Lockseeds, fruit-shaped locks that summon creatures from the strange Helheim Forest.",
-            "Kouta Kazuraba gets a Sengoku Driver and becomes Kamen Rider Gaim, but the city's controlling corporation, Yggdrasill, is hiding a terrible truth about Helheim.",
+            "In Zawame City, dance teams settle rivalries with Lockseeds, fruit-shaped locks that summon creatures from the strange Helheim Forest. Kouta Kazuraba, who used to dance with Team Gaim, gets a Sengoku Driver. With it, a Lockseed turns him into the armored Kamen Rider Gaim instead of summoning a monster.",
+            "The city's controlling corporation, Yggdrasill, is hiding a terrible truth about Helheim. The forest is spreading into the human world, and the Inves that eat its fruit grow stronger. Kouta's childhood friend Mitsuzane, who becomes Kamen Rider Ryugen, is pulled into Yggdrasill's plans.",
         ],
         "production": [
             "Gaim was written by Gen Urobuchi, known for the anime Puella Magi Madoka Magica. His darker, plot-driven style created a series with many Riders, shifting alliances, and serious stakes.",
             "The gimmick is the <strong>Lockseeds</strong>. Each Armored Rider locks a fruit-shaped padlock into the Sengoku Driver to gain fruit-themed samurai armor.",
         ],
         "legacy": [
-            "Gaim is remembered for having one of the largest casts of Riders in the franchise and for its morally complex characters.",
+            "Gaim has a large cast of Riders, and many of them change sides during the story.",
             "Its secondary Riders returned in the <em>Gaim Gaiden</em> spin-off films, starting with Zangetsu and Baron in 2015.",
         ],
         "films": [
@@ -553,15 +553,15 @@ HEISEI = [
         "motif": "Cars and police",
         "device": "Drive Driver (Mr. Belt) and Shift Cars",
         "synopsis": [
-            "Robots called Roidmudes cause a Global Freeze that slows down time for humans.",
-            "Police detective Shinnosuke Tomari, who lost his motivation after an accident, is recruited by a talking belt called Mr. Belt to become Kamen Rider Drive and investigate cases connected to the Roidmudes.",
+            "Robots called Roidmudes cause a Global Freeze that slows down time for humans, then go into hiding by copying human forms. Police detective Shinnosuke Tomari lost his motivation after an accident, and he is moved to a Special Investigations Unit that looks into strange cases.",
+            "A talking belt called Mr. Belt recruits Shinnosuke to become Kamen Rider Drive and investigate crimes connected to the Roidmudes. His partner, officer Kiriko Shijima, keeps him focused. Her brother Go later returns from America as Kamen Rider Mach.",
         ],
         "production": [
             "Riku Sanjo returned as head writer after W. Drive is the Rider who drives a car, the Tridoron, instead of riding a motorcycle.",
             "The gimmick is the <strong>Shift Cars</strong>, small cars that change Drive's form and weapons.",
         ],
         "legacy": [
-            "Drive is praised for its detective storytelling and for Chaser, a Roidmude who becomes a hero.",
+            "Drive mixes its fights with police cases, and Chaser, a Roidmude, slowly becomes a hero.",
             "Chaser and Mach each received their own <em>Drive Saga</em> spin-off film in 2016.",
         ],
         "films": [
@@ -590,8 +590,8 @@ HEISEI = [
         "motif": "Ghosts and historical figures",
         "device": "Ghost Driver and Eyecons",
         "synopsis": [
-            "Takeru Tenkuji is killed by monsters called Ganma and revived as a ghost with 99 days to live again.",
-            "As Kamen Rider Ghost, he collects 15 Eyecons tied to great historical figures, such as Musashi Miyamoto and Isaac Newton, to bring himself back to life.",
+            "Takeru Tenkuji grew up at Daitenku Temple, where his late father studied ghosts. Monsters called Ganma kill him, and he comes back as a ghost with 99 days to find a way to live again.",
+            "As Kamen Rider Ghost, he collects 15 Eyecons tied to great historical figures, such as Musashi Miyamoto and Isaac Newton, to bring himself back to life. His childhood friend Akari, a science student, builds tools that let people see the Ganma. The fight leads them to the Ganma's own world and to the reason the Ganma are invading.",
         ],
         "production": [
             "Takuro Fukuda wrote the series. Its spirit theme and historical heroes made each new form a mini history lesson.",
@@ -627,8 +627,8 @@ HEISEI = [
         "motif": "Video games and medicine",
         "device": "Gamer Driver and Rider Gashats",
         "synopsis": [
-            "A computer virus called the Bugster infects humans and turns into monsters.",
-            "Emu Hojo, a medical intern who is also a genius gamer, becomes Kamen Rider Ex-Aid to treat patients by beating the Bugsters inside video game stages.",
+            "A computer virus called the Bugster infects humans, causes Game Disease, and can turn into monsters. Patients are treated at a secret unit of Seito University Hospital called CR, where only doctors who can use the Rider systems can cure them.",
+            "Emu Hojo, a medical intern who is also a genius gamer, becomes Kamen Rider Ex-Aid to treat patients by beating the Bugsters inside video game stages. He works with, and often clashes with, other doctors who are also Riders. The fight leads him to Genm Corp, the game company that made the Rider systems, and to its president Kuroto Dan.",
         ],
         "production": [
             "Yuya Takahashi wrote the series, which became known for intense twists, and its colorful designs are styled after video games.",
@@ -666,8 +666,8 @@ HEISEI = [
         "motif": "Science and best matches",
         "device": "Build Driver and Fullbottles",
         "synopsis": [
-            "Ten years ago, the Pandora Box was found on Mars, and it split Japan into three nations divided by a giant wall.",
-            "Sento Kiryu, a genius physicist with amnesia, fights monsters called Smash as Kamen Rider Build, while searching for his past.",
+            "Ten years ago, the Pandora Box was found on Mars, and it split Japan into three nations, Touto, Hokuto, and Seito, divided by a giant wall. Monsters called Smash appear, created when people are exposed to a gas linked to the Box.",
+            "Sento Kiryu, a genius physicist with amnesia, fights the Smash as Kamen Rider Build while searching for his past. He lives in the basement of a cafe called nascita, run by Soichi Isurugi. He teams up with Ryuga Banjo, a former fighter framed for murder, to find out who is creating the Smash.",
         ],
         "production": [
             "Shogo Muto wrote the series, which has a serialized war plot.",
@@ -706,8 +706,8 @@ HEISEI = [
         "motif": "Clocks, time, and kings",
         "device": "Ziku-Driver and Ridewatches",
         "synopsis": [
-            "Sougo Tokiwa dreams of becoming a king. Travelers from 2068 tell him he will become Oma Zi-O, a tyrant who rules the world.",
-            "Sougo becomes Kamen Rider Zi-O and collects the powers of the previous Heisei Riders while trying to become a good king.",
+            "Sougo Tokiwa is a high school student who lives with his great-uncle, who runs a clock repair shop, and he dreams of becoming a king. Travelers from 2068 tell him he will become Oma Zi-O, a tyrant who rules the world. They cannot agree on whether to help him or stop him.",
+            "Sougo becomes Kamen Rider Zi-O and collects the powers of the previous Heisei Riders while trying to become a good king. He gets each Ridewatch by meeting a past Rider and fighting Another Riders, monsters that steal a Rider's history.",
         ],
         "production": [
             "Zi-O was the final series of the Heisei era. Kento Shimoyama wrote the series, which celebrated the past 20 years with many returning actors.",

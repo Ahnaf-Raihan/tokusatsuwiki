@@ -78,3 +78,14 @@ Main URLs used to check the facts on each page. Every new fact was looked up bef
 - Ex-Aid: https://en.wikipedia.org/wiki/Kamen_Rider_Ex-Aid_the_Movie:_True_Ending, https://Www.Wikipedia.org/wiki/Kamen_Rider_Ex-Aid_Trilogy:_Another_Ending, https://tokusatsunetwork.com/2017/03/s-h-figuarts-kamen-rider-lazer-bike-gamer-level-2-announced
 - Build: https://en.wikipedia.com/wiki/Kamen_Rider_Build_the_Movie:_Be_the_One, https://www.imdb.com/title/tt9724114/reference
 - Zi-O: https://tv.apple.com/sg/movie/kamen-rider-zi-o-over-quartzer/umc.cmc.9cpnxn0ojssq6xz3qxatol78, https://m.imdb.com/title/tt10863950
+
+## Reiwa series pages
+
+- Zero-One: https://www.wikipedia.org/wiki/Kamen_Rider_Zero-One_the_Movie:_Real%C3%97Time, https://m.imdb.com/title/tt14376940, https://toy.bandai.co.jp/series/rider/progrisekey/?wovn=en
+- Saber: https://en.wikipedia.com/wiki/Saber_%2B_Zenkaiger:_Superhero_Senki, https://www.wikipedia.com/wiki/List_of_Kamen_Rider_Saber_characters, https://tv.apple.com/jp/movie/%E4%BB%AE%E9%9D%A2%E3%83%A9%E3%82%A4%E3%82%BF%E3%83%BC%E3%82%BB%E3%83%AD%E3%83%AF%E3%83%B3-realtime/umc.cmc.6h9m1nerum6cl3tafg6wch8xt?l=en-US
+- Revice: https://www.wikipedia.com/wiki/List_of_Kamen_Rider_Revice_characters, https://pro.imdb.com/title/tt21110200, https://www.imdb.com/name/nm12910294
+- Geats: https://www.imdb.com/title/tt28109737, https://thetvdb.com/movies/kamen-rider-geats-jyamato-awaking, https://kamenrider.fandom.com/wiki/Raise_Buckles
+- Gotchard: https://en.wikipedia.org/wiki/List_of_Kamen_Rider_Gotchard_characters (Valvarad: Yasunari Fujibayashi), https://m.imdb.com/title/tt32187228, https://en.otaku.mantan-web.jp/20240716_001
+- Gavv: https://mydramalist.com/795112-kamen-rider-gavv-invaders-of-the-house-of-snacks, https://pro.imdb.com/title/tt38162377
+- ZEZTZ: https://www.rottentomatoes.com/m/kamen_rider_zeztz_farewell_mission, https://movie.jorudan.co.jp/film/102819/
+- My-Th: https://www.toy-people.com/en/?p=111802, https://toy.bandai.co.jp/series/rider/item/detail/14931/?wovn=en
