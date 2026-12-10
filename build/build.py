@@ -94,7 +94,7 @@ def page(title, root, body):
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)} | Henshin Wiki</title>
-<meta name="claude:search" content="A Fandom-style fan wiki about Japanese tokusatsu. It has overview pages on tokusatsu, Kamen Rider, Super Sentai and Ultraman, plus a page for every Kamen Rider and Super Sentai series with an infobox, synopsis, production notes and hero cards. Dark black, red and green design with a sidebar and search box.">
+<meta name="claude:search" content="A Fandom-style fan wiki about Japanese tokusatsu. It has overview pages on tokusatsu, Kamen Rider, Super Sentai and Ultraman, plus a page for every Kamen Rider and Super Sentai series with an infobox, synopsis, production notes, legacy, hero cards and, for Super Sentai, the team's giant robot. Dark black, red and green design with a sidebar and search box.">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/chakra-petch@5/600.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/chakra-petch@5/700.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans@5/400.css">
@@ -372,7 +372,7 @@ def home_page():
 </div>
 <section class="about">
 <h2>About this wiki</h2>
-<p>Henshin Wiki is a student fan project that explains Japanese special-effects heroes to people who are new to them. Every Kamen Rider and Super Sentai series has its own page covering the story, how the show was made, its legacy, and its heroes, with a focus on each series' transformation gimmick. Start with <a href="tokusatsu.html">Tokusatsu</a> for the basics, or jump straight to any series below.</p>
+<p>Henshin Wiki is a student fan project that explains Japanese special-effects heroes to people who are new to them. Every Kamen Rider and Super Sentai series has its own page covering the story, how the show was made, its legacy, and its heroes, plus each Super Sentai team's giant robot, with a focus on each series' transformation gimmick. Start with <a href="tokusatsu.html">Tokusatsu</a> for the basics, or jump straight to any series below.</p>
 </section>
 {featured_series()}
 <h2>Every Kamen Rider series</h2>
@@ -393,6 +393,8 @@ def pages_list():
     ]
     for s in ALL_SERIES:
         riders = ", ".join(r["name"] + " " + r["user"] for r in s["riders"])
+        if s["slug"] in ROBOTS:
+            riders += ", " + ROBOTS[s["slug"]][0]
         entries.append((s["title"] + " (" + s["years"] + ")", "series/" + s["slug"] + ".html", riders))
     lines = ["// List of every page, used by the search box.", "const PAGES = ["]
     for entry in entries:
