@@ -21,10 +21,10 @@ TOKUSATSU = {
         ("History", [
             "Modern tokusatsu began with Toho's <em>Godzilla</em> (1954), whose effects were directed by Eiji Tsuburaya. Tsuburaya founded his own company, Tsuburaya Productions, and brought giant heroes to television with <em>Ultra Q</em> and <a href=\"ultraman.html\">Ultraman</a> in 1966.",
             "In 1971, manga artist Shotaro Ishinomori and Toei launched <a href=\"kamen-rider.html\">Kamen Rider</a>, starting the henshin boom of transforming heroes. Ishinomori also created the first team show, <em>Himitsu Sentai Gorenger</em> (1975), which became <a href=\"super-sentai.html\">Super Sentai</a>. Toei's Metal Hero series, starting with <em>Space Sheriff Gavan</em> in 1982, added armored space cops to the mix.",
-            "Today the genre continues on Sunday mornings in Japan, in films such as <em>Shin Godzilla</em> (2016), <em>Shin Ultraman</em> (2022), and <em>Shin Kamen Rider</em> (2023), and internationally through streaming and simulcasts.",
+            "New tokusatsu still airs on Sunday mornings in Japan, and recent films include <em>Shin Godzilla</em> (2016), <em>Shin Ultraman</em> (2022), and <em>Shin Kamen Rider</em> (2023). Overseas fans mostly watch through streaming and simulcasts.",
         ]),
         ("The henshin genre", [
-            "<em>Henshin</em> (変身) means \"transformation.\" A henshin hero is an ordinary person who transforms into an armored hero, usually with a pose, a shouted \"Henshin!\" and a device such as a belt, a phone, or a crystal. The genre was born with Kamen Rider 2's transformation pose in 1971 and is shared by all three major franchises.",
+            "<em>Henshin</em> (変身) means \"transformation.\" A henshin hero is an ordinary person who transforms into an armored hero, usually with a pose, a shouted \"Henshin!\" and a device such as a belt, a phone, or a crystal. The transformation pose started with Kamen Rider 2 in 1971.",
             "The transformation device is also sold as a toy, so children can copy the hero's pose at home with the same belt or gadget.",
         ]),
         ("The big three", [
@@ -63,7 +63,7 @@ KAMEN_RIDER = {
             "The first series premiered on April 3, 1971. Its hero, Takeshi Hongo, is turned into a grasshopper-themed cyborg by the evil organization Shocker and escapes to fight against it. The show was a hit and started the 1970s henshin boom.",
         ]),
         ("Format", [
-            "Since 2009, each series runs about one year (45 to 50 half-hour episodes) and premieres in early September. Every year brings a completely new hero, cast, and story. Each series comes with films, crossovers, and spin-offs, and is closely tied to toy sales.",
+            "Since 2009, each series runs about one year (45 to 50 half-hour episodes) and premieres in early September. Each series comes with films, crossovers, and spin-offs, and is closely tied to toy sales.",
             "Since 2003 the shows have aired on TV Asahi's Sunday morning block <strong>Super Hero Time</strong>, which first paired <em>Kamen Rider 555</em> with that year's Super Sentai team. In October 2017 the block moved to 9:00 a.m., with Kamen Rider airing first.",
         ]),
         ("Recurring motifs", [
@@ -106,14 +106,14 @@ SUPER_SENTAI = {
             "From <em>Battle Fever J</em> onward, every series credits its original concept to <strong>Saburo Yatsude</strong>, a pen name shared by Toei's producers.",
         ]),
         ("Format", [
-            "A typical Sentai series follows a team of three to five heroes, led by Red, with colors such as Blue, Yellow, Green, Pink, Black, and White. Each episode often ends with the team fighting a monster on foot, the monster growing giant, and the heroes combining their vehicles or creatures into a giant robot. The team roll call, with each member posing and announcing their name, is a core tradition.",
+            "A typical Sentai series follows a team of three to five heroes, led by Red, with colors such as Blue, Yellow, Green, Pink, Black, and White. Each episode often ends with the team fighting a monster on foot, the monster growing giant, and the heroes combining their vehicles or creatures into a giant robot. Almost every series has a roll call, where each member poses and shouts their name.",
             "From 2003 until the franchise ended, Super Sentai aired alongside Kamen Rider on TV Asahi's Sunday morning Super Hero Time block.",
         ]),
         ("Music", [
             "Gorenger's theme song was sung by Isao Sasaki and Mitsuko Horie, with music by Michiaki Watanabe (also credited as Chumei Watanabe). Like Kamen Rider, each new team brought its own theme song.",
         ]),
         ("Power Rangers", [
-            "In 1993, Saban adapted <em>Kyoryu Sentai Zyuranger</em> into <em>Mighty Morphin Power Rangers</em>, mixing Sentai fight footage with new American scenes. Power Rangers became a global phenomenon and continued to adapt Sentai series for decades.",
+            "In 1993, Saban adapted <em>Kyoryu Sentai Zyuranger</em> into <em>Mighty Morphin Power Rangers</em>, mixing Sentai fight footage with new American scenes. Power Rangers was a worldwide hit and kept adapting Sentai series for decades.",
             "In 2018, toy company Hasbro bought Power Rangers and other brands from Saban in a deal valued at about $522 million.",
         ]),
         ("The end of Super Sentai", [
@@ -161,7 +161,7 @@ ULTRAMAN = {
             "For decades, Ultraman's international rights were tied up in a legal fight. Thai producer Sompote Saengduenchai of Chaiyo Productions claimed that a 1976 contract gave him the rights outside Japan, and Tsuburaya called the document a forgery. Courts in different countries did not agree: Tsuburaya won in Thailand (2007) and at Japan's Supreme Court (2008), while a Chinese court sided with Sompote in 2010. In 2017 a U.S. jury found the contract was not authentic.",
         ]),
         ("The 60th anniversary", [
-            "For the franchise's 60th anniversary, Tsuburaya launched <em>Ultraman Teo</em>, the story of a lonely blue giant who lost his home planet. It premiered on July 4, 2026, on TV Tokyo with a simultaneous worldwide release. The franchise has also grown abroad through films such as <em>Shin Ultraman</em> (2022) and Netflix's animated <em>Ultraman: Rising</em> (2024), directed by Shannon Tindle and made with Industrial Light &amp; Magic.",
+            "For the franchise's 60th anniversary, Tsuburaya launched <em>Ultraman Teo</em>, the story of a lonely blue giant who lost his home planet. It premiered on July 4, 2026, on TV Tokyo with a simultaneous worldwide release. Recent films include <em>Shin Ultraman</em> (2022) and Netflix's animated <em>Ultraman: Rising</em> (2024), directed by Shannon Tindle and made with Industrial Light &amp; Magic.",
         ]),
     ],
 }

@@ -315,7 +315,7 @@ SENTAI = [
             "Bio Robo and Peebo gather the five descendants of those people, who still carry the Bio Particles, and give them Techno Braces to transform into the Biomen. Doctor Man's Mechaclone robots even pose as a fake Bioman team in one episode. Later the heroes also face Bio Hunter Silva, a robot hunter who was first planned as a cyborg hero.",
         ],
         "production": [
-            "Bioman was developed by Hirohisa Soda, with music by Tatsumi Yano. It was the first series whose toys were made by Bandai instead of Popy, and its die-cast Bio Robo toy sold very well. It aired on Saturdays at 6 p.m. It was the first team with a female Yellow hero and the first with two women.",
+            "Bioman was developed by Hirohisa Soda, with music by Tatsumi Yano, and aired on Saturdays at 6 p.m. Bandai made its toys instead of Popy for the first time, and the die-cast Bio Robo toy sold very well. Bioman was also the first team with a female Yellow hero and the first with two women.",
             "Yellow Four's first actor left the show, and the character Mika Koizumi dies in episode 10. Jun Yabuki takes over as Yellow Four from episode 11.",
         ],
         "legacy": [

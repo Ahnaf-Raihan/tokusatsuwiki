@@ -771,7 +771,7 @@ HEISEI_SENTAI = [
             "The SGS foundation forms the Boukengers to find each Precious first and keep it safe. SGS stands for Search Guard Successor Foundation, its go-between with the team is the mysterious Mister Voice, and Morio Makino builds their GoGo Vehicles. The first Negative Syndicate the team meets, the Gordom Civilization, is also the last, and its High Priest Gajah is its only survivor. Another group, the ninja thieves Dark Shadow, sells Precious to the highest bidder.",
         ],
         "production": [
-            "Boukenger is the 30th Super Sentai series and marked the franchise's 30th anniversary. Sho Aikawa was among its writers. It was the first Sentai series made and broadcast in 16:9 widescreen, and its monsters were designed after mecha from earlier series.",
+            "Boukenger is the 30th Super Sentai series, made for the franchise's 30th anniversary. Sho Aikawa was among its writers. It was the first Sentai series made and broadcast in 16:9 widescreen, and its monsters were designed after mecha from earlier series.",
             "The heroes transform with the Accellular phone, and their GoGo Vehicles combine into DaiBouken. Bouken Silver uses the GoGo Changer.",
         ],
         "legacy": [
@@ -962,7 +962,7 @@ HEISEI_SENTAI = [
         ],
         "legacy": [
             "Goseiger was adapted into Power Rangers Megaforce in 2013.",
-            "The next team, the Gokaigers, first appeared in a cameo in Goseiger vs. Shinkenger. It is also the only series without a villain who has a human form, and the first without a Christmas episode since Zyuranger. The V-Cinema Goseiger Returns: Last Epic serves as the series' epilogue, with a story about the angels becoming national idols.",
+            "The next team, the Gokaigers, first appeared in a cameo in Goseiger vs. Shinkenger. It is also the only series without a villain who has a human form, and the first without a Christmas episode since Zyuranger. The V-Cinema Goseiger Returns: Last Epic is the series' epilogue, with a story about the angels becoming national idols.",
         ],
         "films": [
             ('Tensou Sentai Goseiger: Epic on the Movie', "2010", "the series' own film"),
