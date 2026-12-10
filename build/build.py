@@ -223,11 +223,13 @@ ROLE_STYLE = {"Team leader": "main-rider", "Team member": "secondary-rider", "Ex
 def rider_cards(series_slug, riders, heading="Riders"):
     cards = ""
     for r in riders:
-        played = f' · played by {esc(r["actor"])}' if r["actor"] else ""
-        user_line = esc(r["user"]) + played
-        # Allies whose card title is already their name only need the actor
-        if r["name"] == r["user"] and r["actor"]:
-            user_line = f'Played by {esc(r["actor"])}'
+        # Small facts table, like a wiki character box. Skip rows that would repeat the name.
+        facts = ""
+        if r["user"] and r["user"] != r["name"]:
+            facts += f'<tr><th>Identity</th><td>{esc(r["user"])}</td></tr>'
+        if r["actor"]:
+            facts += f'<tr><th>Played by</th><td>{esc(r["actor"])}</td></tr>'
+        facts += f'<tr><th>Role</th><td class="rider-role">{esc(r["role"])}</td></tr>'
         role_class = ROLE_STYLE.get(r["role"], r["role"].lower().replace(" ", "-"))
         # Heroes get a full-body image if one exists; allies who are not heroes do not
         image = ""
@@ -235,10 +237,11 @@ def rider_cards(series_slug, riders, heading="Riders"):
             image = f'<img class="rider-image" src="../images/riders/{rider_image(series_slug, r["name"])}.jpg" alt="{esc(r["name"])}" loading="lazy" onerror="this.remove()">'
         cards += f"""<article class="rider-card {role_class}">
 {image}
-<p class="rider-role">{esc(r["role"])}</p>
+<div class="rider-info">
 <h3>{esc(r["name"])}</h3>
-<p class="rider-user">{user_line}</p>
+<table class="rider-facts">{facts}</table>
 <p>{esc(r["desc"])}</p>
+</div>
 </article>"""
     anchor = heading.lower()
     return f'<section id="{anchor}"><h2>{esc(heading)}</h2><div class="rider-grid">{cards}</div></section>'
@@ -391,13 +394,12 @@ def home_page():
     body = f"""<section class="hero">
   <p class="hero-kicker">変身 · The tokusatsu encyclopedia</p>
   <h1>Henshin Wiki</h1>
-  <p>A fan-made guide to Japanese special-effects heroes and the shows they come from.</p>
 </section>
 <div class="portal-grid">
-  <a class="portal" href="tokusatsu.html"><small>Start here</small><strong>Tokusatsu</strong><span>The genre, its history, and the henshin hero.</span></a>
-  <a class="portal red" href="kamen-rider.html"><small>Toei · 1971</small><strong>Kamen Rider</strong><span>Motorcycle-riding heroes who transform with belts.</span></a>
-  <a class="portal" href="super-sentai.html"><small>Toei · 1975–2026</small><strong>Super Sentai</strong><span>Color-coded heroes in teams with giant robots.</span></a>
-  <a class="portal green" href="ultraman.html"><small>Tsuburaya · 1966</small><strong>Ultraman</strong><span>Giants of light from the M78 Nebula.</span></a>
+  <a class="portal" href="tokusatsu.html"><img src="images/tokusatsu.jpg" alt=""><span><strong>Tokusatsu</strong><small>Start here</small></span></a>
+  <a class="portal red" href="kamen-rider.html"><img src="images/banners/kamen-rider.jpg" alt=""><span><strong>Kamen Rider</strong><small>Toei · 1971 to now</small></span></a>
+  <a class="portal white" href="super-sentai.html"><img src="images/banners/super-sentai.jpg" alt=""><span><strong>Super Sentai</strong><small>Toei · 1975 to 2026</small></span></a>
+  <a class="portal green" href="ultraman.html"><img src="images/banners/ultraman.jpg" alt=""><span><strong>Ultraman</strong><small>Tsuburaya · 1966 to now</small></span></a>
 </div>
 <section class="about">
 <h2>About this wiki</h2>

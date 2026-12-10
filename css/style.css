@@ -462,48 +462,72 @@ h1, h2, h3 {
 .rider-grid {
   clear: both;
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(340px, 100%), 1fr));
   gap: 16px;
 }
 
+/* Picture on the left, facts table and description on the right */
 .rider-card {
-  padding: 16px;
+  display: flex;
+  gap: 14px;
+  padding: 14px;
   background: var(--panel);
-  border-top: 3px solid var(--green);
-}
-
-/* Full-body Rider image at the top of the card */
-.rider-image {
-  display: block;
-  height: 260px;
-  width: auto;
-  margin: 0 auto 12px;
+  border-left: 3px solid var(--green);
 }
 
 .rider-card.main-rider {
-  border-top-color: var(--red);
+  border-left-color: var(--red);
 }
 
 .rider-card.hero-ally {
-  border-top-color: var(--muted);
+  border-left-color: var(--muted);
+}
+
+.rider-image {
+  flex: none;
+  width: 110px;
+  height: auto;
+  align-self: flex-start;
+}
+
+.rider-info {
+  min-width: 0;
 }
 
 .rider-card h3 {
-  margin: 4px 0;
+  margin: 0 0 6px;
   color: var(--text);
 }
 
-.rider-role {
-  margin: 0;
-  color: var(--muted);
-  font-size: 12px;
-  letter-spacing: 2px;
-  text-transform: uppercase;
+.rider-facts {
+  width: 100%;
+  margin: 0 0 8px;
+  border-collapse: collapse;
+  font-size: 14px;
 }
 
-.rider-user {
+.rider-facts th,
+.rider-facts td {
+  padding: 3px 0;
+  border-top: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+
+.rider-facts th {
+  width: 80px;
+  padding-right: 8px;
+  color: var(--muted);
+  font-weight: normal;
+}
+
+.rider-card.main-rider .rider-role {
+  color: var(--red);
+}
+
+.rider-info p {
   margin: 0;
-  color: var(--green);
+  color: var(--muted);
   font-size: 14px;
 }
 
@@ -577,26 +601,48 @@ h1, h2, h3 {
   max-width: 620px;
 }
 
+/* Four across on wide screens, two by two otherwise, never 3 + 1 */
 .portal-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 16px;
   margin: 32px 0;
 }
 
-.portal {
-  display: block;
-  padding: 20px;
-  background: var(--panel);
-  color: var(--text);
-  border-top: 3px solid var(--line);
+@media (min-width: 1100px) {
+  .portal-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
 }
 
-.portal.red {
+.portal {
+  display: block;
+  background: var(--panel);
+  color: var(--text);
+}
+
+.portal img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 540 / 300;
+  object-fit: cover;
+}
+
+.portal span {
+  display: block;
+  padding: 10px 12px 12px;
+  border-top: 3px solid var(--muted);
+}
+
+.portal.red span {
   border-top-color: var(--red);
 }
 
-.portal.green {
+.portal.white span {
+  border-top-color: var(--text);
+}
+
+.portal.green span {
   border-top-color: var(--green);
 }
 
@@ -605,20 +651,15 @@ h1, h2, h3 {
   background: var(--panel-light);
 }
 
-.portal small {
-  color: var(--muted);
-}
-
 .portal strong {
   display: block;
-  margin: 4px 0;
   font-family: var(--heading-font);
-  font-size: 22px;
+  font-size: 20px;
 }
 
-.portal span {
+.portal small {
   color: var(--muted);
-  font-size: 14px;
+  font-size: 13px;
 }
 
 .about p {

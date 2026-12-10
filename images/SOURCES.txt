@@ -123,3 +123,5 @@ ultraman-blazar.jpg  400x215  https://static.wikia.nocookie.net/ultra/images/6/6
 ultraman-arc.jpg  400x225  https://static.wikia.nocookie.net/ultra/images/0/07/Ultraman_Arc_logo1.png  (https://ultra.fandom.com/wiki/File:Ultraman_Arc_logo1.png, Ultraman Wiki)
 ultraman-omega.jpg  400x224  https://static.wikia.nocookie.net/ultra/images/c/c3/Ultraman_Omega_logo1.png  (https://ultra.fandom.com/wiki/File:Ultraman_Omega_logo1.png, Ultraman Wiki)
 ultraman-teo.jpg  400x224  https://static.wikia.nocookie.net/ultra/images/2/27/Ultraman_Teo_logo.png  (https://ultra.fandom.com/wiki/File:Ultraman_Teo_logo.png, Ultraman Wiki)
+
+banners/*.jpg: home page banners combined from hero card images in images/riders/ (see images/riders/SOURCES.txt)
