@@ -21,7 +21,7 @@ HEISEI = [
         ],
         "legacy": [
             "Kuuga was the first Rider series to air entirely in the Heisei period and the first standalone Rider TV series since Black RX. Asatsu-DK and Toei made it together. Its head writer Arakawa returned 26 years later as the head writer of Kamen Rider My-Th.",
-            "A manga retelling written by Toshiki Inoue mixes in elements of Agito, and Titan Manga began publishing it in English in 2021. For the 25th anniversary in 2025, the \"Super Kuuga Exhibition\" toured Japan with Joe Odagiri as its audio guide.",
+            "A manga retelling written by Toshiki Inoue mixes in elements of Agito, and Titan Manga began publishing it in English in 2021. For the 25th anniversary in 2025, the \"Super Kuuga Exhibition\" was held at Tokyo Dome City's Gallery AaMo in Tokyo (June 14 to July 6, 2025), with Joe Odagiri as its audio guide.",
         ],
         "films": [
             ("Kamen Rider Kuuga (manga)", "English edition 2021", "a retelling written by Toshiki Inoue, published in English by Titan Manga"),

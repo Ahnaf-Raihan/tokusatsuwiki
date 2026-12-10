@@ -398,7 +398,11 @@ def era_blocks(eras, prefix):
             continue
         links = ""
         for s in series_list:
-            links += f'<a href="series/{s["slug"]}.html">{esc(s["title"].replace(prefix, ""))}{face("", s["slug"])}</a>'
+            label = s["title"].replace(prefix, "")
+            # "Kamen Rider (Skyrider)" becomes "(Skyrider)" after the prefix is dropped; show it without parentheses
+            if label.startswith("(") and label.endswith(")"):
+                label = label[1:-1]
+            links += f'<a href="series/{s["slug"]}.html">{esc(label)}{face("", s["slug"])}</a>'
         blocks += f'<div class="era-block"><h3>{era} <span>{years}</span></h3><div class="chips">{links}</div></div>'
     return blocks
 
