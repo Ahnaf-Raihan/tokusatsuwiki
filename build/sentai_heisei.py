@@ -22,8 +22,8 @@ HEISEI_SENTAI = [
         ],
         "production": [
             "Hirohisa Soda wrote most of the series. The first episode is a 10th anniversary special in which the ten earlier teams appear. Toei counted the franchise from Battle Fever J at the time, so Turboranger was billed as the 11th team, even though it is the 13th by today's count.",
-            "The car theme came from the Mini 4WD toy boom in Japan, and the team transforms with the <strong>Turbo Brace</strong>. The planned title was Gekisou Sentai Carranger, a name Toei saved and used for a later series.",
-            "Turboranger was the first Super Sentai series in which every hero is a high school student. It was also the first to air on Fridays, and the first whose base, the <strong>Turbo Builder</strong>, turns into a robot and combines with other mecha. It is the only series in which the heroes never do a roll call.",
+            "The car theme came from the Mini 4WD toy boom in Japan, and the team transforms with the Turbo Brace. The planned title was Gekisou Sentai Carranger, a name Toei saved and used for a later series.",
+            "Turboranger was the first Super Sentai series in which every hero is a high school student. It was also the first to air on Fridays, and the first whose base, the Turbo Builder, turns into a robot and combines with other mecha. It is the only series in which the heroes never do a roll call.",
         ],
         "legacy": [
             "Turboranger is counted as the first Super Sentai series of the Heisei era, since its whole run came after Emperor Hirohito died in January 1989. It also started the team move where two heroes climb onto the shoulders of the other three.",
@@ -65,7 +65,7 @@ HEISEI_SENTAI = [
         "production": [
             "Hirohisa Soda developed the series. Fiveman is the first team made up entirely of siblings, and the first to use powered armor, the Five Tector.",
             "Early titles were \"Brotherman\" and \"Vectorman\". Super Five Robo's combination call and finishing move, Brother Joint and Super Vector Punch, are left over from those names.",
-            "The team transforms with the <strong>V-Changer</strong>. Unlike every series since Flashman, the team has no separate mecha for each member.",
+            "The team transforms with the V-Changer. Unlike every series since Flashman, the team has no separate mecha for each member.",
         ],
         "legacy": [
             "Fiveman never got a Power Rangers adaptation, but its suits appear in Power Rangers Super Megaforce under the name \"Supersonic\". Shout! Factory released the series on DVD in North America on September 6, 2022.",
@@ -105,7 +105,7 @@ HEISEI_SENTAI = [
         "production": [
             "Toei worried the franchise was slipping after Fiveman's weak ratings, so producer Takeyuki Suzuki and director Keita Amemiya were brought in. Toshiki Inoue developed the scripts. The bird team was modeled on Science Ninja Team Gatchaman, and the working title was \"Chojin Sentai Birdman\".",
             "Suzuki took the idea of a love triangle from the anime Tosho Daimos. Lead actors Kotaro Tanaka and Toshihide Wakamatsu pushed for the heroes to call each other by name instead of by color, and later series followed. Aya Odagiri is the first woman to command a Super Sentai team.",
-            "The heroes transform with the <strong>Cross Changer</strong>. Jetman was also the first series with a third robot, <strong>Tetraboy</strong>.",
+            "The heroes transform with the Cross Changer. Jetman was also the first series with a third robot, Tetraboy.",
         ],
         "legacy": [
             "Ratings rose from Fiveman's 6.5% to 7.1%. Jetman later topped fan polls run by Bandai's B-Club magazine and Toei.",
@@ -143,8 +143,8 @@ HEISEI_SENTAI = [
             "The Zyurangers call on giant, living Guardian Beasts to fight Bandora's monsters. Later they meet Burai, the Dragon Ranger, the franchise's first regular Sixth Ranger. As cover, Barza works at an apartment building, and his lair is 2,000 meters beneath it.",
         ],
         "production": [
-            "Noboru Sugimura developed the series, which was first planned as \"Kyoryu Sentai Saurusman\". Zyuranger was the first series with a prehistoric animal theme, and its heroes transform with the <strong>Dino Buckler</strong>.",
-            "It also had several firsts: Burai is the first regular Sixth Ranger, the Guardian Beasts are the first living, thinking mecha, and <strong>Ultimate Daizyuzin</strong> is the first combination of seven animal mecha.",
+            "Noboru Sugimura developed the series, which was first planned as \"Kyoryu Sentai Saurusman\". Zyuranger was the first series with a prehistoric animal theme, and its heroes transform with the Dino Buckler.",
+            "It also had several firsts: Burai is the first regular Sixth Ranger, the Guardian Beasts are the first living, thinking mecha, and Ultimate Daizyuzin is the first combination of seven animal mecha.",
             "The cockpit sets for the robots were reused from Jetman. It was first planned with three men and two women and a mammoth as the second robot, ideas that turned up later in Abaranger and Hurricaneger. Only two of the six heroes' partner animals, the red Tyrannosaurus and the blue Triceratops, are actually dinosaurs.",
         ],
         "legacy": [
@@ -187,8 +187,8 @@ HEISEI_SENTAI = [
             "Each hero is linked to a mythical Qi Beast that can fight as a giant. Later a boy named Kou joins as KibaRanger, carrying the talking White Tiger sword.",
         ],
         "production": [
-            "Noboru Sugimura developed the series again after Zyuranger, and its planned name was Daikenger. The heroes transform with the <strong>Aura Changer</strong>, and Kou uses his own Kiba Changer.",
-            "The Qi Beasts combine into <strong>Dairen-Oh</strong>. Ryuseioh is a Qi Beast that fights in its own robot form. When it aired it was counted as the 15th anniversary series. Two of its villain actors, Akiko Amamatsuri (Gara) and Yutaka Hirose, had worked together on Liveman.",
+            "Noboru Sugimura developed the series again after Zyuranger, and its planned name was Daikenger. The heroes transform with the Aura Changer, and Kou uses his own Kiba Changer.",
+            "The Qi Beasts combine into Dairen-Oh. Ryuseioh is a Qi Beast that fights in its own robot form. When it aired it was counted as the 15th anniversary series. Two of its villain actors, Akiko Amamatsuri (Gara) and Yutaka Hirose, had worked together on Liveman.",
         ],
         "legacy": [
             "Mighty Morphin Power Rangers used Dairanger fight footage in its second season, and the KibaRanger suit became the White Ranger's. The Aura Changer later appeared as the Magna Morpher in Power Rangers Lost Galaxy. The main Dairanger suits did not show up in Power Rangers until Super Megaforce.",
@@ -230,7 +230,7 @@ HEISEI_SENTAI = [
             "Princess Tsuruhime brings together five ninja descendants as the Kakurangers to recapture the yokai. They travel in a crepe truck called Nekomaru and get help from the Three God Generals. The yokai commander Nurarihyon had been sealed behind the Seal Door, and now his followers come back in modern disguises.",
         ],
         "production": [
-            "Noboru Sugimura developed the series. The cast of mismatched travelers was inspired by Journey to the West, and the yokai were updated for modern times, such as a cart yokai turned into a taxi. The heroes transform by putting Kakure Medals into the <strong>Doron Changer</strong>.",
+            "Noboru Sugimura developed the series. The cast of mismatched travelers was inspired by Journey to the West, and the yokai were updated for modern times, such as a cart yokai turned into a taxi. The heroes transform by putting Kakure Medals into the Doron Changer.",
             "Tsuruhime, the white ninja, leads the team. She is the first woman to lead a Super Sentai team. It was planned as a Japanese counterpart to Dairanger's Chinese theme, under the working title Ninja Sentai GoNinja.",
         ],
         "legacy": [
@@ -275,7 +275,7 @@ HEISEI_SENTAI = [
         ],
         "production": [
             "Noboru Sugimura developed the series. It is the second Sentai series built around an ancient civilization, after Goggle-V. Toei promoted Ohranger as part of the franchise's 19th anniversary, which is when Gorenger and J.A.K.Q. were officially counted as the first two series.",
-            "The officers transform with the two-piece <strong>Power Brace</strong>, and King Ranger uses the King Brace. Miura fights too, and once beats a Baranoia soldier with his bare hands.",
+            "The officers transform with the two-piece Power Brace, and King Ranger uses the King Brace. Miura fights too, and once beats a Baranoia soldier with his bare hands.",
         ],
         "legacy": [
             "Power Rangers Zeo was made from Ohranger footage, and its closing credits call the original \"O Rangers\". Goro Hoshino appeared in Gaoranger vs. Super Sentai.",
@@ -320,7 +320,7 @@ HEISEI_SENTAI = [
         ],
         "production": [
             "Yoshio Urasawa developed the series, which was written as a parody of the franchise itself. It is the second car-themed series after Turboranger, which had originally been planned under the Carranger title.",
-            "The heroes put Accel Keys into the <strong>Accel Changer</strong> to transform, and the team's cars combine into <strong>RV Robo</strong>. It aired from March 1, 1996 to February 7, 1997, as Toei's 20th Super Sentai production.",
+            "The heroes put Accel Keys into the Accel Changer to transform, and the team's cars combine into RV Robo. It aired from March 1, 1996 to February 7, 1997, as Toei's 20th Super Sentai production.",
         ],
         "legacy": [
             "Power Rangers Turbo was made from Carranger footage, which brought the Turbo name back from the series Carranger once borrowed its title from.",
@@ -407,7 +407,7 @@ HEISEI_SENTAI = [
             "On the day the 133rd generation is chosen, an earthquake breaks the seal and the pirates return. Ryouma has to take his older brother Hyuuga's place, waking his Earth Power to lead the new team. During the ceremony, Captain Zahab opens a crack in the ground that swallows Hyuuga. His anger also wakes the Ginga Braces hidden in Roaring Mountain.",
         ],
         "production": [
-            "Yasuko Kobayashi was the lead writer, and Ryuta Tasaki directed. The heroes transform with the <strong>Ginga Brace</strong> and fight with Starbeast Swords. It is the last Sentai series with -man in its title.",
+            "Yasuko Kobayashi was the lead writer, and Ryuta Tasaki directed. The heroes transform with the Ginga Brace and fight with Starbeast Swords. It is the last Sentai series with -man in its title.",
             "The Balban, led by Captain Zahab, want to revive the giant beast Daitanix, which their castle rides on. Hyuuga later returns as the Black Knight, inheriting the role from the earlier knight Bull Black. It was first planned as Seiju Sentai Gaoranger, but Toei changed the name because of the similar anime GaoGaiGar, and the name went to the 2001 series instead.",
         ],
         "legacy": [
@@ -451,7 +451,7 @@ HEISEI_SENTAI = [
             "When the Psyma strike in 1999, his five grown children, all working in emergency jobs, suit up as GoGoFive. The family descends from firefighters of the Edo period.",
         ],
         "production": [
-            "Junki Takegami developed the series, and Hajime Konaka directed. The siblings transform with the <strong>GoGo Brace</strong>. The 99 in the title is a pun: read as kyukyu, it sounds like the Japanese word for first aid, and the series is set in 1999.",
+            "Junki Takegami developed the series, and Hajime Konaka directed. The siblings transform with the GoGo Brace. The 99 in the title is a pun: read as kyukyu, it sounds like the Japanese word for first aid, and the series is set in 1999.",
             "Each sibling has a rescue job: Shou is a helicopter pilot, Daimon is a police officer and Matsuri is a paramedic. The analysis robot Mint helps run their base, Bay Area 55.",
         ],
         "legacy": [
@@ -494,8 +494,8 @@ HEISEI_SENTAI = [
             "Stranded in the past, they need a fifth member and recruit Tatsuya Asami, a young martial artist. The team pays the bills by running an odd-jobs company called Tomorrow Research while hunting escaped convicts. In the finale they return to their own lives, and a year later Tatsuya sees five people who look like his friends.",
         ],
         "production": [
-            "Yasuko Kobayashi developed the series, and Satoshi Morota was a lead director. The team transforms with the <strong>Chrono Changer</strong>, which also lets them use \"Accel Stop\".",
-            "Naoto Takizawa later becomes TimeFire and pilots the dinosaur mecha <strong>V-Rex</strong>. The original Time Red, Captain Ryuya, also turns up in the story. It is the only series where the heroes capture the monsters instead of destroying them.",
+            "Yasuko Kobayashi developed the series, and Satoshi Morota was a lead director. The team transforms with the Chrono Changer, which also lets them use \"Accel Stop\".",
+            "Naoto Takizawa later becomes TimeFire and pilots the dinosaur mecha V-Rex. The original Time Red, Captain Ryuya, also turns up in the story. It is the only series where the heroes capture the monsters instead of destroying them.",
         ],
         "legacy": [
             "Power Rangers Time Force was made from Timeranger footage.",
@@ -537,8 +537,8 @@ HEISEI_SENTAI = [
             "Giant Power Animals choose a new generation of Gao Warriors. The five Gaorangers give up their civilian lives to find the Power Animals that are still in hiding. During the series all five core heroes die in battle and are later brought back.",
         ],
         "production": [
-            "Gaoranger was made as the franchise's 25th anniversary series. Junki Takegami developed it, and the team transforms with the <strong>G-Phone</strong>.",
-            "The Power Animals combine into many robots, starting with <strong>GaoKing</strong>. Gao Silver, Tsukumaro Oogami, later joins with the G-Brace Phone. After Gaoranger, extra mecha that swap into the main robot became a standard part of Sentai.",
+            "Gaoranger was made as the franchise's 25th anniversary series. Junki Takegami developed it, and the team transforms with the G-Phone.",
+            "The Power Animals combine into many robots, starting with GaoKing. Gao Silver, Tsukumaro Oogami, later joins with the G-Brace Phone. After Gaoranger, extra mecha that swap into the main robot became a standard part of Sentai.",
         ],
         "legacy": [
             "Power Rangers Wild Force (2002) was made from Gaoranger footage, and the series aired in South Korea as Power Rangers Jungle Force.",
@@ -582,8 +582,8 @@ HEISEI_SENTAI = [
             "Their teacher Mugensai, now turned into a hamster, and his daughter Oboro make the three into the Hurricanegers. The thunder ninja brothers of the Gouraigers start as rivals, and the mysterious Shurikenger also shows up. The Gouraigers, brothers Isshu and Ikkou Kasumi, are the last students of the rival Ikazuchi school. Jakanja wiped out that school too, but the brothers join it at first, using a forbidden system their father made.",
         ],
         "production": [
-            "Junichi Miyashita developed the series, and Katsuya Watanabe was a lead director. The heroes put Shinobi Medals into the <strong>Hurricane Gyro</strong> to transform.",
-            "The giant robots are karakuri machines. The wind team's <strong>Senpuujin</strong> and the thunder team's Gouraijin can combine. It aired from February 17, 2002 to February 9, 2003. The three main heroes belong to the Hayate school's 507th class.",
+            "Junichi Miyashita developed the series, and Katsuya Watanabe was a lead director. The heroes put Shinobi Medals into the Hurricane Gyro to transform.",
+            "The giant robots are karakuri machines. The wind team's Senpuujin and the thunder team's Gouraijin can combine. It aired from February 17, 2002 to February 9, 2003. The three main heroes belong to the Hayate school's 507th class.",
         ],
         "legacy": [
             "Power Rangers Ninja Storm was made from Hurricaneger footage. Hurricaneger: 10 Years After was the first film made for one Sentai series' anniversary.",
@@ -628,7 +628,7 @@ HEISEI_SENTAI = [
             "A Dino Earth man named Asuka crosses into our world with the Evoliens close behind. The Bakuryuu pick three people with strong Dino Guts to become the Abarangers, who work out of a curry restaurant called Dino House. The Evoliens take control of the first three Bakuryuu, and they rampage through Tokyo until three people with Dino Guts calm them.",
         ],
         "production": [
-            "Naruhisa Arakawa developed the series, and Hajime Konaka directed. The heroes transform with the <strong>Dino Brace</strong>.",
+            "Naruhisa Arakawa developed the series, and Hajime Konaka directed. The heroes transform with the Dino Brace.",
             "Abaranger aired in TV Asahi's 2003 Super Hero Time block alongside Kamen Rider 555. Its fifth hero, Mikoto Nakadai, starts out as a villain before he becomes AbareKiller. Every episode has a short scene after the ending credits, which no other Sentai series does.",
         ],
         "legacy": [
@@ -672,7 +672,7 @@ HEISEI_SENTAI = [
             "Ban Akaza, a new transfer, joins the branch's team under its chief, Doggie Kruger. There is no single evil empire behind the crimes, so most episodes are separate cases with a different alien criminal. The narrator opens every episode with the same description.",
         ],
         "production": [
-            "Naruhisa Arakawa developed the series, and Katsuya Watanabe was a lead director. The officers transform with the <strong>SP License</strong>.",
+            "Naruhisa Arakawa developed the series, and Katsuya Watanabe was a lead director. The officers transform with the SP License.",
             "Doggie Kruger, voiced by Tetsu Inada, fights in his own suit as DekaMaster. All the episode titles are in English, and the ten heroes are five men and five women. It pays tribute to Toei's Metal Hero police shows, from the Tokuso in its name to its birdlike top commander. It is the only series where every main hero goes by a nickname.",
         ],
         "legacy": [
@@ -724,7 +724,7 @@ HEISEI_SENTAI = [
             "Five Ozu siblings watch their mother transform to fight them, and she gives each of them a MagiPhone. Learning magic and working as a family, they take up her fight. The Ozu family is three brothers and two sisters. They had believed their father died on an expedition in Antarctica, and finding out the truth is part of the story.",
         ],
         "production": [
-            "Atsushi Maekawa was head writer, and Katsuya Watanabe a lead director. The series is about courage and family, and the siblings transform with the <strong>MagiPhone</strong>.",
+            "Atsushi Maekawa was head writer, and Katsuya Watanabe a lead director. The series is about courage and family, and the siblings transform with the MagiPhone.",
             "Magiranger was the last Super Sentai series made in the old 4:3 TV shape. Hikaru, the team's teacher, fights alongside them as MagiShine. Part of the opening was filmed in New Zealand, and that footage was reused in Mystic Force. It aired from February 13, 2005 to February 12, 2006.",
         ],
         "legacy": [
@@ -772,7 +772,7 @@ HEISEI_SENTAI = [
         ],
         "production": [
             "Boukenger is the 30th Super Sentai series and marked the franchise's 30th anniversary. Sho Aikawa was among its writers. It was the first Sentai series made and broadcast in 16:9 widescreen, and its monsters were designed after mecha from earlier series.",
-            "The heroes transform with the <strong>Accellular</strong> phone, and their GoGo Vehicles combine into <strong>DaiBouken</strong>. Bouken Silver uses the GoGo Changer.",
+            "The heroes transform with the Accellular phone, and their GoGo Vehicles combine into DaiBouken. Bouken Silver uses the GoGo Changer.",
         ],
         "legacy": [
             "Power Rangers Operation Overdrive was made from Boukenger footage, and the series aired in South Korea as Power Rangers Treasure Force.",
@@ -817,7 +817,7 @@ HEISEI_SENTAI = [
             "The Gekirangers learn from Master Sha-Fu to fight the Rin Juken Akugata, an evil school led by the powerful Rio. Later the brothers Retsu and Gou Fukami fight side by side, and Ken Hisatsu joins as GekiChopper. Bruce Ee later came to Japan and founded the hidden village of Jugenkyo.",
         ],
         "production": [
-            "Michiko Yokote was among the writers, and Shojiro Nakazawa a lead director. The heroes transform with the <strong>Geki Changer</strong>, and their Geki Beasts combine into <strong>GekiTohja</strong>.",
+            "Michiko Yokote was among the writers, and Shojiro Nakazawa a lead director. The heroes transform with the Geki Changer, and their Geki Beasts combine into GekiTohja.",
             "The team's teachers, the Fist Sages, are animal masters, and Ichiro Nagai voices Master Sha-Fu. It was the first series whose suits have no belts, and its robots are animal spirits instead of machines. Production began on September 29, 2006, and filming started a week later. Producer Hideaki Tsukada thanked manga such as Fist of the North Star and Dragon Ball for inspiring the series.",
         ],
         "legacy": [
@@ -861,7 +861,7 @@ HEISEI_SENTAI = [
         ],
         "production": [
             "Junki Takegami developed the series and wrote most of it, and Katsuya Watanabe directed. Episode titles follow a Grand Prix theme, with each one called a GP. The Go-On Wings made it the first series with two extra heroes, and the first with a female one.",
-            "The heroes transform with the <strong>Shift Changer</strong> or the <strong>Go-Phone</strong>, and the Engines combine into <strong>Engine-Oh</strong>. It aired from February 17, 2008 to February 8, 2009, alongside Kamen Rider Kiva.",
+            "The heroes transform with the Shift Changer or the Go-Phone, and the Engines combine into Engine-Oh. It aired from February 17, 2008 to February 8, 2009, alongside Kamen Rider Kiva.",
         ],
         "legacy": [
             "Power Rangers RPM was made from Go-onger footage, and the series aired in South Korea as Power Rangers Engine Force.",
@@ -908,7 +908,7 @@ HEISEI_SENTAI = [
             "The young lord Takeru Shiba calls four retainers to serve as the Shinkengers. Genta Umemori later joins as Shinken Gold, and the clan's history has a few surprises left for Takeru. The previous head of the clan gave his life to stop Doukoku, but Doukoku rises again to flood the world with the Sanzu River.",
         ],
         "production": [
-            "Yasuko Kobayashi wrote most of the series, which was the first Super Sentai show filmed in HD. The samurai transform by writing kanji with the <strong>ShodoPhone</strong>, and their Origami combine into <strong>ShinkenOh</strong>.",
+            "Yasuko Kobayashi wrote most of the series, which was the first Super Sentai show filmed in HD. The samurai transform by writing kanji with the ShodoPhone, and their Origami combine into ShinkenOh.",
             "In acts 20 and 21, Kamen Rider Decade crosses into the series. The movie The Fateful War was the first Japanese digital 3D film.",
             "Tori Matsuzaka played Takeru, and Runa Natsui joined late in the run as another Shinken Red, Kaoru Shiba.",
         ],
@@ -957,7 +957,7 @@ HEISEI_SENTAI = [
             "Staying with a boy named Nozomu Amachi and his father, the five fight as the Goseigers. They face three groups of enemies over the year and team up with the armored Gosei Knight. The angels come from three tribes, the Skick of the sky, the Landick of the land and the Seaick of the sea, and their first three enemy groups follow the same theme.",
         ],
         "production": [
-            "Michiko Yokote wrote most of the series. The angels transform by loading cards into the <strong>Tensouder</strong>. No member is officially the leader; episode 35 lets each one try the job, and the team decides to leave it that way.",
+            "Michiko Yokote wrote most of the series. The angels transform by loading cards into the Tensouder. No member is officially the leader; episode 35 lets each one try the job, and the team decides to leave it that way.",
             "Goseiger's team-up film with Gokaiger, 199 Hero Great Battle, was pushed back from May 21 to June 11, 2011 because of the Tōhoku earthquake. It was the first series where every hero uses cards, and the first whose devices announce every transformation and attack, now a series standard.",
         ],
         "legacy": [
@@ -1003,7 +1003,7 @@ HEISEI_SENTAI = [
             "Using Ranger Keys, the Gokaigers can transform into any earlier hero. Meanwhile the Space Empire Zangyack, under the emperor's son Warz Gill, invades Earth, and the pirates end up defending it. Marvelous's former crewmate Basco hunts the same treasure and sides with Zangyack.",
         ],
         "production": [
-            "Gokaiger is the 35th series and the franchise's 35th anniversary celebration. Naruhisa Arakawa wrote most of the episodes. The pirates transform with the <strong>Mobirates</strong>, and Gokai Silver uses the Gokai Cellular.",
+            "Gokaiger is the 35th series and the franchise's 35th anniversary celebration. Naruhisa Arakawa wrote most of the episodes. The pirates transform with the Mobirates, and Gokai Silver uses the Gokai Cellular.",
             "Many episodes bring back heroes from older series to grant their team's Greater Power. Gokai Silver was revealed at the end of 199 Hero Great Battle and joined in episode 17.",
         ],
         "legacy": [
@@ -1051,8 +1051,8 @@ HEISEI_SENTAI = [
             "Now the group Vaglass, led by the avatar Enter, steals Enetron energy to bring Messiah back. Each Go-Buster works with a robot partner called a Buddyroid, and Masato Jin and his Buddyroid Beet J. Stag join later.",
         ],
         "production": [
-            "Yasuko Kobayashi wrote most of the series, which has a spy movie and cyber technology theme. The heroes transform with the <strong>Morphin Brace</strong>.",
-            "Yutaka Izubuchi designed the villains, his first Sentai design work since Flashman in 1986. The Buster Machines combine into <strong>Go-Buster Oh</strong>. It was the first Sentai series to replace its opening theme partway through.",
+            "Yasuko Kobayashi wrote most of the series, which has a spy movie and cyber technology theme. The heroes transform with the Morphin Brace.",
+            "Yutaka Izubuchi designed the villains, his first Sentai design work since Flashman in 1986. The Buster Machines combine into Go-Buster Oh. It was the first Sentai series to replace its opening theme partway through.",
         ],
         "legacy": [
             "Go-Busters was adapted into Power Rangers Beast Morphers, which premiered on March 2, 2019. It aired in South Korea in 2013 as Power Rangers Go-Busters.",
@@ -1095,7 +1095,7 @@ HEISEI_SENTAI = [
             "Each candidate has to beat a giant robot dinosaur, a Zyudenryu, in a fight to earn its partnership. The five who succeed become the Kyoryugers, and more allies, past and present, join over the year. Torin and the Zyudenryu had already beaten the Deboth Army's first invasion, back in the age of the dinosaurs.",
         ],
         "production": [
-            "Riku Sanjo wrote every episode. Kyoryuger was the first Super Sentai series shot in full HD at 1080p, and its transformation uses the <strong>Gaburevolver</strong> and a samba dance.",
+            "Riku Sanjo wrote every episode. Kyoryuger was the first Super Sentai series shot in full HD at 1080p, and its transformation uses the Gaburevolver and a samba dance.",
             "Producer Takahito Ōmori said there is no yellow hero, and the blue hero is 32 years old. Papaya Suzuki choreographed the ending dance. It is the third dinosaur series after Zyuranger and Abaranger.",
         ],
         "legacy": [
@@ -1144,7 +1144,7 @@ HEISEI_SENTAI = [
             "Five childhood friends become the ToQgers and ride giant trains to fight back, even though none of them can remember anything past their childhood. Akira Nijino, a former Shadow Line monster, later joins them. Emperor Zet wants to swallow all light and plunge the world into darkness.",
         ],
         "production": [
-            "Yasuko Kobayashi developed the series. The heroes go by numbers instead of colors, and they can swap colors in battle using the <strong>ToQ Changer</strong>.",
+            "Yasuko Kobayashi developed the series. The heroes go by numbers instead of colors, and they can swap colors in battle using the ToQ Changer.",
             "Each hero appears as a child before transforming. In October 2014 the series won a special Japan Railway Award from Japan's transport ministry. Episodes first ended with a segment called Everybody's Train Corner, showing real trains from across Japan, which was cut from streaming and home video. Earlier series had train mecha, but ToQger was the first with a train theme for the whole team. It aired from February 16, 2014 to February 15, 2015.",
         ],
         "legacy": [
@@ -1191,7 +1191,7 @@ HEISEI_SENTAI = [
         ],
         "production": [
             "Kento Shimoyama was the lead writer. Ninninger aired during the franchise's 40th anniversary and pays tribute to Himitsu Sentai Gorenger. Shinobi 6 aired on April 5, 2015, exactly 40 years after Gorenger premiered. Its motto is \"Shinobi, but not hidden\".",
-            "Older actors Toshihiro Yashiba and Takashi Sasano were cast so the show would appeal to more than one generation. The heroes transform with the <strong>Ninja Ichibantou</strong>.",
+            "Older actors Toshihiro Yashiba and Takashi Sasano were cast so the show would appeal to more than one generation. The heroes transform with the Ninja Ichibantou.",
             "It is the third ninja series, after Kakuranger and Hurricaneger. It aired from February 22, 2015 to February 7, 2016, as the third and last ninja-themed Sentai series.",
         ],
         "legacy": [
@@ -1238,7 +1238,7 @@ HEISEI_SENTAI = [
             "Four Zyumans, Sela, Leo, Tusk and Amu, get stuck on Earth and join Yamato to fight. They need all six Champion's Proofs, which also let them transform, to get home. The Deathgaliens are led by Ginis and send their monsters from the ship Sagittari Ark.",
         ],
         "production": [
-            "Zyuohger is the 40th Super Sentai series and was part of the 40th anniversary. Junko Kōmura was the lead writer. The heroes transform with the <strong>Zyuoh Changer</strong>, and the robots are built from cube-shaped animals.",
+            "Zyuohger is the 40th Super Sentai series and was part of the 40th anniversary. Junko Kōmura was the lead writer. The heroes transform with the Zyuoh Changer, and the robots are built from cube-shaped animals.",
             "For the anniversary, the Gokaiger cast guest-starred in episodes 28 and 29. Episode 29, aired on September 11, 2016, was the franchise's 2,000th episode.",
         ],
         "legacy": [
@@ -1287,7 +1287,7 @@ HEISEI_SENTAI = [
         ],
         "production": [
             "Nobuhiro Mouri was among the writers. Kyuranger is the first Sentai series set in its own universe. It is the only one that starts with nine members, and its final count of twelve is the biggest team in the franchise.",
-            "Several members are aliens or androids played by voice actors, such as Kazuya Nakai as the wolf-man Garu. The heroes transform by putting Kyutama into the <strong>Seiza Blaster</strong>.",
+            "Several members are aliens or androids played by voice actors, such as Kazuya Nakai as the wolf-man Garu. The heroes transform by putting Kyutama into the Seiza Blaster.",
         ],
         "legacy": [
             "Kyuranger aired in South Korea as Power Rangers Galaxy Force. Its mecha footage was used in Power Rangers Cosmic Fury, which made its own Ranger suits.",
@@ -1345,7 +1345,7 @@ HEISEI_SENTAI = [
             "The Lupinrangers are gentleman thieves who work part-time at the Bistrot Jurer café. The Patrangers are police officers from the Global Special Police Organization, whose office is right next door. The thieves want the collection back, while the police want to arrest the Ganglar and recover it.",
         ],
         "production": [
-            "Junko Kōmura was among the writers. Not counting the team-up movies, it is the only series built around two different hero teams. Both sides transform with the <strong>VS Changer</strong>, a gun loaded with small VS Vehicles.",
+            "Junko Kōmura was among the writers. Not counting the team-up movies, it is the only series built around two different hero teams. Both sides transform with the VS Changer, a gun loaded with small VS Vehicles.",
             "It was the first Super Sentai TV series with no ending theme, and the last to air entirely in the Heisei era. Noël Takao, a special investigator, can become a member of either team.",
         ],
         "legacy": [

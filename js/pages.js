@@ -15,7 +15,7 @@ const PAGES = [
   { title: "Kamen Rider ZX (1982–1984)", url: "series/zx.html", keywords: "Kamen Rider ZX Ryo Murasame" },
   { title: "Kamen Rider Black (1987–1988)", url: "series/black.html", keywords: "Kamen Rider Black Kotaro Minami" },
   { title: "Kamen Rider Black RX (1988–1989)", url: "series/black-rx.html", keywords: "Kamen Rider Black RX Kotaro Minami" },
-  { title: "Kamen Rider Kuuga (2000–2001)", url: "series/kuuga.html", keywords: "Kamen Rider Kuuga Yusuke Godai, Detective Kaoru Ichijo" },
+  { title: "Kamen Rider Kuuga (2000–2001)", url: "series/kuuga.html", keywords: "Kamen Rider Kuuga Yusuke Godai, Kaoru Ichijo Kaoru Ichijo" },
   { title: "Kamen Rider Agito (2001–2002)", url: "series/agito.html", keywords: "Kamen Rider Agito Shouichi Tsugami, G3 / G3-X Makoto Hikawa, Kamen Rider Gills Ryo Ashihara" },
   { title: "Kamen Rider Ryuki (2002–2003)", url: "series/ryuki.html", keywords: "Kamen Rider Ryuki Shinji Kido, Kamen Rider Knight Ren Akiyama" },
   { title: "Kamen Rider 555 (Faiz) (2003–2004)", url: "series/faiz.html", keywords: "Kamen Rider Faiz Takumi Inui, Kamen Rider Kaixa Masato Kusaka" },

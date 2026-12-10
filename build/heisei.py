@@ -17,7 +17,7 @@ HEISEI = [
         ],
         "production": [
             "Kuuga brought Kamen Rider back to weekly TV after more than ten years and moved it to TV Asahi. Producer Shigenori Takatera and head writer Naruhisa Arakawa built the show like a police procedural, with realistic investigations, forensic detail, and violence treated as something serious rather than fun.",
-            "Kuuga's gimmick is <strong>color-coded forms</strong>: Mighty, Dragon, Pegasus, and Titan, each with different abilities and weapons. Form changes became a standard feature of nearly every series that followed. Toei had been planning a new Rider show since around 1996. Early titles included Kamen Rider XV and Kamen Rider Gaia, and an early plan for several Riders was folded into one hero with many forms.",
+            "Kuuga's gimmick is color-coded forms: Mighty, Dragon, Pegasus, and Titan, each with different abilities and weapons. Form changes became a standard feature of nearly every series that followed.",
         ],
         "legacy": [
             "Kuuga was the first series of the Heisei era. Its head writer Arakawa returned 26 years later as the head writer of Kamen Rider My-Th.",
@@ -29,7 +29,7 @@ HEISEI = [
         "riders": [
             {"name": "Kamen Rider Kuuga", "user": "Yusuke Godai", "actor": "Joe Odagiri", "role": "Main Rider",
              "desc": "A kind, easygoing adventurer who fights so that people can keep smiling, even though he hates violence. He switches between four colored forms to match each Gurongi."},
-            {"name": "Detective", "user": "Kaoru Ichijo", "actor": "Shingo Katsurayama", "role": "Hero ally",
+            {"name": "Kaoru Ichijo", "user": "Kaoru Ichijo", "actor": "Shingo Katsurayama", "role": "Hero ally",
              "desc": "A serious police detective who becomes Yusuke's closest partner and leads the police side of the fight against the Gurongi."},
         ],
     },
@@ -51,7 +51,7 @@ HEISEI = [
         ],
         "production": [
             "Agito was written by Toshiki Inoue and kept Kuuga's mature tone while introducing a three-Rider structure.",
-            "The series' gimmick is <strong>three kinds of Rider</strong>, each with a completely different origin: Agito's power is mystical, G3 is a police-built armor suit, and Gills is a biological change in Ryo's body. It aired on TV Asahi from January 28, 2001 to January 27, 2002, as the franchise's 30th anniversary series. The story is set two years after Kuuga's, in the same world.",
+            "The series' gimmick is three kinds of Rider, each with a completely different origin: Agito's power is mystical, G3 is a police-built armor suit, and Gills is a biological change in Ryo's body. It aired on TV Asahi from January 28, 2001 to January 27, 2002, as the franchise's 30th anniversary series. The story is set two years after Kuuga's, in the same world.",
         ],
         "legacy": [
             "Agito splits its story between three heroes who do not fully trust each other. Many later Heisei shows also gave their extra Riders separate goals.",
@@ -87,7 +87,7 @@ HEISEI = [
         ],
         "production": [
             "Ryuki was written mainly by Yasuko Kobayashi. Its battle royale premise was controversial at the time, since it showed Riders fighting and killing each other.",
-            "The series' gimmick is the <strong>Advent Cards</strong>. Each Rider carries a card deck and loads cards into a visor, such as Ryuki's Drag Visor, to call weapons, special attacks, and the Contract Monster he is partnered with. A TV special, <em>13 Riders</em>, retold the story with a different ending. Its card theme was inspired by Yu-Gi-Oh. The show was first meant to have 50 Riders, one challenging the hero each week, but the number was cut to 13, and only 10 appear in the TV series.",
+            "The series' gimmick is the Advent Cards. Each Rider carries a card deck and loads cards into a visor, such as Ryuki's Drag Visor, to call weapons, special attacks, and the Contract Monster he is partnered with. A TV special, <em>13 Riders</em>, retold the story with a different ending. Its card theme was inspired by Yu-Gi-Oh. The show was first meant to have 50 Riders, one challenging the hero each week, but the number was cut to 13, and only 10 appear in the TV series.",
         ],
         "legacy": [
             "Ryuki was adapted for American TV as <em>Kamen Rider: Dragon Knight</em>, which won the 2010 Daytime Emmy Award for Outstanding Stunt Coordination.",
@@ -123,7 +123,7 @@ HEISEI = [
         ],
         "production": [
             "Toshiki Inoue wrote the entire series. Faiz's suit has glowing red lines, called the Photon Stream, that carry energy around his body.",
-            "Faiz's gimmick is the <strong>Faiz Phone</strong>: the hero transforms by dialing the code 5-5-5 into a mobile phone and slotting it into his belt. It aired on TV Asahi from January 26, 2003 to January 18, 2004, alongside Abaranger. Each Rider Gear's phone code is a pun: 5-5-5 sounds like Faiz, Kaixa's 9-1-3 can be read as Ka-I-Sa, and Delta's 3-3-3 stands for the triangle shape of the Greek letter.",
+            "Faiz's gimmick is the Faiz Phone: the hero transforms by dialing the code 5-5-5 into a mobile phone and slotting it into his belt. It aired on TV Asahi from January 26, 2003 to January 18, 2004, alongside Abaranger. Each Rider Gear's phone code is a pun: 5-5-5 sounds like Faiz, Kaixa's 9-1-3 can be read as Ka-I-Sa, and Delta's 3-3-3 stands for the triangle shape of the Greek letter.",
         ],
         "legacy": [
             "Faiz tells a morally gray story, in which many of the monsters are sympathetic and many of the humans are not.",
@@ -158,7 +158,7 @@ HEISEI = [
         ],
         "production": [
             "Blade's rough first half led to a writer change, with Sho Aikawa taking over from Shoji Imai partway through the series. The second half has a tighter story that ends with Kenzaki giving up his humanity to save a friend.",
-            "The gimmick is the <strong>Rouse Cards</strong>, a deck themed on playing cards. Each sealed Undead becomes a card, and the Riders use the cards to power their attacks. It aired on TV Asahi from January 25, 2004 to January 23, 2005. On top of the usual insect theme, each Rider is assigned one suit from a deck of cards.",
+            "The gimmick is the Rouse Cards, a deck themed on playing cards. Each sealed Undead becomes a card, and the Riders use the cards to power their attacks. It aired on TV Asahi from January 25, 2004 to January 23, 2005. On top of the usual insect theme, each Rider is assigned one suit from a deck of cards.",
         ],
         "legacy": [
             "Blade's early episodes became a long-running fan meme because of muffled dialogue such as \"Ore no karada wa boroboro da\".",
@@ -197,7 +197,7 @@ HEISEI = [
         "production": [
             "Hibiki is the most unusual series of the Heisei era. Its heroes are not called Kamen Riders in the story, and the show focused on training and everyday life rather than constant action.",
             "Partway through, producer Shigenori Takatera was replaced by Shinichiro Shirakura, and writers Tsuyoshi Kida and Shinji Ohishi were replaced by Toshiki Inoue and Shoji Yonemura. The final part shifted to a more traditional style, a change that divided fans.",
-            "The gimmick is <strong>music</strong>. The Oni transform with a tuning fork instead of a belt, and they fight with drums, a trumpet, and a guitar. It aired from January 30, 2005 to January 22, 2006, alongside Magiranger. In the story the Oni work for Takeshi, a secret group founded two centuries earlier in Yoshino, Nara, and every Oni's name ends in -ki, which means oni.",
+            "The gimmick is music. The Oni transform with a tuning fork instead of a belt, and they fight with drums, a trumpet, and a guitar. It aired from January 30, 2005 to January 22, 2006, alongside Magiranger. In the story the Oni work for Takeshi, a secret group founded two centuries earlier in Yoshino, Nara, and every Oni's name ends in -ki, which means oni.",
         ],
         "legacy": [
             "Hibiki is the best example of a Rider who does not use a transformation belt.",
@@ -233,7 +233,7 @@ HEISEI = [
         ],
         "production": [
             "Kabuto was the franchise's 35th anniversary series. The show used stylish effects to film its high-speed fights.",
-            "Its gimmicks are the <strong>Zecters</strong>, insect-shaped devices that attach to each Rider's belt, plus two moves: <strong>Cast Off</strong>, where the Rider sheds heavy armor to reveal a faster form, and <strong>Clock Up</strong>, which lets Riders move at super speed. It aired on TV Asahi from January 29, 2006 to January 21, 2007, alongside Boukenger, and ran for 49 episodes.",
+            "Its gimmicks are the Zecters, insect-shaped devices that attach to each Rider's belt, plus two moves: Cast Off, where the Rider sheds heavy armor to reveal a faster form, and Clock Up, which lets Riders move at super speed. It aired on TV Asahi from January 29, 2006 to January 21, 2007, alongside Boukenger, and ran for 49 episodes.",
         ],
         "legacy": [
             "Souji often points to the sky and says he walks the path of heaven, and the line became his signature.",
@@ -271,7 +271,7 @@ HEISEI = [
         ],
         "production": [
             "Den-O was written by Yasuko Kobayashi and leaned heavily into comedy, with the Imagin acting like a bickering found family. Its lighter tone surprised fans after several darker years.",
-            "The gimmick is <strong>possession</strong>: Ryotaro swipes his Rider Pass over his belt, and whichever Imagin is inside him decides which form Den-O takes. It aired on TV Asahi from January 28, 2007 to January 20, 2008, alongside Gekiranger. Takeru Satoh was the first Rider lead born in the Heisei period.",
+            "The gimmick is possession: Ryotaro swipes his Rider Pass over his belt, and whichever Imagin is inside him decides which form Den-O takes. It aired on TV Asahi from January 28, 2007 to January 20, 2008, alongside Gekiranger. Takeru Satoh was the first Rider lead born in the Heisei period.",
         ],
         "legacy": [
             "Den-O kept returning in films for years after it ended, including the three-part <em>Cho-Den-O Trilogy</em> in 2010.",
@@ -308,7 +308,7 @@ HEISEI = [
         ],
         "production": [
             "Toshiki Inoue wrote the series, which uses two parallel timelines connected by music and family secrets.",
-            "The gimmick is <strong>Kivat-bat the 3rd</strong>, a talking bat whose bite transforms Wataru. Kiva's armor is held in place by chains that keep his power sealed. It premiered on January 27, 2008, alongside Go-onger, and was promoted with horror-film themes. The story is split between Wataru in the present and his father Otoya in 1986, 22 years earlier.",
+            "The gimmick is Kivat-bat the 3rd, a talking bat whose bite transforms Wataru. Kiva's armor is held in place by chains that keep his power sealed. It premiered on January 27, 2008, alongside Go-onger, and was promoted with horror-film themes. The story is split between Wataru in the present and his father Otoya in 1986, 22 years earlier.",
         ],
         "legacy": [
             "Kiva's father and son structure made it unusual among Rider shows.",
@@ -343,7 +343,7 @@ HEISEI = [
         ],
         "production": [
             "Decade was made for the tenth anniversary of the Heisei Riders. Its short 31-episode run let the next series, W, begin in September instead of January, a schedule the franchise still follows. Its cliffhanger ending pushed viewers to see a film, which frustrated many fans.",
-            "The gimmick is the <strong>Rider Cards</strong>: Tsukasa loads a card into his Decadriver to turn into any of the earlier Heisei Riders.",
+            "The gimmick is the Rider Cards: Tsukasa loads a card into his Decadriver to turn into any of the earlier Heisei Riders.",
         ],
         "legacy": [
             "Decade began the tradition of anniversary series that bring back past Riders, later continued by Zi-O.",
@@ -380,7 +380,7 @@ HEISEI = [
         ],
         "production": [
             "W was the first series of the second phase of Heisei Riders and the first to premiere in September. It was written by Riku Sanjo, with Ryuta Tasaki as main director. Its two-episode case format made it easy for new viewers to follow.",
-            "The gimmick is the <strong>Gaia Memories</strong>. Shotaro and Philip each supply a Memory to the Double Driver, and different pairs of Memories give W different forms. It aired from September 6, 2009 to August 29, 2010, first alongside Shinkenger and then Goseiger. W first appeared at a 10th anniversary live event and in the film All Riders vs. Dai-Shocker before its premiere.",
+            "The gimmick is the Gaia Memories. Shotaro and Philip each supply a Memory to the Double Driver, and different pairs of Memories give W different forms. It aired from September 6, 2009 to August 29, 2010, first alongside Shinkenger and then Goseiger. W first appeared at a 10th anniversary live event and in the film All Riders vs. Dai-Shocker before its premiere.",
         ],
         "legacy": [
             "Accel and Eternal later got their own stories in the spin-off <em>Kamen Rider W Returns</em>.",
@@ -417,7 +417,7 @@ HEISEI = [
         ],
         "production": [
             "Yasuko Kobayashi wrote the series, and its themes centered on desire and what people truly want.",
-            "The gimmick is the <strong>Core Medals</strong>. OOO combines three animal medals, one for the head, arms, and legs. The basic combination is TaToBa (hawk, tiger, grasshopper). It aired from September 5, 2010 to August 28, 2011. Its monsters were designed by Yutaka Izubuchi, who designed Agito's Lords, and Tamotsu Shinohara, who designed the monsters of Ryuki, Faiz and Kiva.",
+            "The gimmick is the Core Medals. OOO combines three animal medals, one for the head, arms, and legs. The basic combination is TaToBa (hawk, tiger, grasshopper). It aired from September 5, 2010 to August 28, 2011. Its monsters were designed by Yutaka Izubuchi, who designed Agito's Lords, and Tamotsu Shinohara, who designed the monsters of Ryuki, Faiz and Kiva.",
         ],
         "legacy": [
             "The story centers on the partnership between Eiji and Ankh, which the 10th anniversary film returned to.",
@@ -454,7 +454,7 @@ HEISEI = [
         ],
         "production": [
             "Fourze was the 40th anniversary series and was written by Kazuki Nakashima. It also marked 50 years of human spaceflight, and its school setting and friendship theme gave it a bright, energetic tone.",
-            "The gimmick is the <strong>Astro Switches</strong>. There are 40 of them, and Fourze can use up to four at once to add attachments to his arms and legs. It began airing on September 4, 2011. Kazuki Nakashima was known for the anime Gurren Lagann, monster designer Kia Asamiya for the manga Silent Moebius, and main director Koichi Sakamoto had worked on the American Power Rangers.",
+            "The gimmick is the Astro Switches. There are 40 of them, and Fourze can use up to four at once to add attachments to his arms and legs. It began airing on September 4, 2011. Kazuki Nakashima was known for the anime Gurren Lagann, monster designer Kia Asamiya for the manga Silent Moebius, and main director Koichi Sakamoto had worked on the American Power Rangers.",
         ],
         "legacy": [
             "Fourze first appeared in the OOO film before his own series began, a handoff that later series repeated. The crossover film Movie War Mega Max, released on December 10, 2011, introduced Kamen Rider Nadeshiko, the first schoolgirl Rider. To promote their 2012 films, Fourze and Crayon Shin-chan aired four short crossover episodes in each other's time slots. A manga version was drawn by Ryo Takamisaki, the artist of MegaMan NT Warrior. Producer Hideaki Tsukada wrote a novel, Ama High Grad-Uation, set after the final episode.",
@@ -487,7 +487,7 @@ HEISEI = [
         ],
         "production": [
             "Wizard's four elemental forms were tied to gemstones, giving the suits a jewel-like design.",
-            "The gimmick is the <strong>Wizard Rings</strong>. Haruto wears a ring and holds it up to a hand-shaped belt buckle to transform or cast spells. It began airing on TV Asahi on September 2, 2012, with Tsuyoshi Kida as main writer. The series revolves around magic, rings and gemstones.",
+            "The gimmick is the Wizard Rings. Haruto wears a ring and holds it up to a hand-shaped belt buckle to transform or cast spells. It began airing on TV Asahi on September 2, 2012, with Tsuyoshi Kida as main writer. The series revolves around magic, rings and gemstones.",
         ],
         "legacy": [
             "Wizard ran 53 episodes, longer than most of its era, so its successor Gaim began in October.",
@@ -521,7 +521,7 @@ HEISEI = [
         ],
         "production": [
             "Gaim was written by Gen Urobuchi, known for the anime Puella Magi Madoka Magica. His darker, plot-driven style created a series with many Riders, shifting alliances, and serious stakes.",
-            "The gimmick is the <strong>Lockseeds</strong>. Each Armored Rider locks a fruit-shaped padlock into the Sengoku Driver to gain fruit-themed samurai armor. Ryuta Tasaki directed, and the series began on October 6, 2013, alongside Kyoryuger and then ToQger.",
+            "The gimmick is the Lockseeds. Each Armored Rider locks a fruit-shaped padlock into the Sengoku Driver to gain fruit-themed samurai armor. Ryuta Tasaki directed, and the series began on October 6, 2013, alongside Kyoryuger and then ToQger.",
         ],
         "legacy": [
             "Gaim has a large cast of Riders, and many of them change sides during the story.",
@@ -558,7 +558,7 @@ HEISEI = [
         ],
         "production": [
             "Riku Sanjo returned as head writer after W. Drive is the Rider who drives a car, the Tridoron, instead of riding a motorcycle.",
-            "The gimmick is the <strong>Shift Cars</strong>, small cars that change Drive's form and weapons. It premiered on TV Asahi on October 5, 2014, with Ryuta Tasaki as director.",
+            "The gimmick is the Shift Cars, small cars that change Drive's form and weapons. It premiered on TV Asahi on October 5, 2014, with Ryuta Tasaki as director.",
         ],
         "legacy": [
             "Drive mixes its fights with police cases, and Chaser, a Roidmude, slowly becomes a hero.",
@@ -595,7 +595,7 @@ HEISEI = [
         ],
         "production": [
             "Takuro Fukuda wrote the series. Its spirit theme and historical heroes made each new form a mini history lesson.",
-            "The gimmick is the <strong>Eyecons</strong>, eyeball-shaped items that hold the souls of famous people. Using one in the Ghost Driver gives Takeru a form based on that hero. It premiered on TV Asahi on October 4, 2015, with Satoshi Morota as director, airing alongside Ninninger and then Zyuohger.",
+            "The gimmick is the Eyecons, eyeball-shaped items that hold the souls of famous people. Using one in the Ghost Driver gives Takeru a form based on that hero. It premiered on TV Asahi on October 4, 2015, with Satoshi Morota as director, airing alongside Ninninger and then Zyuohger.",
         ],
         "legacy": [
             "Ghost's message about living life fully gave it a warm, sincere tone.",
@@ -632,7 +632,7 @@ HEISEI = [
         ],
         "production": [
             "Yuya Takahashi wrote the series, which became known for intense twists, and its colorful designs are styled after video games.",
-            "The gimmick is the <strong>Rider Gashats</strong>, cartridges that each hold a different video game. Inserting one into the Gamer Driver loads that game's powers, and the Riders level up as the series goes on. It was the franchise's 45th anniversary series and premiered on October 2, 2016, alongside Zyuohger and later Kyuranger.",
+            "The gimmick is the Rider Gashats, cartridges that each hold a different video game. Inserting one into the Gamer Driver loads that game's powers, and the Riders level up as the series goes on. It was the franchise's 45th anniversary series and premiered on October 2, 2016, alongside Zyuohger and later Kyuranger.",
         ],
         "legacy": [
             "Ex-Aid's short 45-episode run returned the franchise to its schedule of starting in early September.",
@@ -671,7 +671,7 @@ HEISEI = [
         ],
         "production": [
             "Shogo Muto wrote the series, which has a serialized war plot.",
-            "The gimmick is the <strong>Fullbottles</strong>. Build puts two bottles into his belt, and matching pairs, such as rabbit and tank, are called Best Matches. It premiered on September 3, 2017, and is the first Rider series with a science theme. The rabbit and tank pairing for the main form was suggested by Takahito Omori, who found the combination interesting.",
+            "The gimmick is the Fullbottles. Build puts two bottles into his belt, and matching pairs, such as rabbit and tank, are called Best Matches. It premiered on September 3, 2017, and is the first Rider series with a science theme. The rabbit and tank pairing for the main form was suggested by Takahito Omori, who found the combination interesting.",
         ],
         "legacy": [
             "Build's story continued in the <em>New World</em> spin-off films in 2019, which focused on Cross-Z and Grease.",
@@ -711,7 +711,7 @@ HEISEI = [
         ],
         "production": [
             "Zi-O was the final series of the Heisei era. Kento Shimoyama wrote the series, which celebrated the past 20 years with many returning actors.",
-            "The gimmick is the <strong>Ridewatches</strong>, watch-shaped items that each hold the power of an earlier Heisei Rider. Sougo collects them to unlock armor based on those Riders. It premiered on September 2, 2018, alongside Lupinranger VS Patranger.",
+            "The gimmick is the Ridewatches, watch-shaped items that each hold the power of an earlier Heisei Rider. Sougo collects them to unlock armor based on those Riders. It premiered on September 2, 2018, alongside Lupinranger VS Patranger.",
         ],
         "legacy": [
             "Zi-O closed the Heisei era, which ended in April 2019 when Emperor Akihito stepped down.",

@@ -841,3 +841,14 @@ h1, h2, h3 {
 .article .infobox-title::before {
   display: none;
 }
+
+/* Very narrow phones: keep only the red eyes so the search box has room */
+@media (max-width: 420px) {
+  .logo-text {
+    display: none;
+  }
+
+  .eye:nth-child(2) {
+    margin-right: 0;
+  }
+}

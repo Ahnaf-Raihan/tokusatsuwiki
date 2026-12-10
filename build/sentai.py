@@ -107,7 +107,7 @@ SENTAI = [
         ],
         "production": [
             "Battle Fever J was made by Toei with Marvel Comics, which is credited as a co-creator. It was the first series to use the name \"Super Sentai\". Battle Kenya was played by Kenji Ohba, who later starred in Space Sheriff Gavan.",
-            "It introduced the <strong>giant robot</strong>, the Battle Fever Robo, which became a standard part of every Sentai show after it. The team transforms by spinning and shouting \"Fever!\", and each member has a dance style linked to their country.",
+            "It introduced the giant robot, the Battle Fever Robo, which became a standard part of every Sentai show after it. The team transforms by spinning and shouting \"Fever!\", and each member has a dance style linked to their country.",
             "Two members were replaced during the run. Miss America's Diane Martin was succeeded by Maria Nagisa in episode 24, and Battle Cossack's Kensaku Shiraishi died in episode 33 and was replaced by Makoto Jin.",
         ],
         "legacy": [
@@ -194,7 +194,7 @@ SENTAI = [
         ],
         "production": [
             "Sun Vulcan was developed by Shozo Uehara, who wrote most of the episodes. It was the first Sentai series that is a direct sequel to the one before it, with Queen Hedrian from Denjiman returning.",
-            "It was the only all-male Sentai team and the first with fewer than five members. Its <strong>Sun Vulcan Robo</strong> was the first Sentai robot formed by combining two vehicles.",
+            "It was the only all-male Sentai team and the first with fewer than five members. Its Sun Vulcan Robo was the first Sentai robot formed by combining two vehicles.",
             "Vul Eagle was recast partway through: Ryusuke Owashi leaves in episode 23, and Takayuki Hiba takes his place. The first Vul Eagle's actor was a singer who left to record a new album. The title is a pun: sun sounds like san, the Japanese word for three, matching the three-man team.",
         ],
         "legacy": [
@@ -234,7 +234,7 @@ SENTAI = [
         ],
         "production": [
             "Goggle-V was the first series developed by Hirohisa Soda, who wrote most of the episodes and became the franchise's main writer through the 1980s.",
-            "Its <strong>Goggle Robo</strong> forms from three vehicles, the Goggle Jet, Goggle Tank, and Goggle Dump, which are carried into battle by the flying fortress Goggle Caesar. Its first planned title was Mirai Sentai Miraiman. It was the first series to announce its title at the start of the opening credits, and the last whose heroes wore cloth suits with scarves. Its TV rating was 12.3%.",
+            "Its Goggle Robo forms from three vehicles, the Goggle Jet, Goggle Tank, and Goggle Dump, which are carried into battle by the flying fortress Goggle Caesar. Its first planned title was Mirai Sentai Miraiman. It was the first series to announce its title at the start of the opening credits, and the last whose heroes wore cloth suits with scarves. Its TV rating was 12.3%.",
         ],
         "legacy": [
             "Goggle Red was one of the red heroes who appeared in Gaoranger vs. Super Sentai.",
@@ -275,7 +275,7 @@ SENTAI = [
         ],
         "production": [
             "Dynaman was developed by Hirohisa Soda. It was the first Sentai series with full spandex costumes, dropping the capes and scarves of earlier teams. Dyna Yellow was first planned as an orange hero.",
-            "The <strong>Dyna Robo</strong> forms from two vehicles, Dyna Mach and Dyna Garry, which are stored in the flying fortress Dy Jupiter. Each battle ends with the team's explosive \"Super Dynamite\" attack.",
+            "The Dyna Robo forms from two vehicles, Dyna Mach and Dyna Garry, which are stored in the flying fortress Dy Jupiter. Each battle ends with the team's explosive \"Super Dynamite\" attack.",
         ],
         "legacy": [
             "In 1988, Dynaman reached American TV in an unusual way: USA Network's late-night program Night Flight aired a short comedy dub that made fun of the show.",
@@ -359,7 +359,7 @@ SENTAI = [
         ],
         "production": [
             "Changeman was developed and written by Hirohisa Soda, with music by Tatsumi Yano. It ran 55 episodes. Its working title was Uchu Sentai Cosmoman, and Change Mermaid is the first female White hero.",
-            "Each member is themed on a mythical creature: the dragon, gryphon, pegasus, mermaid, and phoenix. Their <strong>Change Robo</strong> forms from three vehicles, a jet, a helicopter, and a land vehicle. Because filming on the next series ran late, Changeman was extended and ran from February 2, 1985 to February 22, 1986, more than a year.",
+            "Each member is themed on a mythical creature: the dragon, gryphon, pegasus, mermaid, and phoenix. Their Change Robo forms from three vehicles, a jet, a helicopter, and a land vehicle. Because filming on the next series ran late, Changeman was extended and ran from February 2, 1985 to February 22, 1986, more than a year.",
         ],
         "legacy": [
             "Changeman aired in Brazil on Rede Manchete starting in 1988, and it was also broadcast in Thailand and South Korea. Changeman is the only Sentai series with two movies about its own team. It was the first with both a White and a Pink hero in the core team, which did not happen again until Ninninger 30 years later. In Power Rangers Super Megaforce its suits appear under the name Blitz. It also marked the acting debuts of Kana Fujieda and Kazuoki Takahashi.",
@@ -400,7 +400,7 @@ SENTAI = [
         ],
         "production": [
             "Flashman was developed by Hirohisa Soda and directed mainly by Minoru Yamada. Its music was composed by Kohei Tanaka.",
-            "The team transforms by calling out the name of their <strong>Prism Flash</strong> device. Their giant robot, <strong>Flash King</strong>, is formed from several jets and vehicles. Flashman was the first Sentai series with a second robot, Great Titan. It was the first team without a mentor, and the first whose heroes did not grow up on Earth. When it aired, Flashman was billed as the 10th Super Sentai series, counting from Gorenger.",
+            "The team transforms by calling out the name of their Prism Flash device. Their giant robot, Flash King, is formed from several jets and vehicles. Flashman was the first Sentai series with a second robot, Great Titan. It was the first team without a mentor, and the first whose heroes did not grow up on Earth. When it aired, Flashman was billed as the 10th Super Sentai series, counting from Gorenger.",
         ],
         "legacy": [
             "Flashman was the last series whose team name did not include the word Sentai.",
@@ -442,7 +442,7 @@ SENTAI = [
         ],
         "production": [
             "Maskman was developed and written by Hirohisa Soda and directed mainly by Takao Nagaishi. Its opening theme was sung by Hironobu Kageyama.",
-            "The team calls \"Aura Mask!\" and uses the <strong>Masking Brace</strong> to transform. Besides their main robot, <strong>Great Five</strong>, they later gain a second robot, <strong>Galaxy Robo</strong>.",
+            "The team calls \"Aura Mask!\" and uses the Masking Brace to transform. Besides their main robot, Great Five, they later gain a second robot, Galaxy Robo.",
             "Ryo Asuka, a former student of Sugata, appears as X1 Mask. He is credited as the franchise's first extra hero beyond the main team, an early version of the later \"sixth ranger\".",
         ],
         "legacy": [
@@ -486,7 +486,7 @@ SENTAI = [
         ],
         "production": [
             "Liveman was developed by Hirohisa Soda and directed mainly by Takao Nagaishi. It was the series that crossed from the Showa era into the Heisei era: episode 44 was the first episode aired in the Heisei period.",
-            "The team transforms with the two-piece <strong>Twin Brace</strong>. When the second robot, <strong>Live Boxer</strong>, combines with <strong>Live Robo</strong> to form Super Live Robo, it becomes the first Sentai robot made from two giant robots.",
+            "The team transforms with the two-piece Twin Brace. When the second robot, Live Boxer, combines with Live Robo to form Super Live Robo, it becomes the first Sentai robot made from two giant robots.",
             "French singer and TV host Dorothee appears as a guest, playing Dr. Dorothee.",
         ],
         "legacy": [

@@ -18,7 +18,7 @@ SHOWA = [
         "production": [
             "In 1970, MBS asked Toei for a new show that would pull in viewers. Toei producer Toru Hirayama proposed a masked hero and brought in manga artist Shotaro Ishinomori to design him. Early concepts included a skull-faced hero called Skull Man before the design settled on a grasshopper, a creature tied to nature that fit the show's theme of a hero fighting for the natural world against a technology-driven enemy. Masaru Igami was the main writer.",
             "During production, lead actor Hiroshi Fujioka was badly injured in a motorcycle accident on set. The staff kept the show going by introducing Hayato Ichimonji as Kamen Rider 2. Ichimonji's transformation was given a dramatic pose and the spoken cue \"Henshin!\". Calling out that word while posing has been part of the franchise ever since. Fujioka later returned, and the two Riders appeared together as the \"Double Riders\".",
-            "The <strong>Typhoon belt</strong> was the show's big toy. Popy, a Bandai company, sold a light-up version that is commonly reported to have sold about 3.8 million units. The theme song, \"Let's Go!! Rider Kick,\" was composed by Shunsuke Kikuchi with lyrics by Ishinomori, and Fujioka sang the original version.",
+            "The Typhoon belt was the show's big toy. Popy, a Bandai company, sold a light-up version that is commonly reported to have sold about 3.8 million units. The theme song, \"Let's Go!! Rider Kick,\" was composed by Shunsuke Kikuchi with lyrics by Ishinomori, and Fujioka sang the original version.",
         ],
         "legacy": [
             "The show was an enormous success and set off the 1970s \"henshin boom\", a wave of transforming-hero programs on Japanese television. Toy belts, Rider cards packaged with snacks, and the Rider Kick all became cultural fixtures. Nearly every core idea of the franchise, from the belt to the hero born from the enemy's power, comes from this first series.",
@@ -57,7 +57,7 @@ SHOWA = [
         ],
         "production": [
             "V3 was planned as a direct continuation of the original show, keeping its writers and producers. It established the idea that each new series introduces a new numbered Rider while the older Riders remain part of the same world and can return as guests.",
-            "The series' gimmick was mystery. Instead of showing all of V3's abilities at once, the show revealed his <strong>26 secret powers</strong> gradually, which gave each new episode a reason to watch for the next trick. Every episode opens with a narration introducing Shiro as an altered human who was mortally wounded by Destron. It aired on MBS and NET from February 17, 1973 to February 9, 1974.",
+            "The series' gimmick was mystery. Instead of showing all of V3's abilities at once, the show revealed his 26 secret powers gradually, which gave each new episode a reason to watch for the next trick. Every episode opens with a narration introducing Shiro as an altered human who was mortally wounded by Destron. It aired on MBS and NET from February 17, 1973 to February 9, 1974.",
         ],
         "legacy": [
             "V3 also introduced Riderman, who starts out working for the villains and has only part of a Rider's powers. Later series would often give their secondary Riders this kind of mixed loyalty.",
@@ -92,7 +92,7 @@ SHOWA = [
         ],
         "production": [
             "Masaru Igami and Shukei Nagasaka shared the writing. The series used the new word \"Kaizorg\" for its hero instead of the earlier term for a modified human.",
-            "X's gimmick is the <strong>Ridol</strong>, a weapon stored in his belt that changes into four shapes: the Ridol Stick, Ridol Whip, Ridol Rope, and Long Ball. Ryo Hayami starred as Keisuke Jin, and Hayato Ichimonji and Shiro Kazami appeared as guests.",
+            "X's gimmick is the Ridol, a weapon stored in his belt that changes into four shapes: the Ridol Stick, Ridol Whip, Ridol Rope, and Long Ball. Ryo Hayami starred as Keisuke Jin, and Hayato Ichimonji and Shiro Kazami appeared as guests.",
         ],
         "legacy": [
             "With his weapon and his sea-based powers, X was a step away from the original grasshopper formula. Later Showa Riders kept moving in that direction, each with a more distinct power set and look.",
@@ -123,7 +123,7 @@ SHOWA = [
             "His first enemy is the Geddon organization, which wants the Gigi Armlet's power. After Geddon falls, the Garanda Empire of Great Emperor Zero takes over. Zero holds the Gaga Armlet, the Gigi Armlet's twin, and Amazon can only beat him by uniting both armlets.",
         ],
         "production": [
-            "Amazon is very different from earlier Riders: he is not a cyborg, he fights by biting and clawing, and his power is mystical rather than scientific. His gimmick is the pair of <strong>Incan armlets</strong>, Gigi and Gaga, which hold the key to his strength.",
+            "Amazon is very different from earlier Riders: he is not a cyborg, he fights by biting and clawing, and his power is mystical rather than scientific. His gimmick is the pair of Incan armlets, Gigi and Gaga, which hold the key to his strength.",
             "The series was cut short at 24 episodes, the shortest run in the franchise, because MBS changed its network affiliation in 1975, which forced a reshuffle of its programming. Amazon was the first Rider not based on a grasshopper. His look came from a large lizard such as a Komodo dragon.",
         ],
         "legacy": [
@@ -157,7 +157,7 @@ SHOWA = [
         ],
         "production": [
             "Stronger was designed as a heroic, bombastic show with a loud, confident lead. It was intended as the last Kamen Rider series for a while, and its finale gathering all seven Riders served as a send-off before the franchise went on a break from 1976 to 1979.",
-            "The series' upgrade gimmick is <strong>Charge Up</strong>. After surgery in episode 31, Stronger can power up into a stronger form, but he must use the extra power within a minute or he will explode. It aired on TBS and MBS from April 5 to December 27, 1975.",
+            "The series' upgrade gimmick is Charge Up. After surgery in episode 31, Stronger can power up into a stronger form, but he must use the extra power within a minute or he will explode. It aired on TBS and MBS from April 5 to December 27, 1975.",
         ],
         "legacy": [
             "Tackle was one of the first women to fight beside a Kamen Rider as a hero, and she gives her life protecting Stronger. The Delza Army's supreme commander turns out to be the true form of the Shocker leader. A week after the finale, on January 3, 1976, the 45-minute special All Together! Seven Kamen Riders!! looked back on every Rider so far.",
@@ -190,7 +190,7 @@ SHOWA = [
         ],
         "production": [
             "After a three-year break, the franchise returned with a back-to-basics series that was simply titled \"Kamen Rider\" in Japan. Fans and later official material call it Skyrider to tell it apart from the 1971 show. Its first episodes deliberately echo the original's darker tone.",
-            "Masaru Igami wrote the first 24 episodes, and Takashi Ezure took over from episode 25. The hero's gimmick is flight: the <strong>Sailing Jump</strong>, based on the locust, lets Skyrider glide through the sky.",
+            "Masaru Igami wrote the first 24 episodes, and Takashi Ezure took over from episode 25. The hero's gimmick is flight: the Sailing Jump, based on the locust, lets Skyrider glide through the sky.",
             "The new mentor, Genjiro Tani, was created because the actor who played the earlier mentor Tobei Tachibana declined to return.",
         ],
         "legacy": [
@@ -223,7 +223,7 @@ SHOWA = [
         ],
         "production": [
             "Takashi Ezure was the main writer, with Masaru Igami writing some episodes.",
-            "Super-1's gimmick is the <strong>Five Hands</strong>: swappable gauntlets that give him different powers, such as the red Power Hands for super strength. The idea of switching tools for different powers became central to later Rider toys. It aired on MBS from October 17, 1980 to October 3, 1981.",
+            "Super-1's gimmick is the Five Hands: swappable gauntlets that give him different powers, such as the red Power Hands for super strength. The idea of switching tools for different powers became central to later Rider toys. It aired on MBS from October 17, 1980 to October 3, 1981.",
         ],
         "legacy": [
             "Super-1 was the last full-length Showa series of its run. After it ended, the franchise left regular TV until Kamen Rider Black in 1987, apart from the 1984 ZX special. Its 1981 movie, produced by Toru Hirayama, has Super-1 protect children from a mountain village that Dogma attacked to steal the Flying Dragon Fortress. RPN-9 aired it in the Philippines as Masked Rider Super One from 1983 to 1984. It also reached Indonesia in 1995 on RCTI, with new theme songs in place of the originals.",
@@ -287,7 +287,7 @@ SHOWA = [
         ],
         "production": [
             "Black was a reboot that stood apart from the earlier Riders, with a darker, more grounded tone and a design that looked more like a living insect than a costume. It was a deliberate return to the horror roots of the 1971 show.",
-            "Shozo Uehara wrote the early episodes, and Noboru Sugimura took over as main writer from episode 13. The series' gimmick is the <strong>Kingstone</strong>, a power source built into Kotaro's body rather than a removable device.",
+            "Shozo Uehara wrote the early episodes, and Noboru Sugimura took over as main writer from episode 13. The series' gimmick is the Kingstone, a power source built into Kotaro's body rather than a removable device.",
         ],
         "legacy": [
             "Black was reimagined in 2022 as <em>Kamen Rider Black Sun</em>, a mature ten-episode streaming series directed by Kazuya Shiraishi.",
@@ -321,7 +321,7 @@ SHOWA = [
         ],
         "production": [
             "RX was the first time a Rider starred in two series in a row. The Showa period of Japanese history ended in January 1989 while RX was on air, but the series is still counted as the final entry in the franchise's Showa era. Takashi Ezure was the main writer.",
-            "RX's gimmick is <strong>form changes</strong>: in a fight he can switch between RX, the armored Robo Rider, and the liquid Bio Rider to match the enemy. It aired on MBS, TBS and other JNN stations from October 23, 1988 to September 24, 1989. It was also the first TV series since the 1984 ZX special to team its hero up with the earlier Riders.",
+            "RX's gimmick is form changes: in a fight he can switch between RX, the armored Robo Rider, and the liquid Bio Rider to match the enemy. It aired on MBS, TBS and other JNN stations from October 23, 1988 to September 24, 1989. It was also the first TV series since the 1984 ZX special to team its hero up with the earlier Riders.",
         ],
         "legacy": [
             "RX has a reputation among fans for how overpowered its hero is, since he gains new forms for almost every problem. After it ended, the franchise moved to films such as Shin Kamen Rider: Prologue (1992), Kamen Rider ZO (1993), and Kamen Rider J (1994) before returning to TV with Kuuga in 2000.",

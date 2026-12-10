@@ -23,9 +23,9 @@ def sentai_era(name):
 
 
 SENTAI_ERAS = [
-    ("Showa", "1975–1988", sentai_era("Showa")),
+    ("Showa", "1975–1989", sentai_era("Showa")),
     ("Heisei", "1989–2019", sentai_era("Heisei")),
-    ("Reiwa", "2019–2025", sentai_era("Reiwa")),
+    ("Reiwa", "2019–2026", sentai_era("Reiwa")),
 ]
 
 # Franchises shown in the sidebar. Each era is (name, years, list of series).
@@ -104,7 +104,7 @@ def page(title, root, body):
 <body data-root="{root}">
 <header class="topbar">
   <button class="menu-button" id="menu-button" aria-label="Open menu">☰</button>
-  <a class="logo" href="{root}index.html"><span class="eye"></span><span class="eye"></span>HENSHIN<b>WIKI</b></a>
+  <a class="logo" href="{root}index.html" aria-label="Henshin Wiki home"><span class="eye"></span><span class="eye"></span><span class="logo-text">HENSHIN<b>WIKI</b></span></a>
   <div class="search">
     <input type="search" id="search" placeholder="Search series, heroes, franchises" autocomplete="off">
     <ul id="search-results"></ul>
@@ -206,6 +206,10 @@ def rider_cards(series_slug, riders, heading="Riders"):
     cards = ""
     for r in riders:
         played = f' · played by {esc(r["actor"])}' if r["actor"] else ""
+        user_line = esc(r["user"]) + played
+        # Allies whose card title is already their name only need the actor
+        if r["name"] == r["user"] and r["actor"]:
+            user_line = f'Played by {esc(r["actor"])}'
         role_class = ROLE_STYLE.get(r["role"], r["role"].lower().replace(" ", "-"))
         # Heroes get a full-body image if one exists; allies who are not heroes do not
         image = ""
@@ -215,7 +219,7 @@ def rider_cards(series_slug, riders, heading="Riders"):
 {image}
 <p class="rider-role">{esc(r["role"])}</p>
 <h3>{esc(r["name"])}</h3>
-<p class="rider-user">{esc(r["user"])}{played}</p>
+<p class="rider-user">{user_line}</p>
 <p>{esc(r["desc"])}</p>
 </article>"""
     anchor = heading.lower()

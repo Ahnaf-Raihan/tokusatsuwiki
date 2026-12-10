@@ -17,7 +17,7 @@ REIWA = [
         ],
         "production": [
             "Zero-One opened the Reiwa era and brought back the grasshopper motif of the original Rider. Japan's COVID-19 state of emergency stopped filming in April 2020 after episode 39 had wrapped, and shooting started again under new safety rules after the emergency ended in late May. The series ran 45 episodes.",
-            "The gimmick is the <strong>Progrise Keys</strong>, key-shaped items holding data from animals. Aruto presses a key's button, scans it on his belt, then opens it and slots it in, and each key gives Zero-One a different animal-based form. Producer Takahito Omori visited tech institutes and spoke with AI experts while planning the show in 2018. The name began as Rei-One, short for Reiwa's first Rider, and since rei can also be read as zero, it became Zero-One.",
+            "The gimmick is the Progrise Keys, key-shaped items holding data from animals. Aruto presses a key's button, scans it on his belt, then opens it and slots it in, and each key gives Zero-One a different animal-based form. Producer Takahito Omori visited tech institutes and spoke with AI experts while planning the show in 2018. The name began as Rei-One, short for Reiwa's first Rider, and since rei can also be read as zero, it became Zero-One.",
         ],
         "legacy": [
             "The series asks whether an AI can have a heart and what humans and machines owe each other. In 2021, Shout! Factory released Zero-One on Blu-ray in North America, the first Kamen Rider series to get that kind of release there.",
@@ -56,7 +56,7 @@ REIWA = [
         ],
         "production": [
             "Saber was filmed during the COVID-19 pandemic under strict safety rules. Its run overlapped with the franchise's 50th anniversary in 2021.",
-            "The gimmick is the <strong>Wonder Ride Books</strong>, small books based on fairy tales, animals, and legends. The swordsmen load them into their sword belts to transform, and they can share books with each other. It premiered on September 6, 2020, and was announced with at least ten Riders planned. Its theme song, ALMIGHTY, opens each episode.",
+            "The gimmick is the Wonder Ride Books, small books based on fairy tales, animals, and legends. The swordsmen load them into their sword belts to transform, and they can share books with each other. It premiered on September 6, 2020, and was announced with at least ten Riders planned. Its theme song, ALMIGHTY, opens each episode.",
         ],
         "legacy": [
             "Saber has one of the largest Rider casts in the franchise, with many swordsmen.",
@@ -95,7 +95,7 @@ REIWA = [
         ],
         "production": [
             "Revice was the franchise's 50th anniversary series. Its main Rider is two characters at once: Ikki as Revi and his demon partner Vice, who appears beside him in a separate suit.",
-            "The gimmick is the <strong>Vistamps</strong>, stamp-shaped items holding the genes of animals and dinosaurs. Ikki presses a Vistamp onto his belt like an office stamp to transform, and the family's Riders can trade Vistamps with each other. Vice can turn into a hoverbike based on the real XTurismo hoverbike made by A.L.I. Technologies. The opening theme, liveDevil, is performed by Da-iCE with Subaru Kimura.",
+            "The gimmick is the Vistamps, stamp-shaped items holding the genes of animals and dinosaurs. Ikki presses a Vistamp onto his belt like an office stamp to transform, and the family's Riders can trade Vistamps with each other. Vice can turn into a hoverbike based on the real XTurismo hoverbike made by A.L.I. Technologies. The opening theme, liveDevil, is performed by Da-iCE with Subaru Kimura.",
         ],
         "legacy": [
             "The series focuses on family, with all three Igarashi siblings becoming Riders.",
@@ -137,7 +137,7 @@ REIWA = [
         ],
         "production": [
             "Yuya Takahashi returned as head writer after Ex-Aid and Zero-One. Each arc is one Desire Grand Prix tournament, with new rules each time.",
-            "The gimmick is the <strong>Raise Buckles</strong>. Players get random buckles, and each one adds armor to either the upper or the lower half of the body. Mixing them makes combinations, such as Magnum on top and Boost on the bottom. It premiered on September 4, 2022. It drew on battle royale games and shows such as Fortnite, The Hunger Games and Squid Game, along with Kamen Rider Ryuki.",
+            "The gimmick is the Raise Buckles. Players get random buckles, and each one adds armor to either the upper or the lower half of the body. Mixing them makes combinations, such as Magnum on top and Boost on the bottom. It premiered on September 4, 2022. It drew on battle royale games and shows such as Fortnite, The Hunger Games and Squid Game, along with Kamen Rider Ryuki.",
         ],
         "legacy": [
             "Geats appeared with the Revice cast in a crossover film before its own series began.",
@@ -177,7 +177,7 @@ REIWA = [
         ],
         "production": [
             "Yuko Hasegawa was head writer.",
-            "The gimmick is the <strong>Ride Chemy Cards</strong>. Each Chemy lives in a card, and Gotchard loads two at a time into his belt, so his form depends on which two Chemies he pairs. It premiered on September 3, 2023, and was the first series with an alchemy theme. Its opening theme, CHEMY x STORY, is by the rock band Back-On, and from episode 17 a new version was performed with the band Flow.",
+            "The gimmick is the Ride Chemy Cards. Each Chemy lives in a card, and Gotchard loads two at a time into his belt, so his form depends on which two Chemies he pairs. It premiered on September 3, 2023, and was the first series with an alchemy theme. Its opening theme, CHEMY x STORY, is by the rock band Back-On, and from episode 17 a new version was performed with the band Flow.",
         ],
         "legacy": [
             "Gotchard has a bright, school-based setting, with friendship between humans and Chemies at its center.",
@@ -213,7 +213,7 @@ REIWA = [
         ],
         "production": [
             "Junko Kōmura was head writer, with Teruaki Sugihara as main director. Its cute snack theme hides a dark horror story.",
-            "The gimmick is the <strong>Gochizo</strong>, little creatures born when Shoma eats sweets. He feeds them into the mouth-shaped belt on his stomach to transform, and each snack, such as gummies or chips, gives a different form. It premiered on September 1, 2024, and its opening theme, Got Boost?, is performed by Fantastics from Exile Tribe.",
+            "The gimmick is the Gochizo, little creatures born when Shoma eats sweets. He feeds them into the mouth-shaped belt on his stomach to transform, and each snack, such as gummies or chips, gives a different form. It premiered on September 1, 2024, and its opening theme, Got Boost?, is performed by Fantastics from Exile Tribe.",
         ],
         "legacy": [
             "The series ended in August 2025 with Shoma defeating his brother Lango.",
@@ -250,7 +250,7 @@ REIWA = [
         ],
         "production": [
             "Yuya Takahashi wrote every episode, and Kazuya Kamihoriuchi was main director. ZEZTZ was the first Kamen Rider series to get a global simulcast, airing at the same time in North America, the UK, Australia, and New Zealand.",
-            "The gimmick is the <strong>Capsems</strong>, capsules that Baku loads into the ZEZTZ Driver. He was the first main Rider to wear his Driver across the chest instead of the waist. It ran from September 7, 2025 to August 30, 2026, and its opening theme, VISIONS, is performed by NAQT VANE.",
+            "The gimmick is the Capsems, capsules that Baku loads into the ZEZTZ Driver. He was the first main Rider to wear his Driver across the chest instead of the waist. It ran from September 7, 2025 to August 30, 2026, and its opening theme, VISIONS, is performed by NAQT VANE.",
         ],
         "legacy": [
             "ZEZTZ was the last Rider series to air alongside a Super Sentai show. Its producers designed it with first-time international viewers in mind.",
@@ -286,7 +286,7 @@ REIWA = [
         ],
         "production": [
             "My-Th is the 55th anniversary series of the franchise and the eighth Reiwa series. Head writer Naruhisa Arakawa previously led Kamen Rider Kuuga. My-Th is the first main Rider based on a mouse.",
-            "The gimmick is the <strong>Ride Eggs</strong>. Worn on the chest, the My-Th Driver turns Sora into My-Th when he inserts a Ride Egg. Worn on the waist with a separate buckle, the same Driver creates a different Rider. Toei filed the trademark on April 2, 2026, and announced the series the next day at a press conference for the 55th anniversary. Ikuho Akiya plays Sora, and THE RAMPAGE from EXILE TRIBE performs the opening theme, One Shot. It premiered on TV Asahi on September 6, 2026.",
+            "The gimmick is the Ride Eggs. Worn on the chest, the My-Th Driver turns Sora into My-Th when he inserts a Ride Egg. Worn on the waist with a separate buckle, the same Driver creates a different Rider. Toei filed the trademark on April 2, 2026, and announced the series the next day at a press conference for the 55th anniversary. Ikuho Akiya plays Sora, and THE RAMPAGE from EXILE TRIBE performs the opening theme, One Shot. It premiered on TV Asahi on September 6, 2026.",
         ],
         "legacy": [
             "The series plays with the Chinese zodiac legend in which the rat tricks the cat. Here, the cat leads the zodiac and the mouse is the hero.",

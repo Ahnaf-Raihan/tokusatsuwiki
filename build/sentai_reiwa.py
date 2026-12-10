@@ -21,7 +21,7 @@ REIWA_SENTAI = [
             "A new generation of Ryusoul knights takes up the fight as the Ryusoulgers, with giant dinosaur partners called Kishiryu. Ui Tatsui and her father Naohisa help them in the modern world.",
         ],
         "production": [
-            "Junpei Yamaoka wrote most of the episodes. The knights transform with the <strong>Ryusoul Changer</strong>, and the Kishiryu combine into <strong>KishiRyuOh</strong>.",
+            "Junpei Yamaoka wrote most of the episodes. The knights transform with the Ryusoul Changer, and the Kishiryu combine into KishiRyuOh.",
             "Ryusoulger is the only Sentai series with a knight theme, and the fourth and last with dinosaurs. It began airing in the Heisei era, so it is sometimes called the last Heisei series, but most of it aired in Reiwa, and its movie was the first Reiwa-era Super Sentai film. It was the first series with a Brown hero, and the first whose core heroes debuted in different shows.",
         ],
         "legacy": [
@@ -67,7 +67,7 @@ REIWA_SENTAI = [
             "Five people with that \"Kiramental\" become the Kiramagers, backed by CARAT, a private group founded by Muryo Hakataminami. Later Muryo's long-lost older brother Takamichi joins as Kiramai Silver. The first four are the artist Juru Atsuta, esports player Tametomo Imizu, athlete Sena Hayami and actor Shiguru Oshikiri.",
         ],
         "production": [
-            "Kiramager was the first Super Sentai series to air entirely in the Reiwa era, and the first to start with three giant robots. The heroes transform with the <strong>Kiramai Changer</strong>, and living vehicles called Mashin combine into <strong>Kiramaizin</strong>.",
+            "Kiramager was the first Super Sentai series to air entirely in the Reiwa era, and the first to start with three giant robots. The heroes transform with the Kiramai Changer, and living vehicles called Mashin combine into Kiramaizin.",
             "The COVID-19 pandemic hit during the first season. Production stopped after lead actor Rio Komiya tested positive in March 2020, and the show paused after episode 10 in May. Specials filled the gap until filming restarted on June 1, and episode 11 aired on June 21.",
             "The summer movie, Be-Bop Dream, was also postponed and came out in February 2021. It premiered on March 8, 2020, and its main motifs are genies, gemstones and vehicles.",
         ],
@@ -116,8 +116,8 @@ REIWA_SENTAI = [
         ],
         "production": [
             "Zenkaiger marked the franchise's 45th anniversary. It is the second special anniversary series after Gokaiger, and Junko Kōmura wrote most of it. The title comes from the phrase \"Zenryoku Zenkai\", meaning full throttle.",
-            "The Kikainoids' hero forms are based on older Sentai robots: Daizyuzin, GaoKing, MagiKing and DaiBouken. Kaito transforms with the <strong>Geartlinger</strong>, and he is white so he stands out in crossovers.",
-            "The team combines into <strong>ZenkaiOh</strong>. An early plan for human-sized combined forms was dropped and later reused for Donbrothers.",
+            "The Kikainoids' hero forms are based on older Sentai robots: Daizyuzin, GaoKing, MagiKing and DaiBouken. Kaito transforms with the Geartlinger, and he is white so he stands out in crossovers.",
+            "The team combines into ZenkaiOh. An early plan for human-sized combined forms was dropped and later reused for Donbrothers.",
         ],
         "legacy": [
             "Zenkaiger shared a crossover film with Kamen Rider Saber in 2021, made for Super Sentai's 45th anniversary and Kamen Rider's 50th.",
@@ -162,7 +162,7 @@ REIWA_SENTAI = [
             "Taro and four strangers fight as the Donbrothers, and Jiro Momotani joins them later. They also have to deal with the Nouto, who seal Hitotsuki hosts away, and the rival warrior Don Murasame. Kaito Goshikida secretly helps them from his coffee shop, Donbura.",
         ],
         "production": [
-            "Toshiki Inoue was the main writer. The story is loosely based on the folktale Momotarō, and the heroes transform with the <strong>Donblaster</strong>.",
+            "Toshiki Inoue was the main writer. The story is loosely based on the folktale Momotarō, and the heroes transform with the Donblaster.",
             "Donbrothers was the first series in the franchise to use on-set virtual production. Two of the heroes have non-human proportions when transformed and are animated in CG.",
             "Don Momotaro first appeared in Zenkaiger episode 42, and Donbrothers premiered one week after Zenkaiger ended. Kaito Goshikida returns as Zenkaizer Black.",
         ],
@@ -211,7 +211,7 @@ REIWA_SENTAI = [
             "Gira and the rulers of the other kingdoms become the King-Ohgers, linked to the giant guardian Legend King-Ohger. They fight the insect-like Bug Naraku until the war ends in peace. Two years later a new threat arrives from space, the Galactinsect King Dagded Dujardin.",
         ],
         "production": [
-            "Minato Takano wrote nearly all of the series, and production started about a year and a half ahead. It is the only Sentai series where every main hero has both an insect and a royalty theme. The heroes transform with the <strong>OhgerCalibur</strong>.",
+            "Minato Takano wrote nearly all of the series, and production started about a year and a half ahead. It is the only Sentai series where every main hero has both an insect and a royalty theme. The heroes transform with the OhgerCalibur.",
             "Much of the fantasy world was filmed with virtual production on LED walls built with Sony PCL. For Kyoryuger's 10th anniversary, the Kyoryuger cast came back for episodes 32 and 33.",
         ],
         "legacy": [
@@ -259,7 +259,7 @@ REIWA_SENTAI = [
         ],
         "production": [
             "Atsuhiro Tomioka was among the writers. Masaaki Endoh sang the opening theme, and Bundorio's voice actor Rica Matsumoto sang the ending, \"Kotsukotsu-Pon-Pon\".",
-            "The heroes transform with the <strong>Boonboom Changer</strong>. It is the seventh vehicle-themed Sentai series, and the last. It aired from March 3, 2024 to February 9, 2025. Its film, Promise the Circuit, came out on July 26, 2024.",
+            "The heroes transform with the Boonboom Changer. It is the seventh vehicle-themed Sentai series, and the last. It aired from March 3, 2024 to February 9, 2025. Its film, Promise the Circuit, came out on July 26, 2024.",
         ],
         "legacy": [
             "The Boonboomgers met the King-Ohgers in a 2025 V-Cinema and the Gozyugers in 2026.",
@@ -304,11 +304,11 @@ REIWA_SENTAI = [
         ],
         "production": [
             "Gozyuger was made for the franchise's 50th anniversary and is the third special anniversary series, after Gokaiger and Zenkaiger. Akiko Inoue was head writer. The Universe Warriors are past heroes played by different actors.",
-            "The heroes transform with a <strong>Sentai Ring</strong>, and Gozyu Unicorn is the first woman in a core team to be the Black hero. In November 2025 Toei ended its contract with Maya Imamori, who played Sumino, and Kohaku Shida, Oni Sister in Donbrothers, took over the role. It is the first series to use katakana in its prefix, and the first with battle royale fights between Sentai heroes.",
+            "The heroes transform with a Sentai Ring, and Gozyu Unicorn is the first woman in a core team to be the Black hero. In November 2025 Toei ended its contract with Maya Imamori, who played Sumino, and Kohaku Shida, Oni Sister in Donbrothers, took over the role. It is the first series to use katakana in its prefix, and the first with battle royale fights between Sentai heroes.",
         ],
         "legacy": [
-            "TV Asahi announced on November 23, 2025 that Super Sentai would go on hiatus after Gozyuger. A new Toei franchise, Project R.E.D., took over the time slot in February 2026, starting with Super Space Sheriff Gavan Infinity.",
-            "Toei's Shinichiro Shirakura said there were no immediate plans for a new series, but did not rule out a return. The hiatus after Gozyuger is the first break in Sentai TV since the gap between J.A.K.Q. and Battle Fever J. It was also the first series to fully recast a main hero partway through.",
+            "In late November 2025, TV Asahi confirmed that Super Sentai would end with Gozyuger. A new Toei franchise, Project R.E.D., took over the time slot in February 2026, starting with Super Space Sheriff Gavan Infinity.",
+            "Toei's Shinichiro Shirakura later said the break is a hiatus, with no immediate plans for a new series but a possible return. The hiatus after Gozyuger is the first break in Sentai TV since the gap between J.A.K.Q. and Battle Fever J. It was also the first series to fully recast a main hero partway through.",
         ],
         "films": [
             ("No.1 Sentai Gozyuger: TegaSword's Resurrection", "2025", "the series' own film"),
