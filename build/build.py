@@ -5,25 +5,47 @@ import re
 from showa import SHOWA
 from heisei import HEISEI
 from reiwa import REIWA
+from sentai import SENTAI
 from hubs import TOKUSATSU, KAMEN_RIDER, SUPER_SENTAI, ULTRAMAN
 
 # The site is built into the folder above this one (the repo root)
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
-ALL_SERIES = SHOWA + HEISEI + REIWA
 ERAS = [
     ("Showa", "1971–1989", SHOWA),
     ("Heisei", "2000–2019", HEISEI),
     ("Reiwa", "2019–present", REIWA),
 ]
 
-# Franchises shown in the sidebar. Each era is (name, years, list of series).
-# A franchise with no eras shows as a plain link. To add Super Sentai or
-# Ultraman series later, give them eras here just like Kamen Rider.
-FRANCHISES = [
-    {"name": "Kamen Rider", "page": "kamen-rider.html", "eras": ERAS},
-    {"name": "Super Sentai", "page": "super-sentai.html", "eras": []},
-    {"name": "Ultraman", "page": "ultraman.html", "eras": []},
+
+def sentai_era(name):
+    return [s for s in SENTAI if s["era"] == name]
+
+
+SENTAI_ERAS = [
+    ("Showa", "1975–1988", sentai_era("Showa")),
+    ("Heisei", "1989–2019", sentai_era("Heisei")),
+    ("Reiwa", "2019–2025", sentai_era("Reiwa")),
 ]
+
+# Franchises shown in the sidebar. Each era is (name, years, list of series).
+# A franchise with no eras shows as a plain link.
+# "team" is the heading of the hero cards on its series pages.
+KAMEN_RIDER_INFO = {"name": "Kamen Rider", "page": "kamen-rider.html", "eras": ERAS,
+                    "series": SHOWA + HEISEI + REIWA, "team": "Riders"}
+SUPER_SENTAI_INFO = {"name": "Super Sentai", "page": "super-sentai.html", "eras": SENTAI_ERAS,
+                     "series": SENTAI, "team": "Team"}
+FRANCHISES = [
+    KAMEN_RIDER_INFO,
+    SUPER_SENTAI_INFO,
+    {"name": "Ultraman", "page": "ultraman.html", "eras": [], "series": []},
+]
+ALL_SERIES = KAMEN_RIDER_INFO["series"] + SUPER_SENTAI_INFO["series"]
+for s in SENTAI:
+    s["franchise"] = "sentai"
+
+# Every series page lives in series/, so two series can never share a slug
+slugs = [s["slug"] for s in ALL_SERIES]
+assert len(slugs) == len(set(slugs)), "Two series share a slug"
 
 
 def esc(text):
@@ -53,6 +75,8 @@ def sidebar(root):
         # Franchise dropdown: the name opens the page, the arrow opens the list
         lines.append(f'<details class="franchise"><summary>{link}</summary>')
         for era, years, series_list in franchise["eras"]:
+            if not series_list:
+                continue  # era not written yet
             lines.append(f'<details class="era"><summary>{era} <span class="years">{years}</span></summary>')
             for s in series_list:
                 lines.append(f'<a href="{root}series/{s["slug"]}.html">{esc(s["title"])}{face(root, s["slug"])}</a>')
@@ -69,7 +93,7 @@ def page(title, root, body):
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)} | Henshin Wiki</title>
-<meta name="claude:search" content="A Fandom-style fan wiki about Japanese tokusatsu. It has overview pages on tokusatsu, Kamen Rider, Super Sentai and Ultraman, plus a page for every Kamen Rider series with an infobox, synopsis, production notes and Rider cards. Dark black, red and green design with a sidebar and search box.">
+<meta name="claude:search" content="A Fandom-style fan wiki about Japanese tokusatsu. It has overview pages on tokusatsu, Kamen Rider, Super Sentai and Ultraman, plus a page for every Kamen Rider and Super Sentai series with an infobox, synopsis, production notes and hero cards. Dark black, red and green design with a sidebar and search box.">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/chakra-petch@5/600.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/chakra-petch@5/700.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans@5/400.css">
@@ -81,7 +105,7 @@ def page(title, root, body):
   <button class="menu-button" id="menu-button" aria-label="Open menu">☰</button>
   <a class="logo" href="{root}index.html"><span class="eye"></span><span class="eye"></span>HENSHIN<b>WIKI</b></a>
   <div class="search">
-    <input type="search" id="search" placeholder="Search series, Riders, franchises" autocomplete="off">
+    <input type="search" id="search" placeholder="Search series, heroes, franchises" autocomplete="off">
     <ul id="search-results"></ul>
   </div>
 </header>
@@ -117,6 +141,8 @@ TV_ASAHI_CREDIT = "© Ishimori Pro / TV Asahi / ADK EM / Toei"
 
 
 def series_credit(s):
+    if s.get("franchise") == "sentai":
+        return "© Toei"
     if s["era"] == "Showa":
         return SHOWA_CREDIT
     return TV_ASAHI_CREDIT
@@ -171,12 +197,16 @@ def rider_image(series_slug, rider_name):
     return series_slug + "-" + re.sub(r"[^a-z0-9]+", "-", rider_name.lower()).strip("-")
 
 
-def rider_cards(series_slug, riders):
+# Card colors: Sentai roles reuse the Kamen Rider card styles
+ROLE_STYLE = {"Team leader": "main-rider", "Team member": "secondary-rider", "Extra hero": "secondary-rider"}
+
+
+def rider_cards(series_slug, riders, heading="Riders"):
     cards = ""
     for r in riders:
         played = f' · played by {esc(r["actor"])}' if r["actor"] else ""
-        role_class = r["role"].lower().replace(" ", "-")
-        # Riders get a full-body image; allies who are not Riders do not
+        role_class = ROLE_STYLE.get(r["role"], r["role"].lower().replace(" ", "-"))
+        # Heroes get a full-body image if one exists; allies who are not heroes do not
         image = ""
         if r["role"] != "Hero ally":
             image = f'<img class="rider-image" src="../images/riders/{rider_image(series_slug, r["name"])}.jpg" alt="{esc(r["name"])}" loading="lazy" onerror="this.remove()">'
@@ -187,18 +217,22 @@ def rider_cards(series_slug, riders):
 <p class="rider-user">{esc(r["user"])}{played}</p>
 <p>{esc(r["desc"])}</p>
 </article>"""
-    return f'<section id="riders"><h2>Riders</h2><div class="rider-grid">{cards}</div></section>'
+    anchor = heading.lower()
+    return f'<section id="{anchor}"><h2>{esc(heading)}</h2><div class="rider-grid">{cards}</div></section>'
 
 
-def series_page(s, index):
+def series_page(s, index, franchise):
+    # index is the series' position within its own franchise, so the
+    # previous and next links never jump to the other franchise
     root = "../"
+    series_list = franchise["series"]
     previous_link = ""
     next_link = ""
     if index > 0:
-        p = ALL_SERIES[index - 1]
+        p = series_list[index - 1]
         previous_link = f'<a class="prev" href="{p["slug"]}.html"><small>Previous series</small>{esc(p["title"])}</a>'
-    if index < len(ALL_SERIES) - 1:
-        n = ALL_SERIES[index + 1]
+    if index < len(series_list) - 1:
+        n = series_list[index + 1]
         next_link = f'<a class="next" href="{n["slug"]}.html"><small>Next series</small>{esc(n["title"])}</a>'
 
     notice = ""
@@ -212,18 +246,20 @@ def series_page(s, index):
         ("Episodes", s["episodes"]),
         ("Network", s["network"]),
         ("Head writer", s.get("writer", "")),
-        ("Motif", s["motif"]),
-        ("Transformation", s["device"]),
     ]
+    if franchise is SUPER_SENTAI_INFO:
+        rows += [("Team motif", s["motif"]), ("Transformation", s["device"]), ("Giant robot", s.get("robot", ""))]
+    else:
+        rows += [("Motif", s["motif"]), ("Transformation", s["device"])]
 
     # "legacy" replaces the old "background" key; series not updated yet still use "background"
     legacy = s.get("legacy", s.get("background", []))
     headings = ["Synopsis", "Production", "Legacy"]
     if s.get("films"):
         headings.append("Films and spin-offs")
-    headings.append("Riders")
+    headings.append(franchise["team"])
 
-    body = f"""<p class="breadcrumb"><a href="../index.html">Home</a> › <a href="../kamen-rider.html">Kamen Rider</a> › <a href="../kamen-rider.html#{s["era"].lower()}">{s["era"]} era</a></p>
+    body = f"""<p class="breadcrumb"><a href="../index.html">Home</a> › <a href="../{franchise["page"]}">{franchise["name"]}</a> › <a href="../{franchise["page"]}#{s["era"].lower()}">{s["era"]} era</a></p>
 <h1>{esc(s["title"])}</h1>
 <p class="subtitle"><span lang="ja">{esc(s["jp"])}</span> · {esc(s["years"])}</p>
 {notice}
@@ -233,7 +269,7 @@ def series_page(s, index):
 {section("Production", s["production"], raw=True)}
 {section("Legacy", legacy, raw=True)}
 {films_list(s.get("films", []))}
-{rider_cards(s["slug"], s["riders"])}
+{rider_cards(s["slug"], s["riders"], franchise["team"])}
 <nav class="series-nav">{previous_link}{next_link}</nav>
 """
     return page(s["title"], root, body)
@@ -246,15 +282,15 @@ def series_table(series_list):
     return f'<table class="series-table"><thead><tr><th>Series</th><th>Years</th><th>Motif</th></tr></thead><tbody>{rows}</tbody></table>'
 
 
-def hub_page(data, filename):
+def hub_page(data, filename, eras=()):
     root = ""
     headings = [heading for heading, paragraphs in data["sections"]]
     sections_html = ""
     for heading, paragraphs in data["sections"]:
         sections_html += section(heading, paragraphs, raw=True)
 
-    if data.get("series_lists"):
-        for era, years, series_list in ERAS:
+    for era, years, series_list in eras:
+        if series_list:
             sections_html += f'<section id="{era.lower()}"><h3>{era} era ({years})</h3>{series_table(series_list)}</section>'
 
     body = f"""<p class="breadcrumb"><a href="index.html">Home</a> › {esc(data["title"])}</p>
@@ -289,18 +325,29 @@ def featured_series():
 </section>"""
 
 
-def home_page():
-    era_blocks = ""
-    for era, years, series_list in ERAS:
+def era_blocks(eras, prefix):
+    # One block of series chips per era; the franchise name is dropped from each title
+    blocks = ""
+    for era, years, series_list in eras:
+        if not series_list:
+            continue
         links = ""
         for s in series_list:
-            links += f'<a href="series/{s["slug"]}.html">{esc(s["title"].replace("Kamen Rider ", ""))}{face("", s["slug"])}</a>'
-        era_blocks += f'<div class="era-block"><h3>{era} <span>{years}</span></h3><div class="chips">{links}</div></div>'
+            links += f'<a href="series/{s["slug"]}.html">{esc(s["title"].replace(prefix, ""))}{face("", s["slug"])}</a>'
+        blocks += f'<div class="era-block"><h3>{era} <span>{years}</span></h3><div class="chips">{links}</div></div>'
+    return blocks
+
+
+def home_page():
+    sentai_blocks = era_blocks(SENTAI_ERAS, "")
+    sentai_section = ""
+    if sentai_blocks:
+        sentai_section = f"<h2>Every Super Sentai series</h2>\n{sentai_blocks}"
 
     body = f"""<section class="hero">
   <p class="hero-kicker">変身 · The tokusatsu encyclopedia</p>
   <h1>Henshin Wiki</h1>
-  <p>A fan-made guide to Japanese special-effects heroes: where they came from, how they were made, and every Kamen Rider series from 1971 to today.</p>
+  <p>A fan-made guide to Japanese special-effects heroes: where they came from, how they were made, and every Kamen Rider and Super Sentai series.</p>
 </section>
 <div class="portal-grid">
   <a class="portal" href="tokusatsu.html"><small>Start here</small><strong>Tokusatsu</strong><span>The genre, its history, and the henshin hero.</span></a>
@@ -310,11 +357,12 @@ def home_page():
 </div>
 <section class="about">
 <h2>About this wiki</h2>
-<p>Henshin Wiki is a student fan project that explains Japanese special-effects heroes to people who are new to them. Every Kamen Rider series has its own page covering the story, how the show was made, its legacy, and its heroes, with a focus on each series' transformation gimmick. Start with <a href="tokusatsu.html">Tokusatsu</a> for the basics, or jump straight to any series below.</p>
+<p>Henshin Wiki is a student fan project that explains Japanese special-effects heroes to people who are new to them. Every Kamen Rider and Super Sentai series has its own page covering the story, how the show was made, its legacy, and its heroes, with a focus on each series' transformation gimmick. Start with <a href="tokusatsu.html">Tokusatsu</a> for the basics, or jump straight to any series below.</p>
 </section>
 {featured_series()}
 <h2>Every Kamen Rider series</h2>
-{era_blocks}
+{era_blocks(ERAS, "Kamen Rider ")}
+{sentai_section}
 """
     with open(os.path.join(OUT, "index.html"), "w", encoding="utf-8") as f:
         f.write(page("Home", "", body))
@@ -357,12 +405,13 @@ def main():
 
     home_page()
     hub_page(TOKUSATSU, "tokusatsu.html")
-    hub_page(KAMEN_RIDER, "kamen-rider.html")
-    hub_page(SUPER_SENTAI, "super-sentai.html")
+    hub_page(KAMEN_RIDER, "kamen-rider.html", ERAS)
+    hub_page(SUPER_SENTAI, "super-sentai.html", SENTAI_ERAS)
     hub_page(ULTRAMAN, "ultraman.html")
-    for index, s in enumerate(ALL_SERIES):
-        with open(os.path.join(OUT, "series", s["slug"] + ".html"), "w", encoding="utf-8") as f:
-            f.write(series_page(s, index))
+    for franchise in [KAMEN_RIDER_INFO, SUPER_SENTAI_INFO]:
+        for index, s in enumerate(franchise["series"]):
+            with open(os.path.join(OUT, "series", s["slug"] + ".html"), "w", encoding="utf-8") as f:
+                f.write(series_page(s, index, franchise))
     pages_list()
     image_checklist()
     print("Built", len(ALL_SERIES), "series pages")

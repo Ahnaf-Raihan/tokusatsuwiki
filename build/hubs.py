@@ -60,7 +60,7 @@ KAMEN_RIDER = {
     "sections": [
         ("Origins", [
             "In 1970, the broadcaster MBS asked Toei's television department for a new show to draw viewers. Toei producer Toru Hirayama proposed a masked hero and brought in manga artist Shotaro Ishinomori to design him.",
-            "The first series premiered on April 3, 1971. Its hero, Takeshi Hongo, is turned into a grasshopper-themed cyborg by the evil organization Shocker and escapes to fight against it. The show was a huge hit and started the 1970s henshin boom.",
+            "The first series premiered on April 3, 1971. Its hero, Takeshi Hongo, is turned into a grasshopper-themed cyborg by the evil organization Shocker and escapes to fight against it. The show was a hit and started the 1970s henshin boom.",
         ]),
         ("Format", [
             "Since 2009, each series runs about one year (45 to 50 half-hour episodes) and premieres in early September. Every year brings a completely new hero, cast, and story. Each series comes with films, crossovers, and spin-offs, and is closely tied to toy sales.",
@@ -84,7 +84,6 @@ KAMEN_RIDER = {
             "The franchise is divided by Japanese imperial eras.",
         ]),
     ],
-    "series_lists": True,
 }
 
 SUPER_SENTAI = {
@@ -121,7 +120,7 @@ SUPER_SENTAI = {
             "The timeslot was taken over by <strong>Project R.E.D.</strong> (Records of Extraordinary Dimensions), a new brand of red-suited heroes designed for crossovers. Its first series, <em>Super Space Sheriff Gavan Infinity</em>, premiered on February 15, 2026, as a reimagining of the 1982 Metal Hero <em>Space Sheriff Gavan</em>.",
         ]),
         ("Notable series", [
-            "<ul><li><em>Himitsu Sentai Gorenger</em> (1975): the first team.</li><li><em>Battle Fever J</em> (1979): the first giant robot.</li><li><em>Kyoryu Sentai Zyuranger</em> (1992): the source of Mighty Morphin Power Rangers.</li><li><em>Mirai Sentai Timeranger</em> (2000): known for its mature time-travel story.</li><li><em>Kaizoku Sentai Gokaiger</em> (2011): the 35th anniversary series, whose heroes can turn into past teams.</li><li><em>Avataro Sentai Donbrothers</em> (2022): a famously strange and comedic entry.</li><li><em>No.1 Sentai Gozyuger</em> (2025): the 50th anniversary and final series.</li></ul>",
+            "<ul><li><em>Himitsu Sentai Gorenger</em> (1975): the first team.</li><li><em>Battle Fever J</em> (1979): the first giant robot.</li><li><em>Kyoryu Sentai Zyuranger</em> (1992): the source of Mighty Morphin Power Rangers.</li><li><em>Mirai Sentai Timeranger</em> (2000): known for its mature time-travel story.</li><li><em>Kaizoku Sentai Gokaiger</em> (2011): the 35th anniversary series, whose heroes can turn into past teams.</li><li><em>Avataro Sentai Donbrothers</em> (2022): an unusually strange and comedic entry.</li><li><em>No.1 Sentai Gozyuger</em> (2025): the 50th anniversary and final series.</li></ul>",
         ]),
         ("Watching outside Japan", [
             "Shout! Factory released many of the original Japanese Sentai series on DVD with English subtitles, and its free TokuSHOUTsu channel on Pluto TV streams some of them.",

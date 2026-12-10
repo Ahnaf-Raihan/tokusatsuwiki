@@ -89,3 +89,18 @@ Main URLs used to check the facts on each page. Every new fact was looked up bef
 - Gavv: https://mydramalist.com/795112-kamen-rider-gavv-invaders-of-the-house-of-snacks, https://pro.imdb.com/title/tt38162377
 - ZEZTZ: https://www.rottentomatoes.com/m/kamen_rider_zeztz_farewell_mission, https://movie.jorudan.co.jp/film/102819/
 - My-Th: https://www.toy-people.com/en/?p=111802, https://toy.bandai.co.jp/series/rider/item/detail/14931/?wovn=en
+
+## Super Sentai series pages: Showa era (1975–1988)
+
+- Gorenger: https://en.wikipedia.org/wiki/Himitsu_Sentai_Gorenger
+- J.A.K.Q.: https://en.wikipedia.org/wiki/J.A.K.Q._Dengekitai
+- Battle Fever J: https://en.wikipedia.org/wiki/Battle_Fever_J, https://powerrangers.fandom.com/wiki/File:BFRoboEyecatch.png (first Sentai giant robot)
+- Denjiman: https://en.wikipedia.org/wiki/Denshi_Sentai_Denjiman
+- Sun Vulcan: https://en.wikipedia.org/wiki/Taiyo_Sentai_Sun_Vulcan, https://tvtropes.org/pmwiki/pmwiki.php/Series/TaiyouSentaiSunVulcan (first combining robot), https://tokusatsunetwork.com/2026/02/vulcan-brace-memorial-edition-releasing-on-premium-bandai/
+- Goggle-V: https://en.wikipedia.org/wiki/Dai_Sentai_Goggle-V
+- Dynaman: https://en.wikipedia.org/wiki/Kagaku_Sentai_Dynaman
+- Bioman: https://en.wikipedia.org/wiki/Choudenshi_Bioman
+- Changeman: https://en.wikipedia.org/wiki/Dengeki_Sentai_Changeman, https://powerrangers.fandom.com/wiki/Dengeki_Sentai_Changeman
+- Flashman: https://en.wikipedia.org/wiki/Choushinsei_Flashman
+- Maskman: https://en.wikipedia.org/wiki/Hikari_Sentai_Maskman, https://powerrangers.fandom.com/wiki/Mask_Roader
+- Liveman: https://en.wikipedia.org/wiki/Choujyu_Sentai_Liveman, https://powerrangers.fandom.com/wiki/Super_Liverobo, https://powerrangers.fandom.com/wiki/Twin_Brace
