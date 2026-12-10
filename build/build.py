@@ -1,3 +1,5 @@
+import glob
+import hashlib
 import html
 import os
 import re
@@ -9,6 +11,22 @@ from sentai import SENTAI
 from sentai_robots import ROBOTS
 from ultraman import ULTRAMAN_SERIES
 from hubs import TOKUSATSU, KAMEN_RIDER, SUPER_SENTAI, ULTRAMAN
+
+
+def asset_version():
+    # Short fingerprint of the CSS, JS and data files. Added to links as ?v=... so
+    # browsers fetch fresh copies after a change instead of using an old cached one.
+    folder = os.path.dirname(os.path.abspath(__file__))
+    files = [os.path.join(folder, "..", "css", "style.css"), os.path.join(folder, "..", "js", "script.js")]
+    files += sorted(glob.glob(os.path.join(folder, "*.py")))
+    digest = hashlib.md5()
+    for name in files:
+        with open(name, "rb") as f:
+            digest.update(f.read())
+    return digest.hexdigest()[:8]
+
+
+VERSION = asset_version()
 
 # The site is built into the folder above this one (the repo root)
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
@@ -114,7 +132,7 @@ def page(title, root, body):
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/chakra-petch@5/700.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans@5/400.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans@5/600.css">
-<link rel="stylesheet" href="{root}css/style.css">
+<link rel="stylesheet" href="{root}css/style.css?v={VERSION}">
 </head>
 <body data-root="{root}">
 <header class="topbar">
@@ -135,8 +153,8 @@ def page(title, root, body):
   <p>Henshin Wiki is a non-commercial student fan project. It is not affiliated with Toei, Ishimori Productions, TV Asahi, or Tsuburaya Productions. Kamen Rider, Super Sentai, and Project R.E.D. are trademarks of Ishimori Productions and Toei. Ultraman is a trademark of Tsuburaya Productions.</p>
   <p>All images are copyright of their owners. They are shown in reduced size to identify each subject alongside original commentary, which we believe is fair use. If you own an image and want it removed, open an issue on this site's GitHub repository and it will be taken down.</p>
 </footer>
-<script src="{root}js/pages.js"></script>
-<script src="{root}js/script.js"></script>
+<script src="{root}js/pages.js?v={VERSION}"></script>
+<script src="{root}js/script.js?v={VERSION}"></script>
 </body>
 </html>
 """
