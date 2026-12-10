@@ -55,3 +55,26 @@ Main URLs used to check the facts on each page. Every new fact was looked up bef
 - ZX: https://en.wikipedia.org/wiki/Kamen_Rider_Spirits
 - Black: https://wikipedia.com/wiki/Kohtaro_Minami, https://kamenrider.fandom.com/wiki/Terrifying!_The_Phantom_House_of_Devil_Pass, https://en.wikipedia.org/wiki/Kamen_Rider_Black_Sun
 - Black RX: https://en.wikipedia.org/wiki/Kamen_Rider_Black_RX, https://www.animenewsnetwork.com/encyclopedia/people.php?id=97205, https://wikipedia.com/wiki/Saban%27s_Masked_Rider
+
+## Heisei series pages
+
+- Kuuga: https://comicbook.com/anime/news/kamen-rider-kuuga-25th-anniversary, https://openers.jp/en/design/design_features/T6SOV
+- Agito: https://en.wikipedia.com/wiki/Kamen_Rider_Agito, https://dic.pixiv.net/a/PROJECT_G4
+- Ryuki: https://en.wikipedia.com/wiki/Kamen_Rider_Ryuki:_Episode_Final, https://kamenrider.fandom.com/wiki/Kamen_Rider_Ryuki_Special:_13_Riders, https://en.Wikipedia.com/wiki/Kamen_Rider_Dragon_Knight, https://toy.bandai.co.jp/series/rider/csm/20/?wovn=en
+- Faiz: https://en.wikipedia.com/wiki/Kamen_Rider_Orga (Paradise Lost)
+- Blade: https://www.wikipedia.org/wiki/Kamen_Rider_Larc (Missing Ace)
+- Hibiki: https://en.wikipedia.com/wiki/Kamen_Rider_Hibiki_%26_The_Seven_Senki, https://www.imdb.com/title/tt0454653/trivia
+- Kabuto: https://en.wikipedia.com/wiki/Kamen_Rider_Kabuto:_GOD_SPEED_LOVE
+- Den-O: https://wikipedia.com/wiki/Kamen_Rider_Den-O:_I%27m_Born!, https://en.wikipedia.com/wiki/Cho-Den-O_Trilogy, https://en.wikipedia.org/wiki/Takeru_Satoh
+- Kiva: https://en.wikipedia.com/wiki/Kamen_Rider_Rey, https://kamenrider.fandom.com/wiki/Kamen_Rider_Kiva_(Rider)
+- Decade: https://wikipedia.com/wiki/Kamen_Rider_Decade:_All_Riders_vs._Dai-Shocker, https://en.wikipedia.com/wiki/Movie_War_2010, https://en.wikipedia.org/wiki/List_of_Kamen_Rider_Decade_episodes
+- W: https://www.wikipedia.com/wiki/Kamen_Rider_Joker, https://www.wikipedia.org/wiki/Fuuto_PI
+- OOO: https://wikipedia.com/wiki/Kamen_Rider_OOO_Wonderful:_The_Shogun_and_the_21_Core_Medals, https://www.boxofficemojo.com/title/tt15850452
+- Fourze: https://en.wikipedia.org/wiki/Kamen_Rider_Fourze, https://en.wikipedia.org/wiki/Kamen_Rider_Fourze_the_Movie:_Space,_Here_We_Come!
+- Wizard: https://www.wikipedia.org/wiki/Kamen_Rider_Wizard_in_Magic_Land, https://Www.wikipedia.org/wiki/Kamen_Rider_Wizard
+- Gaim: https://www.wikipedia.org/wiki/Kamen_Rider_Gaim:_Great_Soccer_Battle!_Golden_Fruits_Cup!, https://en.wikipedia.org/wiki/Gaim_Gaiden
+- Drive: https://en.wikipedia.com/wiki/Kamen_Rider_Drive:_Surprise_Future, https://thetvdb.com/movies/kamen-rider-drive-saga-kamen-rider-chaser
+- Ghost: https://www.wikipedia.org/wiki/Kamen_Rider_Ghost:_The_100_Eyecons_and_Ghost%27s_Fated_Moment, https://www.imdb.com/title/tt7108568
+- Ex-Aid: https://en.wikipedia.org/wiki/Kamen_Rider_Ex-Aid_the_Movie:_True_Ending, https://Www.Wikipedia.org/wiki/Kamen_Rider_Ex-Aid_Trilogy:_Another_Ending, https://tokusatsunetwork.com/2017/03/s-h-figuarts-kamen-rider-lazer-bike-gamer-level-2-announced
+- Build: https://en.wikipedia.com/wiki/Kamen_Rider_Build_the_Movie:_Be_the_One, https://www.imdb.com/title/tt9724114/reference
+- Zi-O: https://tv.apple.com/sg/movie/kamen-rider-zi-o-over-quartzer/umc.cmc.9cpnxn0ojssq6xz3qxatol78, https://m.imdb.com/title/tt10863950
