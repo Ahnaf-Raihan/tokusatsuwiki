@@ -22,7 +22,9 @@ def asset_version():
     digest = hashlib.md5()
     for name in files:
         with open(name, "rb") as f:
-            digest.update(f.read())
+            # Windows and Mac/Linux checkouts store line endings differently;
+            # count them the same so every computer gets the same tag
+            digest.update(f.read().replace(b"\r\n", b"\n"))
     return digest.hexdigest()[:8]
 
 
