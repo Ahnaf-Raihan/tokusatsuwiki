@@ -104,3 +104,39 @@ Main URLs used to check the facts on each page. Every new fact was looked up bef
 - Flashman: https://en.wikipedia.org/wiki/Choushinsei_Flashman
 - Maskman: https://en.wikipedia.org/wiki/Hikari_Sentai_Maskman, https://powerrangers.fandom.com/wiki/Mask_Roader
 - Liveman: https://en.wikipedia.org/wiki/Choujyu_Sentai_Liveman, https://powerrangers.fandom.com/wiki/Super_Liverobo, https://powerrangers.fandom.com/wiki/Twin_Brace
+
+## Super Sentai series pages: Heisei era (1989–2019)
+
+Each series uses its English Wikipedia article and its Super Sentai Wiki (Fandom) page, which lists the cast table, transformation devices and notes. Giant robot names come from each series' mecha category on the Fandom wiki, for example https://powerrangers.fandom.com/wiki/Category:Mecha_(Turboranger).
+
+- Turboranger: https://en.wikipedia.org/wiki/Kousoku_Sentai_Turboranger, https://powerrangers.fandom.com/wiki/Kousoku_Sentai_Turboranger
+- Fiveman: https://en.wikipedia.org/wiki/Chikyu_Sentai_Fiveman, https://powerrangers.fandom.com/wiki/Chikyu_Sentai_Fiveman
+- Jetman: https://en.wikipedia.org/wiki/Ch%C5%8Djin_Sentai_Jetman, https://powerrangers.fandom.com/wiki/Chojin_Sentai_Jetman
+- Zyuranger: https://en.wikipedia.org/wiki/Ky%C5%8Dry%C5%AB_Sentai_Zyuranger, https://powerrangers.fandom.com/wiki/Kyoryu_Sentai_Zyuranger
+- Dairanger: https://en.wikipedia.org/wiki/Gosei_Sentai_Dairanger, https://powerrangers.fandom.com/wiki/Gosei_Sentai_Dairanger
+- Kakuranger: https://en.wikipedia.org/wiki/Ninja_Sentai_Kakuranger, https://powerrangers.fandom.com/wiki/Ninja_Sentai_Kakuranger
+- Ohranger: https://en.wikipedia.org/wiki/Ch%C5%8Driki_Sentai_Ohranger, https://powerrangers.fandom.com/wiki/Choriki_Sentai_Ohranger
+- Carranger: https://en.wikipedia.org/wiki/Gekisou_Sentai_Carranger, https://powerrangers.fandom.com/wiki/Gekiso_Sentai_Carranger
+- Megaranger: https://en.wikipedia.org/wiki/Denji_Sentai_Megaranger, https://powerrangers.fandom.com/wiki/Denji_Sentai_Megaranger
+- Gingaman: https://en.wikipedia.org/wiki/Seijuu_Sentai_Gingaman, https://powerrangers.fandom.com/wiki/Seiju_Sentai_Gingaman
+- GoGoFive: https://en.wikipedia.org/wiki/Kyukyu_Sentai_GoGoFive, https://powerrangers.fandom.com/wiki/Kyukyu_Sentai_GoGoFive
+- Timeranger: https://en.wikipedia.org/wiki/Mirai_Sentai_Timeranger, https://powerrangers.fandom.com/wiki/Mirai_Sentai_Timeranger
+- Gaoranger: https://en.wikipedia.org/wiki/Hyakujuu_Sentai_Gaoranger, https://powerrangers.fandom.com/wiki/Hyakuju_Sentai_Gaoranger
+- Hurricaneger: https://en.wikipedia.org/wiki/Ninpuu_Sentai_Hurricaneger, https://powerrangers.fandom.com/wiki/Ninpu_Sentai_Hurricaneger
+- Abaranger: https://en.wikipedia.org/wiki/Bakury%C5%AB_Sentai_Abaranger, https://powerrangers.fandom.com/wiki/Bakuryu_Sentai_Abaranger
+- Dekaranger: https://en.wikipedia.org/wiki/Tokusou_Sentai_Dekaranger, https://powerrangers.fandom.com/wiki/Tokuso_Sentai_Dekaranger
+- Magiranger: https://en.wikipedia.org/wiki/Mah%C5%8D_Sentai_Magiranger, https://powerrangers.fandom.com/wiki/Mahou_Sentai_Magiranger
+- Boukenger: https://en.wikipedia.org/wiki/GoGo_Sentai_Boukenger, https://powerrangers.fandom.com/wiki/GoGo_Sentai_Boukenger
+- Gekiranger: https://en.wikipedia.org/wiki/Juken_Sentai_Gekiranger, https://powerrangers.fandom.com/wiki/Juken_Sentai_Gekiranger
+- Go-onger: https://en.wikipedia.org/wiki/Engine_Sentai_Go-onger, https://powerrangers.fandom.com/wiki/Engine_Sentai_Go-Onger
+- Shinkenger: https://en.wikipedia.org/wiki/Samurai_Sentai_Shinkenger, https://powerrangers.fandom.com/wiki/Samurai_Sentai_Shinkenger
+- Goseiger: https://en.wikipedia.org/wiki/Tensou_Sentai_Goseiger, https://powerrangers.fandom.com/wiki/Tensou_Sentai_Goseiger
+- Gokaiger: https://en.wikipedia.org/wiki/Kaizoku_Sentai_Gokaiger, https://powerrangers.fandom.com/wiki/Kaizoku_Sentai_Gokaiger
+- Go-Busters: https://en.wikipedia.org/wiki/Tokumei_Sentai_Go-Busters, https://powerrangers.fandom.com/wiki/Tokumei_Sentai_Go-Busters
+- Kyoryuger: https://en.wikipedia.org/wiki/Zyuden_Sentai_Kyoryuger, https://powerrangers.fandom.com/wiki/Zyuden_Sentai_Kyoryuger
+- ToQger: https://en.wikipedia.org/wiki/Ressha_Sentai_ToQger, https://powerrangers.fandom.com/wiki/Ressha_Sentai_ToQger
+- Ninninger: https://en.wikipedia.org/wiki/Shuriken_Sentai_Ninninger, https://powerrangers.fandom.com/wiki/Shuriken_Sentai_Ninninger
+- Zyuohger: https://en.wikipedia.org/wiki/Doubutsu_Sentai_Zyuohger, https://powerrangers.fandom.com/wiki/Doubutsu_Sentai_Zyuohger
+- Kyuranger: https://en.wikipedia.org/wiki/Uchu_Sentai_Kyuranger, https://powerrangers.fandom.com/wiki/Uchu_Sentai_Kyuranger
+- Lupinranger VS Patranger: https://en.wikipedia.org/wiki/Kaitou_Sentai_Lupinranger_VS_Keisatsu_Sentai_Patranger, https://powerrangers.fandom.com/wiki/Kaitou_Sentai_Lupinranger_VS_Keisatsu_Sentai_Patranger
+- Female team leaders (Kakuranger's Tsuruhime, Timeranger's Yuri): https://powerrangers.fandom.com/wiki/Tsuruhime, https://powerrangers.fandom.com/wiki/Yuri

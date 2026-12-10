@@ -508,3 +508,7 @@ SENTAI = [
         ],
     },
 ]
+
+# Heisei-era series live in their own file to keep this one readable.
+from sentai_heisei import HEISEI_SENTAI
+SENTAI += HEISEI_SENTAI
