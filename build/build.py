@@ -6,6 +6,7 @@ from showa import SHOWA
 from heisei import HEISEI
 from reiwa import REIWA
 from sentai import SENTAI
+from sentai_robots import ROBOTS
 from hubs import TOKUSATSU, KAMEN_RIDER, SUPER_SENTAI, ULTRAMAN
 
 # The site is built into the folder above this one (the repo root)
@@ -221,6 +222,17 @@ def rider_cards(series_slug, riders, heading="Riders"):
     return f'<section id="{anchor}"><h2>{esc(heading)}</h2><div class="rider-grid">{cards}</div></section>'
 
 
+def robot_section(slug):
+    # Super Sentai pages get a short section on the team's main giant robot
+    if slug not in ROBOTS:
+        return ""
+    name, text = ROBOTS[slug]
+    return f"""<section id="giant-robot"><h2>Giant robot</h2><div class="robot">
+<img class="robot-image" src="../images/robots/{slug}.jpg" alt="{esc(name)}" loading="lazy" onerror="this.remove()">
+<div><h3>{esc(name)}</h3><p>{esc(text)}</p></div>
+</div></section>"""
+
+
 def series_page(s, index, franchise):
     # index is the series' position within its own franchise, so the
     # previous and next links never jump to the other franchise
@@ -257,6 +269,8 @@ def series_page(s, index, franchise):
     headings = ["Synopsis", "Production", "Legacy"]
     if s.get("films"):
         headings.append("Films and spin-offs")
+    if s["slug"] in ROBOTS:
+        headings.append("Giant robot")
     headings.append(franchise["team"])
 
     body = f"""<p class="breadcrumb"><a href="../index.html">Home</a> › <a href="../{franchise["page"]}">{franchise["name"]}</a> › <a href="../{franchise["page"]}#{s["era"].lower()}">{s["era"]} era</a></p>
@@ -269,6 +283,7 @@ def series_page(s, index, franchise):
 {section("Production", s["production"], raw=True)}
 {section("Legacy", legacy, raw=True)}
 {films_list(s.get("films", []))}
+{robot_section(s["slug"])}
 {rider_cards(s["slug"], s["riders"], franchise["team"])}
 <nav class="series-nav">{previous_link}{next_link}</nav>
 """

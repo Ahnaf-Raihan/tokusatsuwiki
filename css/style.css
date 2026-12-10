@@ -426,6 +426,38 @@ h1, h2, h3 {
   margin-right: 10px;
 }
 
+/* Giant robot section on Super Sentai pages */
+.robot {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  padding: 16px;
+  background: var(--panel);
+  border-top: 3px solid var(--red);
+}
+
+.robot-image {
+  width: 240px;
+  height: auto;
+  flex-shrink: 0;
+}
+
+.robot h3 {
+  margin: 0 0 8px;
+}
+
+@media (max-width: 600px) {
+  .robot {
+    flex-direction: column;
+  }
+
+  .robot-image {
+    width: 100%;
+    max-width: 320px;
+    margin: 0 auto;
+  }
+}
+
 /* Rider cards */
 .rider-grid {
   clear: both;
