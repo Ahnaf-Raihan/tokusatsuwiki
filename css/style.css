@@ -7,6 +7,8 @@
   --text: #e9e7e2;
   --muted: #9a978f;
   --red: #d8202f;
+  /* Lighter red for text: #d8202f only reaches 3.7:1 on the panels, this passes 4.5:1 */
+  --red-text: #f2525e;
   --green: #3fbf5a;
   --heading-font: "Chakra Petch", sans-serif;
   --body-font: "IBM Plex Sans", sans-serif;
@@ -64,7 +66,7 @@ h1, h2, h3 {
 }
 
 .logo b {
-  color: var(--red);
+  color: var(--red-text);
   margin-left: 4px;
 }
 
@@ -176,7 +178,7 @@ h1, h2, h3 {
 }
 
 .sidebar a.current {
-  color: var(--red);
+  color: var(--red-text);
   border-left-color: var(--red);
 }
 
@@ -212,7 +214,7 @@ h1, h2, h3 {
 
 .sidebar details[open] > summary::before {
   content: "▾";
-  color: var(--red);
+  color: var(--red-text);
 }
 
 .sidebar summary:hover::before {
@@ -422,7 +424,7 @@ h1, h2, h3 {
 }
 
 .contents span {
-  color: var(--red);
+  color: var(--red-text);
   margin-right: 10px;
 }
 
@@ -466,21 +468,48 @@ h1, h2, h3 {
   gap: 16px;
 }
 
-/* Picture on the left, facts table and description on the right */
+/* Solid color name bar on top; picture, facts and description below.
+   Red bar for main heroes, green for the rest of the team, gray for allies. */
 .rider-card {
+  background: var(--panel);
+}
+
+.rider-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 2px 12px;
+  padding: 8px 14px;
+  background: var(--green);
+  color: var(--black);
+}
+
+.rider-card.main-rider .rider-bar {
+  background: var(--red);
+  color: #fff;
+}
+
+.rider-card.hero-ally .rider-bar {
+  background: var(--line);
+  color: var(--text);
+}
+
+.article .rider-bar h3 {
+  margin: 0;
+  color: inherit;
+  font-size: 18px;
+}
+
+.rider-bar .rider-role {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.rider-body {
   display: flex;
   gap: 14px;
   padding: 14px;
-  background: var(--panel);
-  border-left: 3px solid var(--green);
-}
-
-.rider-card.main-rider {
-  border-left-color: var(--red);
-}
-
-.rider-card.hero-ally {
-  border-left-color: var(--muted);
 }
 
 .rider-image {
@@ -492,11 +521,6 @@ h1, h2, h3 {
 
 .rider-info {
   min-width: 0;
-}
-
-.rider-card h3 {
-  margin: 0 0 6px;
-  color: var(--text);
 }
 
 .rider-facts {
@@ -519,10 +543,6 @@ h1, h2, h3 {
   padding-right: 8px;
   color: var(--muted);
   font-weight: normal;
-}
-
-.rider-card.main-rider .rider-role {
-  color: var(--red);
 }
 
 .rider-info p {
@@ -586,13 +606,6 @@ h1, h2, h3 {
   border-bottom: 1px solid var(--line);
 }
 
-.hero-kicker {
-  margin: 0;
-  color: var(--red);
-  font-family: var(--heading-font);
-  letter-spacing: 2px;
-}
-
 .hero h1 {
   font-size: 64px;
 }
@@ -628,27 +641,35 @@ h1, h2, h3 {
   object-fit: cover;
 }
 
+/* Solid color name bar under each picture, in the franchise's color */
 .portal span {
   display: block;
   padding: 10px 12px 12px;
-  border-top: 3px solid var(--muted);
+  background: var(--line);
+  color: var(--text);
 }
 
 .portal.red span {
-  border-top-color: var(--red);
+  background: var(--red);
+  color: #fff;
 }
 
 .portal.white span {
-  border-top-color: var(--text);
+  background: var(--text);
+  color: var(--black);
 }
 
 .portal.green span {
-  border-top-color: var(--green);
+  background: var(--green);
+  color: var(--black);
 }
 
 .portal:hover {
   text-decoration: none;
-  background: var(--panel-light);
+}
+
+.portal:hover img {
+  opacity: 0.85;
 }
 
 .portal strong {
@@ -658,7 +679,7 @@ h1, h2, h3 {
 }
 
 .portal small {
-  color: var(--muted);
+  color: inherit;
   font-size: 13px;
 }
 
@@ -704,7 +725,7 @@ h1, h2, h3 {
 }
 
 .featured-more {
-  color: var(--red);
+  color: var(--red-text);
 }
 
 @media (max-width: 600px) {
@@ -891,5 +912,57 @@ h1, h2, h3 {
 
   .eye:nth-child(2) {
     margin-right: 0;
+  }
+}
+
+/* Keyboard focus, text selection and link underlines in the site's colors */
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 2px;
+}
+
+::selection {
+  background: var(--red);
+  color: #fff;
+}
+
+a:hover {
+  text-underline-offset: 3px;
+}
+
+/* Phones and small tablets: put the first text before the infobox, so the page
+   does not open on a full screen of table. Desktop keeps the floated infobox. */
+@media (max-width: 860px) {
+  .article {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .article > * {
+    order: 3;
+  }
+
+  .article > .breadcrumb,
+  .article > h1,
+  .article > .subtitle,
+  .article > .notice {
+    order: 0;
+  }
+
+  .article > .lead,
+  .article > #synopsis {
+    order: 1;
+  }
+
+  .article > .infobox {
+    order: 2;
+  }
+
+  .breadcrumb a {
+    display: inline-block;
+    padding: 6px 0;
   }
 }

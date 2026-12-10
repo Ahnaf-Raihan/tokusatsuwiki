@@ -247,18 +247,20 @@ def rider_cards(series_slug, riders, heading="Riders"):
             facts += f'<tr><th>Identity</th><td>{esc(r["user"])}</td></tr>'
         if r["actor"]:
             facts += f'<tr><th>Played by</th><td>{esc(r["actor"])}</td></tr>'
-        facts += f'<tr><th>Role</th><td class="rider-role">{esc(r["role"])}</td></tr>'
         role_class = ROLE_STYLE.get(r["role"], r["role"].lower().replace(" ", "-"))
         # Heroes get a full-body image if one exists; allies who are not heroes do not
         image = ""
         if r["role"] != "Hero ally":
             image = f'<img class="rider-image" src="../images/riders/{rider_image(series_slug, r["name"])}.jpg" alt="{esc(r["name"])}" loading="lazy" onerror="this.remove()">'
+        # Name and role sit in a solid color bar across the top of the card
         cards += f"""<article class="rider-card {role_class}">
+<div class="rider-bar"><h3>{esc(r["name"])}</h3><span class="rider-role">{esc(r["role"])}</span></div>
+<div class="rider-body">
 {image}
 <div class="rider-info">
-<h3>{esc(r["name"])}</h3>
 <table class="rider-facts">{facts}</table>
 <p>{esc(r["desc"])}</p>
+</div>
 </div>
 </article>"""
     anchor = heading.lower()
@@ -399,6 +401,10 @@ def era_blocks(eras, prefix):
         links = ""
         for s in series_list:
             label = s["title"].replace(prefix, "")
+            # Super Sentai chips drop the "X Sentai" part, like the Kamen Rider chips drop
+            # "Kamen Rider": "Himitsu Sentai Gorenger" becomes "Gorenger"
+            label = re.sub(r"\S+ Sentai ", "", label)
+            label = re.sub(r"^(Choudenshi|Choushinsei) ", "", label)
             # "Kamen Rider (Skyrider)" becomes "(Skyrider)" after the prefix is dropped; show it without parentheses
             if label.startswith("(") and label.endswith(")"):
                 label = label[1:-1]
@@ -414,7 +420,6 @@ def home_page():
         sentai_section = f"<h2>Every Super Sentai series</h2>\n{sentai_blocks}"
 
     body = f"""<section class="hero">
-  <p class="hero-kicker">変身 · The tokusatsu encyclopedia</p>
   <h1>Henshin Wiki</h1>
 </section>
 <div class="portal-grid">

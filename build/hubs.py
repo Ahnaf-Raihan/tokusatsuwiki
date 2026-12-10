@@ -55,7 +55,7 @@ KAMEN_RIDER = {
         ("Main TV series", "37, plus the ZX special"),
         ("Networks", "MBS (Showa), TV Asahi (Heisei and Reiwa)"),
     ],
-    "image": "kamen-rider-franchise",
+    "image": "banners/kamen-rider",
     "image_credit": "© Ishimori Pro / Toei",
     "sections": [
         ("Origins", [
@@ -98,7 +98,7 @@ SUPER_SENTAI = {
         ("Total series", "49"),
         ("Successor", "Project R.E.D."),
     ],
-    "image": "super-sentai",
+    "image": "banners/super-sentai",
     "image_credit": "© Toei",
     "sections": [
         ("Origins", [
@@ -139,7 +139,7 @@ ULTRAMAN = {
         ("Current series", "Ultraman Teo (2026)"),
         ("Network", "TV Tokyo (current)"),
     ],
-    "image": "ultraman",
+    "image": "banners/ultraman",
     "image_credit": "© Tsuburaya Productions",
     "sections": [
         ("Origins", [
