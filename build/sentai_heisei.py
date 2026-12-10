@@ -108,7 +108,7 @@ HEISEI_SENTAI = [
             "The heroes transform with the <strong>Cross Changer</strong>. Jetman was also the first series with a third robot, <strong>Tetraboy</strong>.",
         ],
         "legacy": [
-            "Ratings rose from Fiveman's 6.5% to 7.1%. Fans still call Jetman one of the best entries, and it won fan polls run by Bandai's B-Club magazine and Toei.",
+            "Ratings rose from Fiveman's 6.5% to 7.1%. Jetman later topped fan polls run by Bandai's B-Club magazine and Toei.",
             "Jetman was considered for the first Power Rangers adaptation, but the next series, Zyuranger, was picked instead. A Famicom game and a later manga sequel, Toki wo Kakete, continued the story.",
         ],
         "films": [],

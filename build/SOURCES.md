@@ -140,3 +140,16 @@ Each series uses its English Wikipedia article and its Super Sentai Wiki (Fandom
 - Kyuranger: https://en.wikipedia.org/wiki/Uchu_Sentai_Kyuranger, https://powerrangers.fandom.com/wiki/Uchu_Sentai_Kyuranger
 - Lupinranger VS Patranger: https://en.wikipedia.org/wiki/Kaitou_Sentai_Lupinranger_VS_Keisatsu_Sentai_Patranger, https://powerrangers.fandom.com/wiki/Kaitou_Sentai_Lupinranger_VS_Keisatsu_Sentai_Patranger
 - Female team leaders (Kakuranger's Tsuruhime, Timeranger's Yuri): https://powerrangers.fandom.com/wiki/Tsuruhime, https://powerrangers.fandom.com/wiki/Yuri
+
+## Super Sentai series pages: Reiwa era (2019–2026)
+
+Robot names come from the Fandom "Category:Mecha" lists for each series.
+
+- Ryusoulger: https://en.wikipedia.org/wiki/Kishiryu_Sentai_Ryusoulger, https://powerrangers.fandom.com/wiki/Kishiryu_Sentai_Ryusoulger
+- Kiramager: https://en.wikipedia.org/wiki/Mashin_Sentai_Kiramager, https://powerrangers.fandom.com/wiki/Mashin_Sentai_Kiramager
+- Zenkaiger: https://en.wikipedia.org/wiki/Kikai_Sentai_Zenkaiger, https://powerrangers.fandom.com/wiki/Kikai_Sentai_Zenkaiger
+- Donbrothers: https://en.wikipedia.org/wiki/Avataro_Sentai_Donbrothers, https://powerrangers.fandom.com/wiki/Avataro_Sentai_Donbrothers
+- King-Ohger: https://en.wikipedia.org/wiki/Ohsama_Sentai_King-Ohger, https://powerrangers.fandom.com/wiki/Ohsama_Sentai_King-Ohger
+- Boonboomger: https://en.wikipedia.org/wiki/Bakuage_Sentai_Boonboomger, https://powerrangers.fandom.com/wiki/Bakuage_Sentai_Boonboomger
+- Gozyuger: https://en.wikipedia.org/wiki/No.1_Sentai_Gozyuger, https://powerrangers.fandom.com/wiki/No.1_Sentai_Gozyuger
+- Super Sentai hiatus after Gozyuger (hub page): https://en.wikipedia.org/wiki/Super_Sentai

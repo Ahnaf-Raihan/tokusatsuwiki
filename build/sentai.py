@@ -512,3 +512,7 @@ SENTAI = [
 # Heisei-era series live in their own file to keep this one readable.
 from sentai_heisei import HEISEI_SENTAI
 SENTAI += HEISEI_SENTAI
+
+# Reiwa-era series, also in their own file.
+from sentai_reiwa import REIWA_SENTAI
+SENTAI += REIWA_SENTAI

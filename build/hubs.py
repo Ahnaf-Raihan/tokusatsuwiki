@@ -93,7 +93,7 @@ SUPER_SENTAI = {
         ("Created by", "Shotaro Ishinomori (first two series)"),
         ("Studio", "Toei Company"),
         ("First series", "Himitsu Sentai Gorenger (1975)"),
-        ("Final series", "No.1 Sentai Gozyuger (2025–2026)"),
+        ("Latest series", "No.1 Sentai Gozyuger (2025–2026), before a hiatus"),
         ("Total series", "49"),
         ("Successor", "Project R.E.D."),
     ],
@@ -116,11 +116,11 @@ SUPER_SENTAI = {
             "In 2018, toy company Hasbro bought Power Rangers and other brands from Saban in a deal valued at about $522 million.",
         ]),
         ("The end of Super Sentai", [
-            "In 2025, Toei and TV Asahi confirmed that Super Sentai would end with its 49th series, <em>No.1 Sentai Gozyuger</em>, which had premiered on February 16, 2025. Its final episode kept the franchise's traditions, including an unmasked roll call.",
+            "On November 23, 2025, TV Asahi announced that Super Sentai would go on hiatus after its 49th series, <em>No.1 Sentai Gozyuger</em>, which had premiered on February 16, 2025. Toei's Project R.E.D. took over the time slot in February 2026, and Toei has not ruled out a return. Its final episode kept the franchise's traditions, including an unmasked roll call.",
             "The timeslot was taken over by <strong>Project R.E.D.</strong> (Records of Extraordinary Dimensions), a new brand of red-suited heroes designed for crossovers. Its first series, <em>Super Space Sheriff Gavan Infinity</em>, premiered on February 15, 2026, as a reimagining of the 1982 Metal Hero <em>Space Sheriff Gavan</em>.",
         ]),
         ("Notable series", [
-            "<ul><li><em>Himitsu Sentai Gorenger</em> (1975): the first team.</li><li><em>Battle Fever J</em> (1979): the first giant robot.</li><li><em>Kyoryu Sentai Zyuranger</em> (1992): the source of Mighty Morphin Power Rangers.</li><li><em>Mirai Sentai Timeranger</em> (2000): known for its mature time-travel story.</li><li><em>Kaizoku Sentai Gokaiger</em> (2011): the 35th anniversary series, whose heroes can turn into past teams.</li><li><em>Avataro Sentai Donbrothers</em> (2022): an unusually strange and comedic entry.</li><li><em>No.1 Sentai Gozyuger</em> (2025): the 50th anniversary and final series.</li></ul>",
+            "<ul><li><em>Himitsu Sentai Gorenger</em> (1975): the first team.</li><li><em>Battle Fever J</em> (1979): the first giant robot.</li><li><em>Kyoryu Sentai Zyuranger</em> (1992): the source of Mighty Morphin Power Rangers.</li><li><em>Mirai Sentai Timeranger</em> (2000): known for its mature time-travel story.</li><li><em>Kaizoku Sentai Gokaiger</em> (2011): the 35th anniversary series, whose heroes can turn into past teams.</li><li><em>Avataro Sentai Donbrothers</em> (2022): an unusually strange and comedic entry.</li><li><em>No.1 Sentai Gozyuger</em> (2025): the 50th anniversary series and the last before the hiatus.</li></ul>",
         ]),
         ("Watching outside Japan", [
             "Shout! Factory released many of the original Japanese Sentai series on DVD with English subtitles, and its free TokuSHOUTsu channel on Pluto TV streams some of them.",
