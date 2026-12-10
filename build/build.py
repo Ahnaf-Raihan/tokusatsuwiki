@@ -272,9 +272,13 @@ def robot_section(slug):
     if slug not in ROBOTS:
         return ""
     name, text = ROBOTS[slug]
-    return f"""<section id="giant-robot"><h2>Giant robot</h2><div class="robot">
+    # Same red name bar as the hero cards, with the picture and text below it
+    return f"""<section id="giant-robot"><h2>Giant robot</h2><div class="robot-card">
+<div class="robot-bar"><h3>{esc(name)}</h3></div>
+<div class="robot">
 <img class="robot-image" src="../images/robots/{slug}.jpg" alt="{esc(name)}" loading="lazy" onerror="this.remove()">
-<div><h3>{esc(name)}</h3><p>{esc(text)}</p></div>
+<p>{esc(text)}</p>
+</div>
 </div></section>"""
 
 

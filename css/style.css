@@ -429,23 +429,37 @@ h1, h2, h3 {
 }
 
 /* Giant robot section on Super Sentai pages */
+.robot-card {
+  background: var(--panel);
+}
+
+.robot-bar {
+  padding: 8px 16px;
+  background: var(--red);
+  color: #fff;
+}
+
+.article .robot-bar h3 {
+  margin: 0;
+  color: inherit;
+  font-size: 18px;
+}
+
 .robot {
   display: flex;
   gap: 20px;
   align-items: flex-start;
   padding: 16px;
-  background: var(--panel);
-  border-top: 3px solid var(--red);
+}
+
+.robot p {
+  margin: 0;
 }
 
 .robot-image {
   width: 240px;
   height: auto;
   flex-shrink: 0;
-}
-
-.robot h3 {
-  margin: 0 0 8px;
 }
 
 @media (max-width: 600px) {
