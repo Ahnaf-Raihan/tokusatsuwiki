@@ -7,6 +7,7 @@ from heisei import HEISEI
 from reiwa import REIWA
 from sentai import SENTAI
 from sentai_robots import ROBOTS
+from ultraman import ULTRAMAN_SERIES
 from hubs import TOKUSATSU, KAMEN_RIDER, SUPER_SENTAI, ULTRAMAN
 
 # The site is built into the folder above this one (the repo root)
@@ -22,6 +23,16 @@ def sentai_era(name):
     return [s for s in SENTAI if s["era"] == name]
 
 
+def ultra_era(name):
+    return [s for s in ULTRAMAN_SERIES if s["era"] == name]
+
+
+ULTRA_ERAS = [
+    ("Showa", "1966–1981", ultra_era("Showa")),
+    ("Heisei", "1996–2007", ultra_era("Heisei")),
+    ("New Generation", "2013–present", ultra_era("New Generation")),
+]
+
 SENTAI_ERAS = [
     ("Showa", "1975–1989", sentai_era("Showa")),
     ("Heisei", "1989–2019", sentai_era("Heisei")),
@@ -35,14 +46,18 @@ KAMEN_RIDER_INFO = {"name": "Kamen Rider", "page": "kamen-rider.html", "eras": E
                     "series": SHOWA + HEISEI + REIWA, "team": "Riders"}
 SUPER_SENTAI_INFO = {"name": "Super Sentai", "page": "super-sentai.html", "eras": SENTAI_ERAS,
                      "series": SENTAI, "team": "Team"}
+ULTRAMAN_INFO = {"name": "Ultraman", "page": "ultraman.html", "eras": ULTRA_ERAS,
+                 "series": ULTRAMAN_SERIES, "team": "Heroes"}
 FRANCHISES = [
     KAMEN_RIDER_INFO,
     SUPER_SENTAI_INFO,
-    {"name": "Ultraman", "page": "ultraman.html", "eras": [], "series": []},
+    ULTRAMAN_INFO,
 ]
-ALL_SERIES = KAMEN_RIDER_INFO["series"] + SUPER_SENTAI_INFO["series"]
+ALL_SERIES = KAMEN_RIDER_INFO["series"] + SUPER_SENTAI_INFO["series"] + ULTRAMAN_INFO["series"]
 for s in SENTAI:
     s["franchise"] = "sentai"
+for s in ULTRAMAN_SERIES:
+    s["franchise"] = "ultraman"
 
 # Every series page lives in series/, so two series can never share a slug
 slugs = [s["slug"] for s in ALL_SERIES]
@@ -94,7 +109,7 @@ def page(title, root, body):
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)} | Henshin Wiki</title>
-<meta name="claude:search" content="A Fandom-style fan wiki about Japanese tokusatsu. It has overview pages on tokusatsu, Kamen Rider, Super Sentai and Ultraman, plus a page for every Kamen Rider and Super Sentai series with an infobox, synopsis, production notes, legacy, hero cards and, for Super Sentai, the team's giant robot. Dark black, red and green design with a sidebar and search box.">
+<meta name="claude:search" content="A Fandom-style fan wiki about Japanese tokusatsu. It has overview pages on tokusatsu, Kamen Rider, Super Sentai and Ultraman, plus a page for every Kamen Rider, Super Sentai and Ultraman series with an infobox, synopsis, production notes, legacy, hero cards and, for Super Sentai, the team's giant robot. Dark black, red and green design with a sidebar and search box.">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/chakra-petch@5/600.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/chakra-petch@5/700.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans@5/400.css">
@@ -144,6 +159,8 @@ TV_ASAHI_CREDIT = "© Ishimori Pro / TV Asahi / ADK EM / Toei"
 def series_credit(s):
     if s.get("franchise") == "sentai":
         return "© Toei"
+    if s.get("franchise") == "ultraman":
+        return "© Tsuburaya Productions"
     if s["era"] == "Showa":
         return SHOWA_CREDIT
     return TV_ASAHI_CREDIT
@@ -199,7 +216,8 @@ def rider_image(series_slug, rider_name):
 
 
 # Card colors: Sentai roles reuse the Kamen Rider card styles
-ROLE_STYLE = {"Team leader": "main-rider", "Team member": "secondary-rider", "Extra hero": "secondary-rider"}
+ROLE_STYLE = {"Team leader": "main-rider", "Team member": "secondary-rider", "Extra hero": "secondary-rider",
+              "Main Ultra": "main-rider", "Fellow Ultra": "secondary-rider"}
 
 
 def rider_cards(series_slug, riders, heading="Riders"):
@@ -263,7 +281,10 @@ def series_page(s, index, franchise):
         ("Network", s["network"]),
         ("Head writer", s.get("writer", "")),
     ]
-    if franchise is SUPER_SENTAI_INFO:
+    if franchise is ULTRAMAN_INFO:
+        rows[-1] = ("Developed by", s.get("writer", ""))
+        rows += [("Ultra Series entry", s.get("entry", "")), ("Defense team", s["motif"]), ("Transformation", s["device"])]
+    elif franchise is SUPER_SENTAI_INFO:
         rows += [("Team motif", s["motif"]), ("Transformation", s["device"]), ("Giant robot", s.get("robot", ""))]
     else:
         rows += [("Motif", s["motif"]), ("Transformation", s["device"])]
@@ -277,7 +298,7 @@ def series_page(s, index, franchise):
         headings.append("Giant robot")
     headings.append(franchise["team"])
 
-    body = f"""<p class="breadcrumb"><a href="../index.html">Home</a> › <a href="../{franchise["page"]}">{franchise["name"]}</a> › <a href="../{franchise["page"]}#{s["era"].lower()}">{s["era"]} era</a></p>
+    body = f"""<p class="breadcrumb"><a href="../index.html">Home</a> › <a href="../{franchise["page"]}">{franchise["name"]}</a> › <a href="../{franchise["page"]}#{anchor(s["era"])}">{s["era"]} era</a></p>
 <h1>{esc(s["title"])}</h1>
 <p class="subtitle"><span lang="ja">{esc(s["jp"])}</span> · {esc(s["years"])}</p>
 {notice}
@@ -294,14 +315,18 @@ def series_page(s, index, franchise):
     return page(s["title"], root, body)
 
 
-def series_table(series_list):
+def anchor(text):
+    return text.lower().replace(" ", "-")
+
+
+def series_table(series_list, motif_label="Motif"):
     rows = ""
     for s in series_list:
         rows += f'<tr><td><a href="series/{s["slug"]}.html">{esc(s["title"])}{face("", s["slug"])}</a></td><td>{esc(s["years"])}</td><td>{esc(s["motif"])}</td></tr>'
-    return f'<table class="series-table"><thead><tr><th>Series</th><th>Years</th><th>Motif</th></tr></thead><tbody>{rows}</tbody></table>'
+    return f'<table class="series-table"><thead><tr><th>Series</th><th>Years</th><th>{motif_label}</th></tr></thead><tbody>{rows}</tbody></table>'
 
 
-def hub_page(data, filename, eras=()):
+def hub_page(data, filename, eras=(), motif_label="Motif"):
     root = ""
     headings = [heading for heading, paragraphs in data["sections"]]
     sections_html = ""
@@ -310,7 +335,7 @@ def hub_page(data, filename, eras=()):
 
     for era, years, series_list in eras:
         if series_list:
-            sections_html += f'<section id="{era.lower()}"><h3>{era} era ({years})</h3>{series_table(series_list)}</section>'
+            sections_html += f'<section id="{anchor(era)}"><h3>{era} era ({years})</h3>{series_table(series_list, motif_label)}</section>'
 
     body = f"""<p class="breadcrumb"><a href="index.html">Home</a> › {esc(data["title"])}</p>
 <h1>{esc(data["title"])}</h1>
@@ -366,7 +391,7 @@ def home_page():
     body = f"""<section class="hero">
   <p class="hero-kicker">変身 · The tokusatsu encyclopedia</p>
   <h1>Henshin Wiki</h1>
-  <p>A fan-made guide to Japanese special-effects heroes: where they came from, how they were made, and every Kamen Rider and Super Sentai series.</p>
+  <p>A fan-made guide to Japanese special-effects heroes and the shows they come from.</p>
 </section>
 <div class="portal-grid">
   <a class="portal" href="tokusatsu.html"><small>Start here</small><strong>Tokusatsu</strong><span>The genre, its history, and the henshin hero.</span></a>
@@ -376,12 +401,14 @@ def home_page():
 </div>
 <section class="about">
 <h2>About this wiki</h2>
-<p>Henshin Wiki is a student fan project that explains Japanese special-effects heroes to people who are new to them. Every Kamen Rider and Super Sentai series has its own page covering the story, how the show was made, its legacy, and its heroes, plus each Super Sentai team's giant robot, with a focus on each series' transformation gimmick. Start with <a href="tokusatsu.html">Tokusatsu</a> for the basics, or jump straight to any series below.</p>
+<p>Tokusatsu means "special filming" in Japanese. It's live-action TV and film made with practical effects: actors in rubber suits, miniature cities built to be smashed, and real explosions. Its best-known heroes transform, or henshin, to fight, and this wiki has a page for every Kamen Rider, Super Sentai and Ultraman series. New here? <a href="tokusatsu.html">Go here to get started</a>.</p>
 </section>
 {featured_series()}
 <h2>Every Kamen Rider series</h2>
 {era_blocks(ERAS, "Kamen Rider ")}
 {sentai_section}
+<h2>Every Ultraman series</h2>
+{era_blocks(ULTRA_ERAS, "")}
 """
     with open(os.path.join(OUT, "index.html"), "w", encoding="utf-8") as f:
         f.write(page("Home", "", body))
@@ -428,8 +455,8 @@ def main():
     hub_page(TOKUSATSU, "tokusatsu.html")
     hub_page(KAMEN_RIDER, "kamen-rider.html", ERAS)
     hub_page(SUPER_SENTAI, "super-sentai.html", SENTAI_ERAS)
-    hub_page(ULTRAMAN, "ultraman.html")
-    for franchise in [KAMEN_RIDER_INFO, SUPER_SENTAI_INFO]:
+    hub_page(ULTRAMAN, "ultraman.html", ULTRA_ERAS, "Defense team")
+    for franchise in [KAMEN_RIDER_INFO, SUPER_SENTAI_INFO, ULTRAMAN_INFO]:
         for index, s in enumerate(franchise["series"]):
             with open(os.path.join(OUT, "series", s["slug"] + ".html"), "w", encoding="utf-8") as f:
                 f.write(series_page(s, index, franchise))

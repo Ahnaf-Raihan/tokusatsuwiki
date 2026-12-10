@@ -153,3 +153,44 @@ Robot names come from the Fandom "Category:Mecha" lists for each series.
 - Boonboomger: https://en.wikipedia.org/wiki/Bakuage_Sentai_Boonboomger, https://powerrangers.fandom.com/wiki/Bakuage_Sentai_Boonboomger
 - Gozyuger: https://en.wikipedia.org/wiki/No.1_Sentai_Gozyuger, https://powerrangers.fandom.com/wiki/No.1_Sentai_Gozyuger
 - Super Sentai hiatus after Gozyuger (hub page): https://en.wikipedia.org/wiki/Super_Sentai
+
+## Ultraman series pages
+
+Transformation devices were checked on the Ultraman Wiki (ultra.fandom.com). Era grouping follows Tsuburaya's Showa, Heisei and New Generation Heroes lines (https://en.wikipedia.org/wiki/Ultra_Series).
+
+### Showa
+
+- Ultraman: https://en.wikipedia.org/wiki/Ultraman_(1966_TV_series)
+- Ultraseven: https://en.wikipedia.org/wiki/Ultraseven
+- Return of Ultraman: https://en.wikipedia.org/wiki/Return_of_Ultraman
+- Ultraman Ace: https://en.wikipedia.org/wiki/Ultraman_Ace
+- Ultraman Taro: https://en.wikipedia.org/wiki/Ultraman_Taro
+- Ultraman Leo: https://en.wikipedia.org/wiki/Ultraman_Leo
+- Ultraman 80: https://en.wikipedia.org/wiki/Ultraman_80
+
+### Heisei
+
+- Ultraman Tiga: https://en.wikipedia.org/wiki/Ultraman_Tiga
+- Ultraman Dyna: https://en.wikipedia.org/wiki/Ultraman_Dyna
+- Ultraman Gaia: https://en.wikipedia.org/wiki/Ultraman_Gaia
+- Ultraman Cosmos: https://en.wikipedia.org/wiki/Ultraman_Cosmos
+- Ultraman Nexus: https://en.wikipedia.org/wiki/Ultraman_Nexus
+- Ultraman Max: https://en.wikipedia.org/wiki/Ultraman_Max
+- Ultraman Mebius: https://en.wikipedia.org/wiki/Ultraman_Mebius
+
+### New Generation
+
+- Ultraman Ginga: https://en.wikipedia.org/wiki/Ultraman_Ginga
+- Ultraman Ginga S: https://en.wikipedia.org/wiki/Ultraman_Ginga_S
+- Ultraman X: https://en.wikipedia.org/wiki/Ultraman_X
+- Ultraman Orb: https://en.wikipedia.org/wiki/Ultraman_Orb
+- Ultraman Geed: https://en.wikipedia.org/wiki/Ultraman_Geed
+- Ultraman R/B: https://en.wikipedia.org/wiki/Ultraman_R/B
+- Ultraman Taiga: https://en.wikipedia.org/wiki/Ultraman_Taiga
+- Ultraman Z: https://en.wikipedia.org/wiki/Ultraman_Z
+- Ultraman Trigger: New Generation Tiga: https://en.wikipedia.org/wiki/Ultraman_Trigger:_New_Generation_Tiga
+- Ultraman Decker: https://en.wikipedia.org/wiki/Ultraman_Decker
+- Ultraman Blazar: https://en.wikipedia.org/wiki/Ultraman_Blazar
+- Ultraman Arc: https://en.wikipedia.org/wiki/Ultraman_Arc
+- Ultraman Omega: https://en.wikipedia.org/wiki/Ultraman_Omega
+- Ultraman Teo: https://en.wikipedia.org/wiki/Ultraman_Teo

@@ -20,7 +20,7 @@ REIWA = [
             "The gimmick is the Progrise Keys, key-shaped items holding data from animals. Aruto presses a key's button, scans it on his belt, then opens it and slots it in, and each key gives Zero-One a different animal-based form. Producer Takahito Omori visited tech institutes and spoke with AI experts while planning the show in 2018. The name began as Rei-One, short for Reiwa's first Rider, and since rei can also be read as zero, it became Zero-One.",
         ],
         "legacy": [
-            "The series asks whether an AI can have a heart and what humans and machines owe each other. In 2021, Shout! Factory released Zero-One on Blu-ray in North America, the first Kamen Rider series to get that kind of release there.",
+            "The series is about whether an AI can have a heart. In 2021, Shout! Factory released Zero-One on Blu-ray in North America, the first Kamen Rider series to get that kind of release there.",
             "Its film, <em>REAL×TIME</em>, was meant to open in July 2020 but was pushed to December 18 because of the pandemic. A spin-off film starring Vulcan and Valkyrie followed in 2021. During the 2020 filming break, it aired five special episodes in which the characters look back on past events.",
         ],
         "films": [
@@ -91,14 +91,13 @@ REIWA = [
         "device": "Revice Driver and Vistamps",
         "synopsis": [
             "Ikki Igarashi is the oldest son of a family that runs a public bathhouse, and he will do anything for them. When a cult called Deadman attacks, he makes a contract with Vice, a demon that lives inside him. Together they become two Riders at once, Revi and Vice.",
-            "Ikki's younger brother Daiji joins Fenix, a government group fighting Deadman, and his sister Sakura has her own secrets. All three siblings eventually become Riders. Through it all, Vice keeps pushing to take over Ikki's body, and the family slowly learns the truth behind Deadman. The story goes back to 1971, when the military group NOAH found the remains of the first devil, Giff, in Latin America, along with the artifact later used to make Vistamps. Deadman wants to bring Giff back, and Fenix built the Revice Driver to fight it.",
+            "Ikki's younger brother Daiji joins Fenix, a government group fighting Deadman, and his sister Sakura has her own secrets. All three siblings eventually become Riders. All the while, Vice keeps pushing to take over Ikki's body, and the family slowly learns the truth behind Deadman. The story goes back to 1971, when the military group NOAH found the remains of the first devil, Giff, in Latin America, along with the artifact later used to make Vistamps. Deadman wants to bring Giff back, and Fenix built the Revice Driver to fight it.",
         ],
         "production": [
             "Revice was the franchise's 50th anniversary series. Its main Rider is two characters at once: Ikki as Revi and his demon partner Vice, who appears beside him in a separate suit.",
             "The gimmick is the Vistamps, stamp-shaped items holding the genes of animals and dinosaurs. Ikki presses a Vistamp onto his belt like an office stamp to transform, and the family's Riders can trade Vistamps with each other. Vice can turn into a hoverbike based on the real XTurismo hoverbike made by A.L.I. Technologies. The opening theme, liveDevil, is performed by Da-iCE with Subaru Kimura.",
         ],
         "legacy": [
-            "The series focuses on family, with all three Igarashi siblings becoming Riders.",
             "After the series ended, the spin-off film <em>Revice Forward</em> centered on Daiji and on Hiromi Kadota, Kamen Rider Demons. In an online poll of Revice characters by the Japanese site NLab, Hiromi Kadota came first with 1,845 of 4,528 votes. The 2022 web series The Mystery brought back actors from W and Drive.",
         ],
         "films": [
@@ -141,7 +140,7 @@ REIWA = [
         ],
         "legacy": [
             "Geats appeared with the Revice cast in a crossover film before its own series began.",
-            "The cast returned for <em>Jyamato Awaking</em> in 2024, set after the series. Its film, 4 Aces and the Black Fox, came out on July 28, 2023, and gave Gotchard his first appearance. Shout! Studios released the full series on Blu-ray in North America on April 23, 2024, with English subtitles. It was the fifth Kamen Rider series released on home media there.",
+            "Its film, 4 Aces and the Black Fox, came out on July 28, 2023, and gave Gotchard his first appearance. The cast returned in 2024 for <em>Jyamato Awaking</em>, set after the series. Shout! Studios released the full series on Blu-ray in North America on April 23, 2024, with English subtitles. It was the fifth Kamen Rider series released on home media there.",
         ],
         "films": [
             ("Kamen Rider Geats × Revice: Movie Battle Royale", "2022", "a crossover that introduced Geats"),
@@ -176,11 +175,9 @@ REIWA = [
             "He learns that his school hides a secret academy for alchemists, where he trains with the serious Rinne Kudo. Villains merge Chemies with people's negative feelings to create monsters called Malgam. Hotaro treats each Chemy as a friend and wants to protect both people and Chemies.",
         ],
         "production": [
-            "Yuko Hasegawa was head writer.",
-            "The gimmick is the Ride Chemy Cards. Each Chemy lives in a card, and Gotchard loads two at a time into his belt, so his form depends on which two Chemies he pairs. It premiered on September 3, 2023, and was the first series with an alchemy theme. Its opening theme, CHEMY x STORY, is by the rock band Back-On, and from episode 17 a new version was performed with the band Flow.",
+            "Yuko Hasegawa was head writer. The gimmick is the Ride Chemy Cards. Each Chemy lives in a card, and Gotchard loads two at a time into his belt, so his form depends on which two Chemies he pairs. It premiered on September 3, 2023, and was the first series with an alchemy theme. Its opening theme, CHEMY x STORY, is by the rock band Back-On, and from episode 17 a new version was performed with the band Flow.",
         ],
         "legacy": [
-            "Gotchard has a bright, school-based setting, with friendship between humans and Chemies at its center.",
             "Its film, <em>The Future Daybreak</em>, introduced a version of Hotaro from twenty years in the future, played by DAIGO. The V-Cinema Graduations, set after the finale, had a limited theatrical release on February 21, 2025. The web special Gotchard vs. Kamen Rider Legend came out on November 5, 2023, and in South Korea the series began airing on September 7, 2024.",
         ],
         "films": [
@@ -217,7 +214,7 @@ REIWA = [
         ],
         "legacy": [
             "The series ended in August 2025 with Shoma defeating his brother Lango.",
-            "A follow-up film, <em>Guilty Parfait</em>, came out in November 2025. Its summer film, Invaders of the House of Snacks, came out on July 25, 2025, and gave ZEZTZ his first appearance. The villain Glotta also got a web audio drama series, starting with Glotta's Valentine in February 2025.",
+            "The villain Glotta got a web audio drama series, starting with Glotta's Valentine in February 2025. The summer film, Invaders of the House of Snacks, came out on July 25, 2025, and gave ZEZTZ his first appearance, and a follow-up film, <em>Guilty Parfait</em>, came out in November 2025.",
         ],
         "films": [
             ("Kamen Rider Gavv: Invaders of the House of Snacks", "2025", "the summer film"),

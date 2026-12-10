@@ -69,7 +69,7 @@ REIWA_SENTAI = [
         "production": [
             "Kiramager was the first Super Sentai series to air entirely in the Reiwa era, and the first to start with three giant robots. The heroes transform with the Kiramai Changer, and living vehicles called Mashin combine into Kiramaizin.",
             "The COVID-19 pandemic hit during the first season. Production stopped after lead actor Rio Komiya tested positive in March 2020, and the show paused after episode 10 in May. Specials filled the gap until filming restarted on June 1, and episode 11 aired on June 21.",
-            "The summer movie, Be-Bop Dream, was also postponed and came out in February 2021. It premiered on March 8, 2020, and its main motifs are genies, gemstones and vehicles.",
+            "It premiered on March 8, 2020, and its main motifs are genies, gemstones and vehicles. The summer movie, Be-Bop Dream, was also postponed and came out in February 2021.",
         ],
         "legacy": [
             "Kiramager is the sixth vehicle-themed Sentai series. Its villain Yodonna got her own spin-off series, starting with Yodonna in 2021.",
@@ -115,7 +115,7 @@ REIWA_SENTAI = [
             "As Zenkaizer, he teams up with four machine people called Kikainoids, Juran, Gaon, Magine and Vroon. Kaito is also searching for his parents, who disappeared while researching other worlds. The World Pirates, led by Zocks Goldtsuiker, fight Tozitend too. Stacy, a mysterious young man tied to Tozitend, also gets in the way.",
         ],
         "production": [
-            "Zenkaiger marked the franchise's 45th anniversary. It is the second special anniversary series after Gokaiger, and Junko Kōmura wrote most of it. The title comes from the phrase \"Zenryoku Zenkai\", meaning full throttle.",
+            "Zenkaiger was the franchise's 45th anniversary series. It is the second special anniversary series after Gokaiger, and Junko Kōmura wrote most of it. The title comes from the phrase \"Zenryoku Zenkai\", meaning full throttle.",
             "The Kikainoids' hero forms are based on older Sentai robots: Daizyuzin, GaoKing, MagiKing and DaiBouken. Kaito transforms with the Geartlinger, and he is white so he stands out in crossovers.",
             "The team combines into ZenkaiOh. An early plan for human-sized combined forms was dropped and later reused for Donbrothers.",
         ],
@@ -262,8 +262,7 @@ REIWA_SENTAI = [
             "The heroes transform with the Boonboom Changer. It is the seventh vehicle-themed Sentai series, and the last. It aired from March 3, 2024 to February 9, 2025. Its film, Promise the Circuit, came out on July 26, 2024.",
         ],
         "legacy": [
-            "The Boonboomgers met the King-Ohgers in a 2025 V-Cinema and the Gozyugers in 2026.",
-            "A web special in 2025 brought back Jeramie from King-Ohger. A web manga, Formation Lap, released on October 27, 2024, shows how Taiya and Ishiro first met before episode 1.",
+            "The Boonboomgers met the King-Ohgers in a 2025 V-Cinema and the Gozyugers in 2026. A web special in 2025 brought back Jeramie from King-Ohger. A web manga, Formation Lap, released on October 27, 2024, shows how Taiya and Ishiro first met before episode 1.",
         ],
         "films": [
             ("Bakuage Sentai Boonboomger the Movie: Promise the Circuit", "2024", "the series' own film"),

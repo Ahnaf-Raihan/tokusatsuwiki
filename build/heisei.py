@@ -20,8 +20,8 @@ HEISEI = [
             "Kuuga's gimmick is color-coded forms: Mighty, Dragon, Pegasus, and Titan, each with different abilities and weapons. Form changes became a standard feature of nearly every series that followed.",
         ],
         "legacy": [
-            "Kuuga was the first series of the Heisei era. Its head writer Arakawa returned 26 years later as the head writer of Kamen Rider My-Th.",
-            "A manga retelling written by Toshiki Inoue mixes in elements of Agito, and Titan Manga began publishing it in English in 2021. For the 25th anniversary in 2025, the \"Super Kuuga Exhibition\" toured Japan with Joe Odagiri as its audio guide. Kuuga was the first Rider series to air entirely in the Heisei period and the first standalone Rider TV series since Black RX. It was made jointly by Asatsu-DK and Toei.",
+            "Kuuga was the first Rider series to air entirely in the Heisei period and the first standalone Rider TV series since Black RX. Asatsu-DK and Toei made it together. Its head writer Arakawa returned 26 years later as the head writer of Kamen Rider My-Th.",
+            "A manga retelling written by Toshiki Inoue mixes in elements of Agito, and Titan Manga began publishing it in English in 2021. For the 25th anniversary in 2025, the \"Super Kuuga Exhibition\" toured Japan with Joe Odagiri as its audio guide.",
         ],
         "films": [
             ("Kamen Rider Kuuga (manga)", "English edition 2021", "a retelling written by Toshiki Inoue, published in English by Titan Manga"),
@@ -119,7 +119,7 @@ HEISEI = [
         "device": "Faiz Driver and Faiz Phone",
         "synopsis": [
             "The Smart Brain corporation secretly controls the Orphnoch, humans who died and came back as monsters. Smart Brain built three Rider Gears to protect the Orphnoch king, but one of them, the Faiz Gear, falls into the hands of Mari Sonoda. A drifter named Takumi Inui uses it to become Kamen Rider Faiz, and he and Mari end up living and working at a laundry run by the family of Keitaro Kikuchi. Smart Brain wants the Gear back and keeps sending Orphnoch after them.",
-            "The series also follows Yuji Kiba, who died in an accident and woke up as an Orphnoch. Smart Brain tries to recruit him, but he wants humans and Orphnoch to live in peace. Kiba and Takumi become friends as ordinary people without knowing each other's secrets, and the story keeps asking who the real monsters are.",
+            "The series also follows Yuji Kiba, who died in an accident and woke up as an Orphnoch. Smart Brain tries to recruit him, but he wants humans and Orphnoch to live in peace. Kiba and Takumi become friends as ordinary people without knowing each other's secrets.",
         ],
         "production": [
             "Toshiki Inoue wrote the entire series. Faiz's suit has glowing red lines, called the Photon Stream, that carry energy around his body.",
@@ -127,7 +127,7 @@ HEISEI = [
         ],
         "legacy": [
             "Faiz tells a morally gray story, in which many of the monsters are sympathetic and many of the humans are not.",
-            "It received a sequel film, <em>Kamen Rider 555 20th: Paradise Regained</em>, in 2024, with much of the original cast returning. Its 81-minute movie, Paradise Lost, came out on August 16, 2003, while the series was still airing. The cast reunited in 2014 to promote a Blu-ray release. Outside Japan it aired as Masked Rider 555, with a Tagalog dub in the Philippines and an English dub in Singapore. Writer Toshiki Inoue also wrote a novel version, Deformed Flowers, in 2004.",
+            "Its 81-minute movie, Paradise Lost, came out on August 16, 2003, while the series was still airing. The cast reunited in 2014 to promote a Blu-ray release, and much of it returned for the 2024 sequel film <em>Kamen Rider 555 20th: Paradise Regained</em>. Outside Japan it aired as Masked Rider 555, with a Tagalog dub in the Philippines and an English dub in Singapore. Writer Toshiki Inoue also wrote a novel version, Deformed Flowers, in 2004.",
         ],
         "films": [
             ("Kamen Rider 555: Paradise Lost", "2003", "a dystopian film written by Toshiki Inoue"),
@@ -195,12 +195,11 @@ HEISEI = [
             "Asumu Adachi is about to start high school and has no idea what he wants to do with his life. He meets Hibiki, a laid-back veteran Oni, and starts spending time around him and the other Oni. Watching Hibiki work, Asumu slowly figures out what kind of adult he wants to become.",
         ],
         "production": [
-            "Hibiki is the most unusual series of the Heisei era. Its heroes are not called Kamen Riders in the story, and the show focused on training and everyday life rather than constant action.",
+            "Hibiki's heroes are not called Kamen Riders in the story, and the show focused on training and everyday life rather than constant action.",
             "Partway through, producer Shigenori Takatera was replaced by Shinichiro Shirakura, and writers Tsuyoshi Kida and Shinji Ohishi were replaced by Toshiki Inoue and Shoji Yonemura. The final part shifted to a more traditional style, a change that divided fans.",
             "The gimmick is music. The Oni transform with a tuning fork instead of a belt, and they fight with drums, a trumpet, and a guitar. It aired from January 30, 2005 to January 22, 2006, alongside Magiranger. In the story the Oni work for Takeshi, a secret group founded two centuries earlier in Yoshino, Nara, and every Oni's name ends in -ki, which means oni.",
         ],
         "legacy": [
-            "Hibiki is the best example of a Rider who does not use a transformation belt.",
             "Its first half spends much of its time on folklore, training, and the bond between Hibiki and Asumu. Its PlayStation 2 game, released on December 1, 2005, could be played with the drum controller from the rhythm game Taiko no Tatsujin. In the Philippines it aired with a Tagalog dub as Masked Rider Hibiki from 2009 to 2010. Hobby Japan's Seven Ogres photo story retold the film Hibiki and the Seven Senki.",
         ],
         "films": [
@@ -275,7 +274,7 @@ HEISEI = [
         ],
         "legacy": [
             "Den-O kept returning in films for years after it ended, including the three-part <em>Cho-Den-O Trilogy</em> in 2010.",
-            "Lead actor Takeru Satoh later starred as Kenshin Himura in the live-action <em>Rurouni Kenshin</em> films. Its first film, I'm Born!, came out in August 2007, and the crossover Climax Deka with Kiva earned 730 million yen from theaters and DVD sales. A third film, Final Countdown, followed in October 2008. The Imagin also turned up outside the show, in a 2007 Crayon Shin-chan special set on the DenLiner and in a series of short Imagin Anime videos. The anime Sgt. Frog also parodied the show with frog-themed bullet trains.",
+            "Its first film, I'm Born!, came out in August 2007, and the crossover Climax Deka with Kiva earned 730 million yen from theaters and DVD sales. A third film, Final Countdown, followed in October 2008. The Imagin also turned up outside the show, in a 2007 Crayon Shin-chan special set on the DenLiner and in a series of short Imagin Anime videos, and Sgt. Frog parodied the show with frog-themed bullet trains. Lead actor Takeru Satoh later starred as Kenshin Himura in the live-action <em>Rurouni Kenshin</em> films.",
         ],
         "films": [
             ("Kamen Rider Den-O: I'm Born!", "2007", "the story of how Den-O, Zeronos, and the villain Gaoh began"),
@@ -308,10 +307,9 @@ HEISEI = [
         ],
         "production": [
             "Toshiki Inoue wrote the series, which uses two parallel timelines connected by music and family secrets.",
-            "The gimmick is Kivat-bat the 3rd, a talking bat whose bite transforms Wataru. Kiva's armor is held in place by chains that keep his power sealed. It premiered on January 27, 2008, alongside Go-onger, and was promoted with horror-film themes. The story is split between Wataru in the present and his father Otoya in 1986, 22 years earlier.",
+            "The gimmick is Kivat-bat the 3rd, a talking bat whose bite transforms Wataru. Kiva's armor is held in place by chains that keep his power sealed. It premiered on January 27, 2008, alongside Go-onger, and was promoted with horror-film themes.",
         ],
         "legacy": [
-            "Kiva's father and son structure made it unusual among Rider shows.",
             "Kouhei Takeda, who played Otoya, later returned to the franchise as Kamen Rider Grease in Build. Kiva and Den-O also starred together in a planetarium show at the Kagoshima Municipal Science Hall in 2009, teaching children about space. A novel by Kenji Konuta, supervised by writer Toshiki Inoue, came out in 2013.",
         ],
         "films": [
@@ -416,12 +414,12 @@ HEISEI = [
             "Eiji Hino, a wanderer with nothing but a pair of underwear on a stick, is given a belt by Ankh and becomes Kamen Rider OOO. Eiji once failed to save a girl during a civil war abroad, and now he wants to help anyone he can reach. The Kougami Foundation, run by the eccentric Kousei Kougami, supports the fight while collecting medals of its own.",
         ],
         "production": [
-            "Yasuko Kobayashi wrote the series, and its themes centered on desire and what people truly want.",
+            "Yasuko Kobayashi wrote the series, and its main theme is desire.",
             "The gimmick is the Core Medals. OOO combines three animal medals, one for the head, arms, and legs. The basic combination is TaToBa (hawk, tiger, grasshopper). It aired from September 5, 2010 to August 28, 2011. Its monsters were designed by Yutaka Izubuchi, who designed Agito's Lords, and Tamotsu Shinohara, who designed the monsters of Ryuki, Faiz and Kiva.",
         ],
         "legacy": [
-            "The story centers on the partnership between Eiji and Ankh, which the 10th anniversary film returned to.",
-            "A 10th anniversary film, <em>Kamen Rider OOO 10th: Core Medal of Resurrection</em>, was released in March 2022. Its main film, The Shogun and the 21 Core Medals, came out on August 6, 2011, and gave Fourze his first screen appearance. Writer Nobuhiro Mouri's novel tells the origin of the Core Medals and the Greeed from Ankh's point of view. In the Philippines the series aired with a Tagalog dub from 2014 to 2015.",
+            "Its main film, The Shogun and the 21 Core Medals, came out on August 6, 2011, and gave Fourze his first screen appearance. The 10th anniversary film, <em>Kamen Rider OOO 10th: Core Medal of Resurrection</em>, was released in March 2022 and went back to the partnership between Eiji and Ankh at the center of the series.",
+            " Writer Nobuhiro Mouri's novel tells the origin of the Core Medals and the Greeed from Ankh's point of view. In the Philippines the series aired with a Tagalog dub from 2014 to 2015.",
         ],
         "films": [
             ("Kamen Rider OOO Wonderful: The Shogun and the 21 Core Medals", "2011", "a trip to the Edo period, which also debuted Fourze"),
@@ -487,7 +485,7 @@ HEISEI = [
         ],
         "production": [
             "Wizard's four elemental forms were tied to gemstones, giving the suits a jewel-like design.",
-            "The gimmick is the Wizard Rings. Haruto wears a ring and holds it up to a hand-shaped belt buckle to transform or cast spells. It began airing on TV Asahi on September 2, 2012, with Tsuyoshi Kida as main writer. The series revolves around magic, rings and gemstones.",
+            "The gimmick is the Wizard Rings. Haruto wears a ring and holds it up to a hand-shaped belt buckle to transform or cast spells. It began airing on TV Asahi on September 2, 2012, with Tsuyoshi Kida as main writer.",
         ],
         "legacy": [
             "Wizard ran 53 episodes, longer than most of its era, so its successor Gaim began in October.",
@@ -520,12 +518,12 @@ HEISEI = [
             "The city's controlling corporation, Yggdrasill, is hiding a terrible truth about Helheim. The forest is spreading into the human world, and the Inves that eat its fruit grow stronger. Kouta's childhood friend Mitsuzane, who becomes Kamen Rider Ryugen, is pulled into Yggdrasill's plans. The dance crews are called Beat Riders, and many of their members play the Inves Game, pitting summoned monsters against each other.",
         ],
         "production": [
-            "Gaim was written by Gen Urobuchi, known for the anime Puella Magi Madoka Magica. His darker, plot-driven style created a series with many Riders, shifting alliances, and serious stakes.",
+            "Gaim was written by Gen Urobuchi, known for the anime Puella Magi Madoka Magica. He gave the show a darker, plot-driven story.",
             "The gimmick is the Lockseeds. Each Armored Rider locks a fruit-shaped padlock into the Sengoku Driver to gain fruit-themed samurai armor. Ryuta Tasaki directed, and the series began on October 6, 2013, alongside Kyoryuger and then ToQger.",
         ],
         "legacy": [
             "Gaim has a large cast of Riders, and many of them change sides during the story.",
-            "Its secondary Riders returned in the <em>Gaim Gaiden</em> spin-off films, starting with Zangetsu and Baron in 2015. Its summer film, Great Soccer Battle! Golden Fruits Cup!, was made with Japan's J. League and featured real soccer players. The Movie War Full Throttle crossover with Drive in December 2014 served as Gaim's epilogue.",
+            "Its secondary Riders returned in the <em>Gaim Gaiden</em> spin-off films, starting with Zangetsu and Baron in 2015. Its summer film, Great Soccer Battle! Golden Fruits Cup!, was made with Japan's J. League and featured real soccer players. The Movie War Full Throttle crossover with Drive in December 2014 was Gaim's epilogue.",
         ],
         "films": [
             ("Kamen Rider Gaim: Great Soccer Battle! Golden Fruits Cup!", "2014", "a soccer tournament with a golden fruit as the prize"),
@@ -557,12 +555,12 @@ HEISEI = [
             "A talking belt called Mr. Belt recruits Shinnosuke to become Kamen Rider Drive and investigate crimes connected to the Roidmudes. His partner, officer Kiriko Shijima, keeps him focused. Her brother Go later returns from America as Kamen Rider Mach. The accident also crippled a fellow officer. The public calls the time-slowing events Slowdowns, because they leave people unable to move.",
         ],
         "production": [
-            "Riku Sanjo returned as head writer after W. Drive is the Rider who drives a car, the Tridoron, instead of riding a motorcycle.",
+            "Riku Sanjo returned as head writer after W. Drive drives a car, the Tridoron, instead of riding a motorcycle.",
             "The gimmick is the Shift Cars, small cars that change Drive's form and weapons. It premiered on TV Asahi on October 5, 2014, with Ryuta Tasaki as director.",
         ],
         "legacy": [
             "Drive mixes its fights with police cases, and Chaser, a Roidmude, slowly becomes a hero.",
-            "Chaser and Mach each received their own <em>Drive Saga</em> spin-off film in 2016. Its summer film, Surprise Future, featured a villain called Dark Drive whose car, the NexTridoron, was based on a real Mercedes-AMG GT. The film also gave Ghost his first screen appearance. The Drive Saga spin-offs mixed V-Cinema, audio dramas and web videos, starting with Kamen Rider Chaser in April 2016. A novel, Mach Saga, is set two years after the final episode.",
+            "Its summer film, Surprise Future, featured a villain called Dark Drive whose car, the NexTridoron, was based on a real Mercedes-AMG GT, and it gave Ghost his first screen appearance. Chaser and Mach got their own stories in the <em>Drive Saga</em> spin-offs, a mix of V-Cinema, audio dramas and web videos that began with Kamen Rider Chaser in April 2016. A novel, Mach Saga, is set two years after the final episode.",
         ],
         "films": [
             ("Kamen Rider Drive: Surprise Future", "2015", "Shinnosuke faces Dark Drive, a Rider from the future"),
@@ -675,7 +673,7 @@ HEISEI = [
         ],
         "legacy": [
             "Build's story continued in the <em>New World</em> spin-off films in 2019, which focused on Cross-Z and Grease.",
-            "Kouhei Takeda, who played Grease, had earlier played Otoya Kurenai in Kiva. The Smash monsters were designed so their motifs were hard to guess, which made it a surprise when the heroes captured their essence in bottles. A stage show, Final Stage, served as an epilogue to the series. The PlayStation 4 game Climax Fighters, released on December 7, 2017, was the first Kamen Rider game localized for Southeast Asia and Korea, and the Blu-ray set included the spin-off miniseries ROGUE.",
+            "Kouhei Takeda, who played Grease, had earlier played Otoya Kurenai in Kiva. The Smash monsters were designed so their motifs were hard to guess, which made it a surprise when the heroes captured their essence in bottles. A stage show, Final Stage, was an epilogue to the series. The PlayStation 4 game Climax Fighters, released on December 7, 2017, was the first Kamen Rider game localized for Southeast Asia and Korea, and the Blu-ray set included the spin-off miniseries ROGUE.",
         ],
         "films": [
             ("Kamen Rider Build the Movie: Be the One", "2018", "Cross-Z turns against Sento"),

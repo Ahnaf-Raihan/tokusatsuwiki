@@ -13,7 +13,7 @@ SHOWA = [
         "device": "Typhoon belt",
         "synopsis": [
             "Takeshi Hongo is a brilliant biochemistry student and motorcycle racer. The terrorist organization Shocker kidnaps him and rebuilds him into a grasshopper-themed cyborg, planning to make him one of its soldiers. Before Shocker can erase his mind, Hongo escapes with the help of Professor Midorikawa, a scientist forced to work for the group. His power comes from the Typhoon, a belt with a windmill at its center that runs on wind energy.",
-            "Now a man who is no longer fully human, Hongo turns Shocker's own technology against it as Kamen Rider. He is later joined by Hayato Ichimonji, a photographer given the same cyborg surgery, who becomes Kamen Rider 2. Together they battle Shocker's monstrous Kaijin and eventually its successor, Gel-Shocker.",
+            "No longer fully human, Hongo turns Shocker's own technology against it as Kamen Rider. He is later joined by Hayato Ichimonji, a photographer given the same cyborg surgery, who becomes Kamen Rider 2. Together they battle Shocker's monstrous Kaijin and eventually its successor, Gel-Shocker.",
         ],
         "production": [
             "In 1970, MBS asked Toei for a new show that would pull in viewers. Toei producer Toru Hirayama proposed a masked hero and brought in manga artist Shotaro Ishinomori to design him. Early concepts included a skull-faced hero called Skull Man before the design settled on a grasshopper, a creature tied to nature that fit the show's theme of a hero fighting for the natural world against a technology-driven enemy. Masaru Igami was the main writer.",
@@ -21,7 +21,7 @@ SHOWA = [
             "The Typhoon belt was the show's big toy. Popy, a Bandai company, sold a light-up version that is commonly reported to have sold about 3.8 million units. The theme song, \"Let's Go!! Rider Kick,\" was composed by Shunsuke Kikuchi with lyrics by Ishinomori, and Fujioka sang the original version.",
         ],
         "legacy": [
-            "The show was an enormous success and set off the 1970s \"henshin boom\", a wave of transforming-hero programs on Japanese television. Toy belts, Rider cards packaged with snacks, and the Rider Kick all became cultural fixtures. Nearly every core idea of the franchise, from the belt to the hero born from the enemy's power, comes from this first series.",
+            "The show was a hit and set off the 1970s \"henshin boom\", a wave of transforming-hero programs on Japanese television. Toy belts, Rider cards packaged with snacks, and the Rider Kick all started here. So did nearly every core idea of the franchise, from the belt to a hero made with the enemy's own technology.",
             "The story has been retold several times. <em>Kamen Rider: The First</em> (2005) remade it for an older audience, and Hideaki Anno's <em>Shin Kamen Rider</em> (2023) retold it again. For the 45th anniversary, Fujioka himself returned as Hongo in <em>Kamen Rider 1</em> (2016), which he co-wrote.",
         ],
         "films": [
@@ -57,11 +57,11 @@ SHOWA = [
         ],
         "production": [
             "V3 was planned as a direct continuation of the original show, keeping its writers and producers. It established the idea that each new series introduces a new numbered Rider while the older Riders remain part of the same world and can return as guests.",
-            "The series' gimmick was mystery. Instead of showing all of V3's abilities at once, the show revealed his 26 secret powers gradually, which gave each new episode a reason to watch for the next trick. Every episode opens with a narration introducing Shiro as an altered human who was mortally wounded by Destron. It aired on MBS and NET from February 17, 1973 to February 9, 1974.",
+            "The series' gimmick is V3's 26 secret powers, which the show revealed a few at a time instead of all at once. Every episode opens with a narration introducing Shiro as an altered human who was mortally wounded by Destron. It aired on MBS and NET from February 17, 1973 to February 9, 1974.",
         ],
         "legacy": [
             "V3 also introduced Riderman, who starts out working for the villains and has only part of a Rider's powers. Later series would often give their secondary Riders this kind of mixed loyalty.",
-            "Shiro Kazami was reimagined in the film <em>Kamen Rider: The Next</em> (2007), a sequel to <em>The First</em> that borrows elements from V3. Kazuki Kato, who had played Kamen Rider Drake in <a href=\"kabuto.html\">Kabuto</a>, took the role. Its first movie was a cinema version of episode 2. In the second, V3 vs. Destron Mutants, Destron goes after a powerful new mineral called satanum.",
+            "V3's first movie was a cinema version of episode 2. In the second, V3 vs. Destron Mutants, Destron goes after a powerful new mineral called satanum. Decades later, Shiro Kazami was reimagined in the film <em>Kamen Rider: The Next</em> (2007), a sequel to <em>The First</em> that borrows elements from V3, with Kazuki Kato, who had played Kamen Rider Drake in <a href=\"kabuto.html\">Kabuto</a>, in the role.",
         ],
         "films": [
             ("Kamen Rider V3 vs. Destron Mutants", "1973", "a short film set during the series"),
@@ -123,12 +123,12 @@ SHOWA = [
             "His first enemy is the Geddon organization, which wants the Gigi Armlet's power. After Geddon falls, the Garanda Empire of Great Emperor Zero takes over. Zero holds the Gaga Armlet, the Gigi Armlet's twin, and Amazon can only beat him by uniting both armlets.",
         ],
         "production": [
-            "Amazon is very different from earlier Riders: he is not a cyborg, he fights by biting and clawing, and his power is mystical rather than scientific. His gimmick is the pair of Incan armlets, Gigi and Gaga, which hold the key to his strength.",
+            "Amazon is very different from earlier Riders: he is not a cyborg, he fights by biting and clawing, and his power is mystical rather than scientific. His gimmick is the pair of Incan armlets, Gigi and Gaga, which are the source of his strength.",
             "The series was cut short at 24 episodes, the shortest run in the franchise, because MBS changed its network affiliation in 1975, which forced a reshuffle of its programming. Amazon was the first Rider not based on a grasshopper. His look came from a large lizard such as a Komodo dragon.",
         ],
         "legacy": [
-            "Amazon's feral, animalistic style was so distinctive that it was reimagined decades later as <em>Kamen Rider Amazons</em>, a darker series for adults. It ran for two seasons on Amazon Prime Video from 2016 to 2017 and is known as <em>Amazon Riders</em> outside Japan.",
-            "The Amazons story is set in its own world, separate from the main Kamen Rider timeline, and its two seasons were later re-edited into films. In 2004, a Hobby Japan photo story called Pre-Stage served as a prologue to the series. Amazons was made for the franchise's 45th anniversary, as a joint project between Toei and Amazon.",
+            "Amazon's feral fighting style was reimagined decades later as <em>Kamen Rider Amazons</em>, a darker series for adults. It ran for two seasons on Amazon Prime Video from 2016 to 2017 and is known as <em>Amazon Riders</em> outside Japan.",
+            "The Amazons story is set in its own world, separate from the main Kamen Rider timeline, and its two seasons were later re-edited into films. In 2004, a Hobby Japan photo story called Pre-Stage was a prologue to the series. Amazons was made for the franchise's 45th anniversary, as a joint project between Toei and Amazon.",
         ],
         "films": [
             ("Kamen Rider Amazon: The Movie", "1975", "a theatrical version of episode 16"),
@@ -156,7 +156,7 @@ SHOWA = [
             "After Black Satan falls, Stronger faces the Delza Army, and in the finale all seven Riders up to that point unite for the final battle. The friend was Goro Numata, and Shigeru escapes before Black Satan can brainwash him. The Delza Army is formed by General Shadow, a Black Satan officer who fights with the Shadow Sword and a playing-card attack called Trump Shoot.",
         ],
         "production": [
-            "Stronger was designed as a heroic, bombastic show with a loud, confident lead. It was intended as the last Kamen Rider series for a while, and its finale gathering all seven Riders served as a send-off before the franchise went on a break from 1976 to 1979.",
+            "Stronger was designed as a heroic, bombastic show with a loud, confident lead. It was intended as the last Kamen Rider series for a while, and its finale gathering all seven Riders was a send-off before the franchise went on a break from 1976 to 1979.",
             "The series' upgrade gimmick is Charge Up. After surgery in episode 31, Stronger can power up into a stronger form, but he must use the extra power within a minute or he will explode. It aired on TBS and MBS from April 5 to December 27, 1975.",
         ],
         "legacy": [
@@ -202,7 +202,7 @@ SHOWA = [
         ],
         "riders": [
             {"name": "Skyrider", "user": "Hiroshi Tsukuba", "actor": "Hiroaki Murakami", "role": "Main Rider",
-             "desc": "The eighth Rider and the first who can actually fly, thanks to the Sailing Jump. Along the way he learns from all seven Riders who came before him."},
+             "desc": "The eighth Rider and the first who can fly, thanks to the Sailing Jump. Along the way he learns from all seven Riders who came before him."},
         ],
     },
     {
@@ -226,7 +226,7 @@ SHOWA = [
             "Super-1's gimmick is the Five Hands: swappable gauntlets that give him different powers, such as the red Power Hands for super strength. The idea of switching tools for different powers became central to later Rider toys. It aired on MBS from October 17, 1980 to October 3, 1981.",
         ],
         "legacy": [
-            "Super-1 was the last full-length Showa series of its run. After it ended, the franchise left regular TV until Kamen Rider Black in 1987, apart from the 1984 ZX special. Its 1981 movie, produced by Toru Hirayama, has Super-1 protect children from a mountain village that Dogma attacked to steal the Flying Dragon Fortress. RPN-9 aired it in the Philippines as Masked Rider Super One from 1983 to 1984. It also reached Indonesia in 1995 on RCTI, with new theme songs in place of the originals.",
+            "After Super-1 ended, the franchise left regular TV until Kamen Rider Black in 1987, apart from the 1984 ZX special. Its 1981 movie, produced by Toru Hirayama, has Super-1 protect children from a mountain village that Dogma attacked to steal the Flying Dragon Fortress. RPN-9 aired it in the Philippines as Masked Rider Super One from 1983 to 1984. It also reached Indonesia in 1995 on RCTI, with new theme songs in place of the originals.",
         ],
         "films": [
             ("Kamen Rider Super-1: The Movie", "1981", "an original film written by Takashi Ezure, with the earlier Riders returning to help"),
@@ -254,10 +254,10 @@ SHOWA = [
         ],
         "production": [
             "ZX was never a TV series. After Super-1 ended in 1981, Toei and Ishinomori kept the brand alive without a weekly show by introducing a new Rider through children's magazines such as Terebi Magazine, as photo stories, and through stage shows and toys starting in 1982.",
-            "His only TV appearance was the one-hour special \"Birth of the 10th! Kamen Riders All Together!!\", which aired on January 3, 1984, and served as a celebration and a proper on-screen debut for ZX. A full ZX series was never made, and the franchise did not return to weekly TV until Kamen Rider Black in 1987.",
+            "His only TV appearance was the one-hour special \"Birth of the 10th! Kamen Riders All Together!!\", which aired on January 3, 1984, and gave ZX his on-screen debut. The franchise did not return to weekly TV until Kamen Rider Black in 1987.",
         ],
         "legacy": [
-            "Because of his unusual origin, ZX is the only Showa Rider who is officially numbered among the main Riders but has no series of his own. He has appeared in later crossover films, and he is a favorite trivia answer among fans.",
+            "Because of his unusual origin, ZX is the only Showa Rider who is officially numbered among the main Riders but has no series of his own. He has appeared in later crossover films.",
             "The manga <em>Kamen Rider Spirits</em> by Kenichi Muraeda, which began in 2001, gave ZX a much bigger role. Its second arc retells his origin and focuses on him. Badan came back years later in ToQger vs. Kamen Rider Gaim and Heisei Rider vs. Showa Rider.",
         ],
         "films": [

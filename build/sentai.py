@@ -65,7 +65,7 @@ SENTAI = [
         ],
         "production": [
             "J.A.K.Q. was again created by Shotaro Ishinomori and written by Shozo Uehara, who developed the series. Ishinomori also wrote the lyrics for the opening theme, sung by Isao Sasaki.",
-            "The series was cancelled after 35 episodes, making it the only Super Sentai show cut short that way. Big One was the first white hero in the franchise. Its working titles included Dengeki Sentai Crossbonger, and the Dengeki and Kagaku parts of those names were later used for Changeman and Dynaman.",
+            "The series was cancelled after 35 episodes. No other Super Sentai show has been cut short that way. Big One was the first white hero in the franchise. Its working titles included Dengeki Sentai Crossbonger, and the Dengeki and Kagaku parts of those names were later used for Changeman and Dynaman.",
         ],
         "legacy": [
             "J.A.K.Q. was followed by a crossover film with the Gorengers, the first team-up between two Sentai teams.",
@@ -111,7 +111,6 @@ SENTAI = [
             "Two members were replaced during the run. Miss America's Diane Martin was succeeded by Maria Nagisa in episode 24, and Battle Cossack's Kensaku Shiraishi died in episode 33 and was replaced by Makoto Jin.",
         ],
         "legacy": [
-            "It brought together the Super Sentai name and the giant robot, and every later series kept both.",
             "Battle Japan was one of the 24 red heroes in Gaoranger vs. Super Sentai, and Battle Kenya's Shiro Akebono appeared in Kaizoku Sentai Gokaiger. Inside the show the team is simply called Battle Fever, and the J is only part of the show's title. It was the last Sentai series to air in the 1970s, and the first with a regular female villain. It was first planned as Captain Japan, a show about one main hero teaming up with others.",
         ],
         "films": [
@@ -420,7 +419,7 @@ SENTAI = [
             {"name": "Yellow Flash", "user": "Sara", "actor": "Yoko Nakamura", "role": "Team member",
              "desc": "A gymnast who seems cold but cares deeply, and who studies the enemy's tactics. She is the daughter of Dr. Tokimura."},
             {"name": "Pink Flash", "user": "Lou", "actor": "Mayumi Yoshida", "role": "Team member",
-             "desc": "Raised on the high-gravity planet Pink Star, where she developed incredible jumping ability."},
+             "desc": "Raised on the high-gravity planet Pink Star, where she learned to jump unusually high."},
         ],
     },
     {
