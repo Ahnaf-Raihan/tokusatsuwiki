@@ -17,7 +17,7 @@ SENTAI = [
         "robot": "None (the team flies the Variblune and other craft)",
         "synopsis": [
             "The Black Cross Army attacks the branches of EAGLE, a secret organization that defends the Earth. Five agents survive the attacks, and EAGLE gives them electronic battle suits that make them stronger and faster than ordinary people.",
-            "Calling themselves the Gorengers, the five operate from a secret base hidden under a snack shop called Gon, run by their commander Gonpachi Edogawa. Each week they take on a new monster sent by the Black Cross Army and its leader, the Black Cross Fuhrer.",
+            "Calling themselves the Gorengers, the five operate from a secret base hidden under a snack shop called Gon, run by their commander Gonpachi Edogawa. Each week they take on a new monster sent by the Black Cross Army and its leader, the Black Cross Fuhrer. The five survivors come from EAGLE branches all over Japan, from Hokkaido in the north to Kyushu in the south. Their enemies are masked monsters, and one of them, Can Opener Mask, kills the second Kirenger.",
         ],
         "production": [
             "Gorenger was created by Shotaro Ishinomori, the creator of Kamen Rider, and produced by NET and Toei. Shozo Uehara wrote the series, and Chumei Watanabe composed the music. Its opening theme was sung by Isao Sasaki and Mitsuko Horie.",
@@ -25,7 +25,7 @@ SENTAI = [
         ],
         "legacy": [
             "Gorenger is the first Super Sentai series, and its 84 episodes are still the most of any season.",
-            "Akarenger's Tsuyoshi Kaijo returned in the final episode of Kaizoku Sentai Gokaiger, where he hands his powers to the new heroes. Seven Seas licensed Ishinomori's manga for an English release in 2021.",
+            "Akarenger's Tsuyoshi Kaijo returned in the final episode of Kaizoku Sentai Gokaiger, where he hands his powers to the new heroes. Seven Seas licensed Ishinomori's manga for an English release in 2021. It was also the first Sentai show broadcast in the United States, airing with English subtitles on Honolulu's KIKU channel from 1975. The cast made personal appearances in Hawaii to promote it. In the Philippines it was dubbed as Star Rangers in 1979, and its planned title, Red-1, was later reused as the name of Bioman's red hero.",
         ],
         "films": [
             ("Himitsu Sentai Gorenger: The Movie", "1975", "the first of several short theatrical films"),
@@ -65,11 +65,11 @@ SENTAI = [
         ],
         "production": [
             "J.A.K.Q. was again created by Shotaro Ishinomori and written by Shozo Uehara, who developed the series. Ishinomori also wrote the lyrics for the opening theme, sung by Isao Sasaki.",
-            "The series was cancelled after 35 episodes, making it the only Super Sentai show cut short that way. Big One was the first white hero in the franchise.",
+            "The series was cancelled after 35 episodes, making it the only Super Sentai show cut short that way. Big One was the first white hero in the franchise. Its working titles included Dengeki Sentai Crossbonger, and the Dengeki and Kagaku parts of those names were later used for Changeman and Dynaman.",
         ],
         "legacy": [
             "J.A.K.Q. was followed by a crossover film with the Gorengers, the first team-up between two Sentai teams.",
-            "Spade Ace's Goro Sakurai and Big One's Sokichi Banba returned in the anniversary film Gaoranger vs. Super Sentai, where Goro leads a group of 24 red heroes.",
+            "Spade Ace's Goro Sakurai and Big One's Sokichi Banba returned in the anniversary film Gaoranger vs. Super Sentai, where Goro leads a group of 24 red heroes. It was the first Sentai show aired in the Philippines, as Lucky Aces on RPN in 1978. It is also the only series that started with just four heroes.",
         ],
         "films": [
             ("J.A.K.Q. Dengekitai: The Movie", "1977", "a theatrical version of episode 7"),
@@ -103,7 +103,7 @@ SENTAI = [
         "robot": "Battle Fever Robo",
         "synopsis": [
             "The Secret Society Egos, led by Satan Egos, plots to take over the world. General Tetsuzan Kurama of the Defense Ministry forms the Battle Fever Squad, a team whose members are each themed on a different country. FBI investigator Diane Martin, whose father was murdered by Egos, joins them as Miss America.",
-            "The heroes fight Egos' monsters on the ground, and when a monster grows giant, they call in their secret weapon: a huge samurai-like robot, the Battle Fever Robo.",
+            "The heroes fight Egos' monsters on the ground, and when a monster grows giant, they call in their secret weapon: a huge samurai-like robot, the Battle Fever Robo. Kurama's four agents had each been sent abroad to train in the country they represent. Egos builds its monsters in a Monster Making Machine, and in the finale the team destroys the machine and defeats Satan Egos with the Lightning Sword.",
         ],
         "production": [
             "Battle Fever J was made by Toei with Marvel Comics, which is credited as a co-creator. It was the first series to use the name \"Super Sentai\". Battle Kenya was played by Kenji Ohba, who later starred in Space Sheriff Gavan.",
@@ -112,7 +112,7 @@ SENTAI = [
         ],
         "legacy": [
             "It brought together the Super Sentai name and the giant robot, and every later series kept both.",
-            "Battle Japan was one of the 24 red heroes in Gaoranger vs. Super Sentai, and Battle Kenya's Shiro Akebono appeared in Kaizoku Sentai Gokaiger.",
+            "Battle Japan was one of the 24 red heroes in Gaoranger vs. Super Sentai, and Battle Kenya's Shiro Akebono appeared in Kaizoku Sentai Gokaiger. Inside the show the team is simply called Battle Fever, and the J is only part of the show's title. It was the last Sentai series to air in the 1970s, and the first with a regular female villain. It was first planned as Captain Japan, a show about one main hero teaming up with others.",
         ],
         "films": [
             ("Battle Fever J: The Movie", "1979", "shown at the Toei Manga Matsuri"),
@@ -149,15 +149,15 @@ SENTAI = [
         "robot": "DaiDenjin",
         "synopsis": [
             "The Vader Clan, ruled by Queen Hedrian, invades Earth from another dimension. Denji Dog IC, a robot dog from the destroyed planet Denji, chooses five young people who may be descended from the Denji people to stop them.",
-            "The five work as coaches at an athletic club, and they become the Denjimen when the Vader Clan strikes. Their giant robot, DaiDenjin, is powered with Denji Dog IC acting as its circuit. Their base is Denji Land, a piece of planet Denji that landed on Earth 3,000 years ago.",
+            "The five work as coaches at an athletic club, and they become the Denjimen when the Vader Clan strikes. Their giant robot, DaiDenjin, is powered with Denji Dog IC acting as its circuit. Their base is Denji Land, a piece of planet Denji that landed on Earth 3,000 years ago. Late in the series, the space wanderer Banriki takes over Hedrian's castle, and Hedrian escapes to the North Pole and sleeps in the ice until Sun Vulcan.",
         ],
         "production": [
             "Denjiman was developed by Shozo Uehara, with music by Michiaki Watanabe. The lyrics of its opening theme were written by Kazuo Koike.",
-            "It was the first Sentai team to carry a personal transformation device, and the first whose helmets had see-through visors. DaiDenjin was also the first Sentai robot that transforms from a vehicle.",
+            "It was the first Sentai team to carry a personal transformation device, and the first whose helmets had see-through visors. DaiDenjin was also the first Sentai robot that transforms from a vehicle. Its 13.5% audience share is the second highest of any Sentai series, behind Gorenger. Denjiman was also the first team named with English color words.",
         ],
         "legacy": [
             "Queen Hedrian survived the series and returned as a villain in the next show, Sun Vulcan, making Denjiman the first series with a direct follow-up.",
-            "Denji Red was one of the 24 red heroes in Gaoranger vs. Super Sentai, and Denji Blue's Daigoro Oume later met the Gokaigers while running an anpan stand.",
+            "Denji Red was one of the 24 red heroes in Gaoranger vs. Super Sentai, and Denji Blue's Daigoro Oume later met the Gokaigers while running an anpan stand. It was the first Sentai series whose movie was an original story instead of a cinema version of an episode. In the South Korean dub of Gokaiger, the team was renamed Power Rangers Powerman. Its movie opened at the Toei Manga Matsuri festival on July 12, 1980, the same day episode 24 aired, and introduced Princess Denji.",
         ],
         "films": [
             ("Denshi Sentai Denjiman: The Movie", "1980", "introduced Princess Denji"),
@@ -190,16 +190,16 @@ SENTAI = [
         "robot": "Sun Vulcan Robo",
         "synopsis": [
             "The Machine Empire Black Magma attacks from its castle at the North Pole. The Guardians of World Peace, a UN-backed force, sends three young officers to stop it as the Sun Vulcan team.",
-            "The team's secret base is hidden behind the Snack Safari restaurant, and they are led by Commander Daizaburo Arashiyama. Each member's name hides the animal he is themed on. Black Magma later brings back Queen Hedrian from Denjiman as a cyborg.",
+            "The team's secret base is hidden behind the Snack Safari restaurant, and they are led by Commander Daizaburo Arashiyama. Each member's name hides the animal he is themed on. Black Magma later brings back Queen Hedrian from Denjiman as a cyborg. In the finale the three go to the North Pole to rescue Arashiyama's daughter Misa, and they beat the Omnipotent God, Black Magma's true leader, by pretending to surrender and striking when it drops its guard.",
         ],
         "production": [
             "Sun Vulcan was developed by Shozo Uehara, who wrote most of the episodes. It was the first Sentai series that is a direct sequel to the one before it, with Queen Hedrian from Denjiman returning.",
             "It was the only all-male Sentai team and the first with fewer than five members. Its <strong>Sun Vulcan Robo</strong> was the first Sentai robot formed by combining two vehicles.",
-            "Vul Eagle was recast partway through: Ryusuke Owashi leaves in episode 23, and Takayuki Hiba takes his place.",
+            "Vul Eagle was recast partway through: Ryusuke Owashi leaves in episode 23, and Takayuki Hiba takes his place. The first Vul Eagle's actor was a singer who left to record a new album. The title is a pun: sun sounds like san, the Japanese word for three, matching the three-man team.",
         ],
         "legacy": [
             "The second Vul Eagle, Takayuki Hiba, appeared in Gaoranger vs. Super Sentai and in the final episode of Gokaiger.",
-            "In 2026, Premium Bandai released a Memorial Edition of the Vulcan Brace.",
+            "In 2026, Premium Bandai released a Memorial Edition of the Vulcan Brace. Its 12.5% rating is the third highest of any Sentai series, after Gorenger and Denjiman. It was first planned as Plasmaman, with cameos from the Denjimen. Vul Eagle also appears on a card in the Power Rangers Action Card Game.",
         ],
         "films": [
             ("Taiyo Sentai Sun Vulcan: The Movie", "1981", "shown at the Toei Manga Matsuri"),
@@ -230,15 +230,15 @@ SENTAI = [
         "robot": "Goggle Robo",
         "synopsis": [
             "The Dark Science Empire Deathdark, ruled by Fuhrer Taboo, wants to conquer the world. Dr. Hideki Hongo of the Future Science Laboratory uses his Computer Boys and Girls to find five people to fight it. Deathdark has steered science toward destruction since ancient times and caused the fall of several ancient civilizations.",
-            "Each member wears a jewel tied to an ancient civilization, such as Atlantis or Egypt, and fights with a rhythmic gymnastics tool like a ribbon or a hoop.",
+            "Each member wears a jewel tied to an ancient civilization, such as Atlantis or Egypt, and fights with a rhythmic gymnastics tool like a ribbon or a hoop. The team's first member is the explorer Kenichi Akama, who saves Dr. Hongo from a Deathdark ambush at Wolfborg Castle in Germany. Later a Deathdark spy, Mazurka, blows up the Future Science Laboratory, and the team carries on from a smaller base.",
         ],
         "production": [
             "Goggle-V was the first series developed by Hirohisa Soda, who wrote most of the episodes and became the franchise's main writer through the 1980s.",
-            "Its <strong>Goggle Robo</strong> forms from three vehicles, the Goggle Jet, Goggle Tank, and Goggle Dump, which are carried into battle by the flying fortress Goggle Caesar.",
+            "Its <strong>Goggle Robo</strong> forms from three vehicles, the Goggle Jet, Goggle Tank, and Goggle Dump, which are carried into battle by the flying fortress Goggle Caesar. Its first planned title was Mirai Sentai Miraiman. It was the first series to announce its title at the start of the opening credits, and the last whose heroes wore cloth suits with scarves. Its TV rating was 12.3%.",
         ],
         "legacy": [
             "Goggle Red was one of the red heroes who appeared in Gaoranger vs. Super Sentai.",
-            "The series was broadcast in several countries, including the Philippines, Italy, Brazil, and South Korea.",
+            "The series was broadcast in several countries, including the Philippines, Italy, Brazil, and South Korea. It aired from February 6, 1982 to January 29, 1983. As in Denjiman, each hero's surname includes their color, such as Akama for Goggle Red. The team's flying fortress, Goggle Caesar, launches from a pad hidden beneath Korakuen Stadium in Tokyo.",
         ],
         "films": [
             ("Dai Sentai Goggle-V: The Movie", "1982", "a short theatrical film"),
@@ -271,7 +271,7 @@ SENTAI = [
         "robot": "Dyna Robo",
         "synopsis": [
             "The Jashinka Empire, a clan of tailed people who live underground, rises to take over the surface. Their rank depends on how many tails they have.",
-            "Dr. Kyutaro Yumeno gathers five young inventors at his laboratory, each chasing a dream of their own, and gives them the power to become the Dynamen.",
+            "Dr. Kyutaro Yumeno gathers five young inventors at his laboratory, each chasing a dream of their own, and gives them the power to become the Dynamen. Their dream inventions range from a pollution-free engine to artificial gills. Near the end, the villain Megiddo returns in disguise as the mysterious Dark Knight.",
         ],
         "production": [
             "Dynaman was developed by Hirohisa Soda. It was the first Sentai series with full spandex costumes, dropping the capes and scarves of earlier teams. Dyna Yellow was first planned as an orange hero.",
@@ -279,7 +279,7 @@ SENTAI = [
         ],
         "legacy": [
             "In 1988, Dynaman reached American TV in an unusual way: USA Network's late-night program Night Flight aired a short comedy dub that made fun of the show.",
-            "Dyna Black's actor, Junichi Haruta, had also played Goggle Black in the previous series.",
+            "Dyna Black's actor, Junichi Haruta, had also played Goggle Black in the previous series. Dynaman was first planned as Baseball Sentai V-Leaguer. It was the last series narrated by Toru Ohira, who had narrated every series since Gorenger, though he came back years later for Zyuranger. It was also the first series with a dark hero and a villain upgrade.",
         ],
         "films": [
             ("Kagaku Sentai Dynaman: The Movie", "1983", "a theatrical version of episode 32"),
@@ -312,15 +312,15 @@ SENTAI = [
         "robot": "Bio Robo",
         "synopsis": [
             "Five hundred years ago, the giant Bio Robo and the android Peebo came to Earth from the destroyed planet Bio Star. Bio Robo showered five people with Bio Particles. In the present, the evil scientist Doctor Man and his Neo-Empire Gear attack, and Bio Robo awakens.",
-            "Bio Robo and Peebo gather the five descendants of those people, who still carry the Bio Particles, and give them Techno Braces to transform into the Biomen.",
+            "Bio Robo and Peebo gather the five descendants of those people, who still carry the Bio Particles, and give them Techno Braces to transform into the Biomen. Doctor Man's Mechaclone robots even pose as a fake Bioman team in one episode. Later the heroes also face Bio Hunter Silva, a robot hunter who was first planned as a cyborg hero.",
         ],
         "production": [
-            "Bioman was developed by Hirohisa Soda, with music by Tatsumi Yano. It aired on Saturdays at 6 p.m. It was the first team with a female Yellow hero and the first with two women.",
+            "Bioman was developed by Hirohisa Soda, with music by Tatsumi Yano. It was the first series whose toys were made by Bandai instead of Popy, and its die-cast Bio Robo toy sold very well. It aired on Saturdays at 6 p.m. It was the first team with a female Yellow hero and the first with two women.",
             "Yellow Four's first actor left the show, and the character Mika Koizumi dies in episode 10. Jun Yabuki takes over as Yellow Four from episode 11.",
         ],
         "legacy": [
             "In 1986, Haim Saban produced a pilot for an American adaptation called Bio-Man. It was not picked up, but the idea later returned as Mighty Morphin Power Rangers.",
-            "Bioman aired in France on Canal+ in 1985 and on TF1 from 1987.",
+            "Bioman aired in France on Canal+ in 1985 and on TF1 from 1987. It was also the first series to give its heroes number designations, such as Red One and Green Two. In France the heroes were renamed, and Red One became Force Rouge.",
         ],
         "films": [
             ("Choudenshi Bioman: The Movie", "1984", "shown at the Toei Manga Matsuri"),
@@ -355,14 +355,14 @@ SENTAI = [
         "robot": "Change Robo",
         "synopsis": [
             "The Great Star League Gozma, led by Star King Bazeu, invades Earth. The recruits of the new Earth Defense Force walk out on Commander Ibuki's brutal training, and soon after Gozma attacks. Five surviving officers are given the Earth Force, gaining powers tied to mythical beasts.",
-            "As the Changemen, under Commander Ibuki, they face Gozma's army, which is made up of aliens from planets Bazeu has conquered. Some of those aliens, like Gator, end up switching sides.",
+            "As the Changemen, under Commander Ibuki, they face Gozma's army, which is made up of aliens from planets Bazeu has conquered. Some of those aliens, like Gator, end up switching sides. Gozma's leader, Star King Bazeu, turns out to be the Gozma Star itself, a living planet.",
         ],
         "production": [
             "Changeman was developed and written by Hirohisa Soda, with music by Tatsumi Yano. It ran 55 episodes. Its working title was Uchu Sentai Cosmoman, and Change Mermaid is the first female White hero.",
-            "Each member is themed on a mythical creature: the dragon, gryphon, pegasus, mermaid, and phoenix. Their <strong>Change Robo</strong> forms from three vehicles, a jet, a helicopter, and a land vehicle.",
+            "Each member is themed on a mythical creature: the dragon, gryphon, pegasus, mermaid, and phoenix. Their <strong>Change Robo</strong> forms from three vehicles, a jet, a helicopter, and a land vehicle. Because filming on the next series ran late, Changeman was extended and ran from February 2, 1985 to February 22, 1986, more than a year.",
         ],
         "legacy": [
-            "Changeman aired in Brazil on Rede Manchete starting in 1988, and it was also broadcast in Thailand and South Korea.",
+            "Changeman aired in Brazil on Rede Manchete starting in 1988, and it was also broadcast in Thailand and South Korea. Changeman is the only Sentai series with two movies about its own team. It was the first with both a White and a Pink hero in the core team, which did not happen again until Ninninger 30 years later. In Power Rangers Super Megaforce its suits appear under the name Blitz. It also marked the acting debuts of Kana Fujieda and Kazuoki Takahashi.",
         ],
         "films": [
             ("Dengeki Sentai Changeman: The Movie", "1985", "a short theatrical film"),
@@ -396,15 +396,15 @@ SENTAI = [
         "robot": "Flash King",
         "synopsis": [
             "In 1966, alien hunters kidnapped five babies from Earth for the Reconstructive Experiment Empire Mess. The children were rescued and raised on the planets of the Flash Star System, where they gained powers.",
-            "Twenty years later, Mess attacks Earth, and the five return to defend it as the Flashmen. While fighting, each of them also searches for the family they lost as a baby.",
+            "Twenty years later, Mess attacks Earth, and the five return to defend it as the Flashmen. While fighting, each of them also searches for the family they lost as a baby. The five can only stay on Earth for a year before Earth's air, now alien to their bodies, starts to harm them. Mess wants humans from Earth as samples for its experiments, which is why it took the five as babies.",
         ],
         "production": [
             "Flashman was developed by Hirohisa Soda and directed mainly by Minoru Yamada. Its music was composed by Kohei Tanaka.",
-            "The team transforms by calling out the name of their <strong>Prism Flash</strong> device. Their giant robot, <strong>Flash King</strong>, is formed from several jets and vehicles. Flashman was the first Sentai series with a second robot, Great Titan.",
+            "The team transforms by calling out the name of their <strong>Prism Flash</strong> device. Their giant robot, <strong>Flash King</strong>, is formed from several jets and vehicles. Flashman was the first Sentai series with a second robot, Great Titan. It was the first team without a mentor, and the first whose heroes did not grow up on Earth. When it aired, Flashman was billed as the 10th Super Sentai series, counting from Gorenger.",
         ],
         "legacy": [
             "Flashman was the last series whose team name did not include the word Sentai.",
-            "Red Flash was one of the red heroes in Gaoranger vs. Super Sentai.",
+            "Red Flash was one of the red heroes in Gaoranger vs. Super Sentai. Its suits appear in Power Rangers Super Megaforce under the name Prism. Three of its villain actors, Jouji Nakata, Yutaka Hirose and Yoshinori Okamoto, were cast together again as villains in Liveman. In France, Flashman was dubbed before Changeman, which was skipped there.",
         ],
         "films": [
             ("Choushinsei Flashman: The Movie", "1986", "a short theatrical film"),
@@ -438,7 +438,7 @@ SENTAI = [
         "robot": "Great Five and Galaxy Robo",
         "synopsis": [
             "The Underground Empire Tube, ruled by Emperor Zeba, rises from beneath the Earth. Tube was once peaceful, but under Zeba it wants to make the surface cold and dark so its people can live there. Commander Sanjuro Sugata recruits five young people and trains them in martial arts and the mystical Aura Power.",
-            "As the Maskmen, they work undercover as the pit crew of the Sugata Racing Team. Their leader Takeru is in love with a woman from the underground world, which ties him personally to the war.",
+            "As the Maskmen, they work undercover as the pit crew of the Sugata Racing Team. Their leader Takeru is in love with a woman from the underground world, which ties him personally to the war. Takeru's girlfriend Mio is secretly Princess Iaul of Tube. She wants the surface and underground worlds to live in peace, and Tube imprisons her in ice for it.",
         ],
         "production": [
             "Maskman was developed and written by Hirohisa Soda and directed mainly by Takao Nagaishi. Its opening theme was sung by Hironobu Kageyama.",
@@ -447,7 +447,7 @@ SENTAI = [
         ],
         "legacy": [
             "Maskman aired in France on TF1 in 1988 under the title Bioman 2, and it also aired in Brazil, the Philippines, and several Asian countries.",
-            "Blue Mask's Akira later appeared in Kaizoku Sentai Gokaiger.",
+            "Blue Mask's Akira later appeared in Kaizoku Sentai Gokaiger. Maskman was the first series with a separate mecha for each core member, an idea used in nearly every later series. It was also the first with skirts on both women's suits. Its suits appear in Power Rangers Super Megaforce under the name Lightning, and it was the last Sentai series to air its whole run in the Showa era.",
         ],
         "films": [
             ("Hikari Sentai Maskman: The Movie", "1987", "premiered at the Toei Manga Matsuri on July 18, 1987"),
@@ -482,7 +482,7 @@ SENTAI = [
         "robot": "Live Robo, Live Boxer, and Super Live Robo",
         "synopsis": [
             "At Science Academia, a school for the brightest young scientists, three top students leave to join the Armed Brain Army Volt, led by Great Professor Bias. As they go, one of them, Tsukigata (later Doctor Kemp), shoots and kills two classmates, Takuji and Mari.",
-            "The three surviving friends finish the space exploration suits the five had been building together and become the Livemen to stop their former classmates.",
+            "The three surviving friends finish the space exploration suits the five had been building together and become the Livemen to stop their former classmates. Their first fight comes two years after the murders, when Volt shoots down an Academia space shuttle. Takuji's and Mari's younger brothers, Tetsuya and Junichi, later join as Black Bison and Green Rhino.",
         ],
         "production": [
             "Liveman was developed by Hirohisa Soda and directed mainly by Takao Nagaishi. It was the series that crossed from the Showa era into the Heisei era: episode 44 was the first episode aired in the Heisei period.",
@@ -491,7 +491,7 @@ SENTAI = [
         ],
         "legacy": [
             "At the time Liveman was counted as the 10th series, and it shared the franchise's 10th anniversary with Turboranger.",
-            "Red Falcon appeared in Gaoranger vs. Super Sentai, where he summons the other red heroes, and Yellow Lion's Joh Ohara appeared in Kaizoku Sentai Gokaiger.",
+            "Red Falcon appeared in Gaoranger vs. Super Sentai, where he summons the other red heroes, and Yellow Lion's Joh Ohara appeared in Kaizoku Sentai Gokaiger. It was the first series with a female Blue hero, and the first with animal-shaped mecha. It is also the first Sentai series without a movie of its own. Three of its villain actors had played villains together in Flashman.",
         ],
         "films": [],
         "riders": [

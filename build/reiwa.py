@@ -13,15 +13,15 @@ REIWA = [
         "device": "Hiden Zero-One Driver and Progrise Keys",
         "synopsis": [
             "Aruto Hiden is a struggling comedian who inherits Hiden Intelligence, the company his grandfather founded. The company makes Humagears, humanoid AI robots that work as teachers, doctors, and receptionists. On his first day as president, the terrorist group MetsubouJinrai.net hacks Humagears and turns them into monsters, and Aruto becomes Kamen Rider Zero-One with help from his Humagear secretary, Is.",
-            "Aruto is not the only one fighting. A.I.M.S., a government unit that hunts rogue AI, sends Isamu Fuwa, who hates all Humagears, and Yua Yaiba, who has orders she keeps to herself. Later, Gai Amatsu of the rival company ZAIA tries to take Hiden Intelligence for himself. Through it all, Aruto keeps insisting that humans and Humagears can live together.",
+            "Aruto is not the only one fighting. A.I.M.S., a government unit that hunts rogue AI, sends Isamu Fuwa, who hates all Humagears, and Yua Yaiba, who has orders she keeps to herself. Later, Gai Amatsu of the rival company ZAIA tries to take Hiden Intelligence for himself. Through it all, Aruto keeps insisting that humans and Humagears can live together. The hacked Humagears are called Magia.",
         ],
         "production": [
             "Zero-One opened the Reiwa era and brought back the grasshopper motif of the original Rider. Japan's COVID-19 state of emergency stopped filming in April 2020 after episode 39 had wrapped, and shooting started again under new safety rules after the emergency ended in late May. The series ran 45 episodes.",
-            "The gimmick is the <strong>Progrise Keys</strong>, key-shaped items holding data from animals. Aruto presses a key's button, scans it on his belt, then opens it and slots it in, and each key gives Zero-One a different animal-based form.",
+            "The gimmick is the <strong>Progrise Keys</strong>, key-shaped items holding data from animals. Aruto presses a key's button, scans it on his belt, then opens it and slots it in, and each key gives Zero-One a different animal-based form. Producer Takahito Omori visited tech institutes and spoke with AI experts while planning the show in 2018. The name began as Rei-One, short for Reiwa's first Rider, and since rei can also be read as zero, it became Zero-One.",
         ],
         "legacy": [
             "The series asks whether an AI can have a heart and what humans and machines owe each other. In 2021, Shout! Factory released Zero-One on Blu-ray in North America, the first Kamen Rider series to get that kind of release there.",
-            "Its film, <em>REAL×TIME</em>, was meant to open in July 2020 but was pushed to December 18 because of the pandemic. A spin-off film starring Vulcan and Valkyrie followed in 2021.",
+            "Its film, <em>REAL×TIME</em>, was meant to open in July 2020 but was pushed to December 18 because of the pandemic. A spin-off film starring Vulcan and Valkyrie followed in 2021. During the 2020 filming break, it aired five special episodes in which the characters look back on past events.",
         ],
         "films": [
             ("Kamen Rider Zero-One the Movie: REAL×TIME", "2020", "delayed from July to December by the pandemic"),
@@ -52,15 +52,15 @@ REIWA = [
         "device": "Seiken Swordriver and Wonder Ride Books",
         "synopsis": [
             "Touma Kamiyama is a novelist who runs a small bookstore. When monsters called Megid pull part of his city into a strange world, he draws a holy sword and becomes Kamen Rider Saber. He learns he is one of the swordsmen of the Sword of Logos, an old order that protects the world's books.",
-            "The Megid want the Almighty Book, which can rewrite the world. Touma fights alongside other swordsmen, including the loyal Rintaro and his childhood friend Kento, while his editor Mei Sudo gets dragged along. As the story goes on, Touma also tries to remember a promise he made to a girl named Luna when they were children.",
+            "The Megid want the Almighty Book, which can rewrite the world. Touma fights alongside other swordsmen, including the loyal Rintaro and his childhood friend Kento, while his editor Mei Sudo gets dragged along. As the story goes on, Touma also tries to remember a promise he made to a girl named Luna when they were children. The Megid also need the book to create more of their own kind.",
         ],
         "production": [
             "Saber was filmed during the COVID-19 pandemic under strict safety rules. Its run overlapped with the franchise's 50th anniversary in 2021.",
-            "The gimmick is the <strong>Wonder Ride Books</strong>, small books based on fairy tales, animals, and legends. The swordsmen load them into their sword belts to transform, and they can share books with each other.",
+            "The gimmick is the <strong>Wonder Ride Books</strong>, small books based on fairy tales, animals, and legends. The swordsmen load them into their sword belts to transform, and they can share books with each other. It premiered on September 6, 2020, and was announced with at least ten Riders planned. Its theme song, ALMIGHTY, opens each episode.",
         ],
         "legacy": [
             "Saber has one of the largest Rider casts in the franchise, with many swordsmen.",
-            "The crossover film <em>Saber + Zenkaiger: Superhero Senki</em> marked both the 50th anniversary of Kamen Rider and the 45th of Super Sentai.",
+            "The crossover film <em>Saber + Zenkaiger: Superhero Senki</em> marked both the 50th anniversary of Kamen Rider and the 45th of Super Sentai. Its short film, The Phoenix Swordsman and the Book of Ruin, came out in December 2020 alongside Zero-One's REAL x TIME. The 2021 film Beyond Generations featured a Rider from 2071, a hundred years after the first show, and cast Hiroshi Fujioka's son Maito as a young Takeshi Hongo. The V-Cinema Trio of Deep Sin, released in January 2022, is set eight years after the finale. Episodes 1, 2 and 28 were also posted in full on Toei's official YouTube channel.",
         ],
         "films": [
             ("Kamen Rider Saber: The Phoenix Swordsman and the Book of Ruin", "2020", "a short film released together with Zero-One's REAL×TIME"),
@@ -91,15 +91,15 @@ REIWA = [
         "device": "Revice Driver and Vistamps",
         "synopsis": [
             "Ikki Igarashi is the oldest son of a family that runs a public bathhouse, and he will do anything for them. When a cult called Deadman attacks, he makes a contract with Vice, a demon that lives inside him. Together they become two Riders at once, Revi and Vice.",
-            "Ikki's younger brother Daiji joins Fenix, a government group fighting Deadman, and his sister Sakura has her own secrets. All three siblings eventually become Riders. Through it all, Vice keeps pushing to take over Ikki's body, and the family slowly learns the truth behind Deadman.",
+            "Ikki's younger brother Daiji joins Fenix, a government group fighting Deadman, and his sister Sakura has her own secrets. All three siblings eventually become Riders. Through it all, Vice keeps pushing to take over Ikki's body, and the family slowly learns the truth behind Deadman. The story goes back to 1971, when the military group NOAH found the remains of the first devil, Giff, in Latin America, along with the artifact later used to make Vistamps. Deadman wants to bring Giff back, and Fenix built the Revice Driver to fight it.",
         ],
         "production": [
             "Revice was the franchise's 50th anniversary series. Its main Rider is two characters at once: Ikki as Revi and his demon partner Vice, who appears beside him in a separate suit.",
-            "The gimmick is the <strong>Vistamps</strong>, stamp-shaped items holding the genes of animals and dinosaurs. Ikki presses a Vistamp onto his belt like an office stamp to transform, and the family's Riders can trade Vistamps with each other.",
+            "The gimmick is the <strong>Vistamps</strong>, stamp-shaped items holding the genes of animals and dinosaurs. Ikki presses a Vistamp onto his belt like an office stamp to transform, and the family's Riders can trade Vistamps with each other. Vice can turn into a hoverbike based on the real XTurismo hoverbike made by A.L.I. Technologies. The opening theme, liveDevil, is performed by Da-iCE with Subaru Kimura.",
         ],
         "legacy": [
             "The series focuses on family, with all three Igarashi siblings becoming Riders.",
-            "After the series ended, the spin-off film <em>Revice Forward</em> centered on Daiji and on Hiromi Kadota, Kamen Rider Demons.",
+            "After the series ended, the spin-off film <em>Revice Forward</em> centered on Daiji and on Hiromi Kadota, Kamen Rider Demons. In an online poll of Revice characters by the Japanese site NLab, Hiromi Kadota came first with 1,845 of 4,528 votes. The 2022 web series The Mystery brought back actors from W and Drive.",
         ],
         "films": [
             ("Kamen Rider Revice: Battle Familia", "2022", "the summer film"),
@@ -133,15 +133,15 @@ REIWA = [
         "device": "Desire Driver and Raise Buckles",
         "synopsis": [
             "Ordinary people are secretly chosen to compete in the Desire Grand Prix, a survival game in which Riders protect towns from monsters called Jyamato. The winner can have any wish granted, and when a game ends, the damage is undone and ordinary people forget it happened. Ace Ukiyo, an unbeaten champion and a famous celebrity, fights as Kamen Rider Geats.",
-            "Ace keeps winning because he is searching for his long-lost mother. His rivals include Keiwa Sakurai, who wishes for world peace, and Neon Kurama, a sheltered influencer. As the seasons of the game go on, the players learn who is really running it, and why.",
+            "Ace keeps winning because he is searching for his long-lost mother. His rivals include Keiwa Sakurai, who wishes for world peace, and Neon Kurama, a sheltered influencer. As the seasons of the game go on, the players learn who is really running it, and why. The game is run like a survival eSports event, and players stay in it until they win or are knocked out.",
         ],
         "production": [
             "Yuya Takahashi returned as head writer after Ex-Aid and Zero-One. Each arc is one Desire Grand Prix tournament, with new rules each time.",
-            "The gimmick is the <strong>Raise Buckles</strong>. Players get random buckles, and each one adds armor to either the upper or the lower half of the body. Mixing them makes combinations, such as Magnum on top and Boost on the bottom.",
+            "The gimmick is the <strong>Raise Buckles</strong>. Players get random buckles, and each one adds armor to either the upper or the lower half of the body. Mixing them makes combinations, such as Magnum on top and Boost on the bottom. It premiered on September 4, 2022. It drew on battle royale games and shows such as Fortnite, The Hunger Games and Squid Game, along with Kamen Rider Ryuki.",
         ],
         "legacy": [
             "Geats appeared with the Revice cast in a crossover film before its own series began.",
-            "The cast returned for <em>Jyamato Awaking</em> in 2024, set after the series.",
+            "The cast returned for <em>Jyamato Awaking</em> in 2024, set after the series. Its film, 4 Aces and the Black Fox, came out on July 28, 2023, and gave Gotchard his first appearance. Shout! Studios released the full series on Blu-ray in North America on April 23, 2024, with English subtitles. It was the fifth Kamen Rider series released on home media there.",
         ],
         "films": [
             ("Kamen Rider Geats × Revice: Movie Battle Royale", "2022", "a crossover that introduced Geats"),
@@ -177,11 +177,11 @@ REIWA = [
         ],
         "production": [
             "Yuko Hasegawa was head writer.",
-            "The gimmick is the <strong>Ride Chemy Cards</strong>. Each Chemy lives in a card, and Gotchard loads two at a time into his belt, so his form depends on which two Chemies he pairs.",
+            "The gimmick is the <strong>Ride Chemy Cards</strong>. Each Chemy lives in a card, and Gotchard loads two at a time into his belt, so his form depends on which two Chemies he pairs. It premiered on September 3, 2023, and was the first series with an alchemy theme. Its opening theme, CHEMY x STORY, is by the rock band Back-On, and from episode 17 a new version was performed with the band Flow.",
         ],
         "legacy": [
             "Gotchard has a bright, school-based setting, with friendship between humans and Chemies at its center.",
-            "Its film, <em>The Future Daybreak</em>, introduced a version of Hotaro from twenty years in the future, played by DAIGO.",
+            "Its film, <em>The Future Daybreak</em>, introduced a version of Hotaro from twenty years in the future, played by DAIGO. The V-Cinema Graduations, set after the finale, had a limited theatrical release on February 21, 2025. The web special Gotchard vs. Kamen Rider Legend came out on November 5, 2023, and in South Korea the series began airing on September 7, 2024.",
         ],
         "films": [
             ("Kamen Rider Gotchard: The Future Daybreak", "2024", "Hotaro meets his future self, Gotchard Daybreak"),
@@ -209,15 +209,15 @@ REIWA = [
         "device": "Gavv belt (stomach) and Gochizo",
         "synopsis": [
             "Shoma is half human and half Granute, a race of monsters who hunt humans and turn them into ingredients for their snacks. His human mother helped him escape to the human world. There he becomes Kamen Rider Gavv, using small snack creatures called Gochizo.",
-            "Shoma is taken in by Sachika, who runs a general store. He fights the Granute business run by his own family, the Stomach family, while trying to find a place among humans. Freelance writer Hanto Karakida, who has his own reasons to hate the Granute, joins the fight.",
+            "Shoma is taken in by Sachika, who runs a general store. He fights the Granute business run by his own family, the Stomach family, while trying to find a place among humans. Freelance writer Hanto Karakida, who has his own reasons to hate the Granute, joins the fight. The family sells addictive Dark Treats made from humans, and Shoma's mother was murdered by his half-siblings. His late father had altered Shoma's body so that he can make Gochizo.",
         ],
         "production": [
             "Junko Kōmura was head writer, with Teruaki Sugihara as main director. Its cute snack theme hides a dark horror story.",
-            "The gimmick is the <strong>Gochizo</strong>, little creatures born when Shoma eats sweets. He feeds them into the mouth-shaped belt on his stomach to transform, and each snack, such as gummies or chips, gives a different form.",
+            "The gimmick is the <strong>Gochizo</strong>, little creatures born when Shoma eats sweets. He feeds them into the mouth-shaped belt on his stomach to transform, and each snack, such as gummies or chips, gives a different form. It premiered on September 1, 2024, and its opening theme, Got Boost?, is performed by Fantastics from Exile Tribe.",
         ],
         "legacy": [
             "The series ended in August 2025 with Shoma defeating his brother Lango.",
-            "A follow-up film, <em>Guilty Parfait</em>, came out in November 2025.",
+            "A follow-up film, <em>Guilty Parfait</em>, came out in November 2025. Its summer film, Invaders of the House of Snacks, came out on July 25, 2025, and gave ZEZTZ his first appearance. The villain Glotta also got a web audio drama series, starting with Glotta's Valentine in February 2025.",
         ],
         "films": [
             ("Kamen Rider Gavv: Invaders of the House of Snacks", "2025", "the summer film"),
@@ -246,15 +246,15 @@ REIWA = [
         "device": "ZEZTZ Driver (worn on the chest) and Capsems",
         "synopsis": [
             "Baku Yorozu is an unlucky young man who dreams of becoming a secret agent. After he meets monsters called Nightmares, a mysterious commander named Zero recruits him into a secret organization called CODE.",
-            "Using the ZEZTZ Driver and capsules called Capsems, Baku becomes Kamen Rider ZEZTZ. He fights Nightmares both in the dream world and in the real world, and soon finds that other Riders have their own missions.",
+            "Using the ZEZTZ Driver and capsules called Capsems, Baku becomes Kamen Rider ZEZTZ. He fights Nightmares both in the dream world and in the real world, and soon finds that other Riders have their own missions. In his dreams he had always been Code Number Seven, a CODE agent.",
         ],
         "production": [
             "Yuya Takahashi wrote every episode, and Kazuya Kamihoriuchi was main director. ZEZTZ was the first Kamen Rider series to get a global simulcast, airing at the same time in North America, the UK, Australia, and New Zealand.",
-            "The gimmick is the <strong>Capsems</strong>, capsules that Baku loads into the ZEZTZ Driver. He was the first main Rider to wear his Driver across the chest instead of the waist.",
+            "The gimmick is the <strong>Capsems</strong>, capsules that Baku loads into the ZEZTZ Driver. He was the first main Rider to wear his Driver across the chest instead of the waist. It ran from September 7, 2025 to August 30, 2026, and its opening theme, VISIONS, is performed by NAQT VANE.",
         ],
         "legacy": [
             "ZEZTZ was the last Rider series to air alongside a Super Sentai show. Its producers designed it with first-time international viewers in mind.",
-            "Its summer film, <em>Farewell Mission</em>, was written by Takahashi and directed by Kamihoriuchi, and it gave the next hero, My-Th, his first appearance.",
+            "Its summer film, <em>Farewell Mission</em>, was written by Takahashi and directed by Kamihoriuchi, and it gave the next hero, My-Th, his first appearance. The web series Agent Minami, released on the premiere date, follows Baku's younger sister Minami in her own adventures as a talent agent.",
         ],
         "films": [
             ("Kamen Rider ZEZTZ: Farewell Mission", "2026", "Baku is framed for a bombing, and My-Th makes his debut"),
@@ -282,15 +282,15 @@ REIWA = [
         "device": "My-Th Driver (worn on the chest) and Ride Eggs",
         "synopsis": [
             "Sora Otosumi, the butler of the Mizuki family, has fought monsters called the Inexplicables since childhood. He transforms into Kamen Rider My-Th to protect Yuna, the young lady of the family and his childhood friend.",
-            "A century-old group of Riders called the Zodiac Alliance (Zyunishi Doumei) has awakened, led by a cat. Their Riders include the red cat Kamen Rider Maou and the black cat Kamen Rider Rido, who stand against My-Th.",
+            "A century-old group of Riders called the Zodiac Alliance (Zyunishi Doumei) has awakened, led by a cat. Their Riders include the red cat Kamen Rider Maou and the black cat Kamen Rider Rid, who stand against My-Th. Sora lives alone with Yuna in a mansion, where the two keep up elegant lives while secretly fighting. The alliance soon realizes that someone is stealing its prey, which starts a battle between cat and mouse.",
         ],
         "production": [
             "My-Th is the 55th anniversary series of the franchise and the eighth Reiwa series. Head writer Naruhisa Arakawa previously led Kamen Rider Kuuga. My-Th is the first main Rider based on a mouse.",
-            "The gimmick is the <strong>Ride Eggs</strong>. Worn on the chest, the My-Th Driver turns Sora into My-Th when he inserts a Ride Egg. Worn on the waist with a separate buckle, the same Driver creates a different Rider.",
+            "The gimmick is the <strong>Ride Eggs</strong>. Worn on the chest, the My-Th Driver turns Sora into My-Th when he inserts a Ride Egg. Worn on the waist with a separate buckle, the same Driver creates a different Rider. Toei filed the trademark on April 2, 2026, and announced the series the next day at a press conference for the 55th anniversary. Ikuho Akiya plays Sora, and THE RAMPAGE from EXILE TRIBE performs the opening theme, One Shot. It premiered on TV Asahi on September 6, 2026.",
         ],
         "legacy": [
             "The series plays with the Chinese zodiac legend in which the rat tricks the cat. Here, the cat leads the zodiac and the mouse is the hero.",
-            "My-Th first appeared in the film <em>Kamen Rider ZEZTZ: Farewell Mission</em> in July 2026, two months before his own series began.",
+            "My-Th first appeared in the film <em>Kamen Rider ZEZTZ: Farewell Mission</em> in July 2026, two months before his own series began. Each alliance Rider is themed on one of the twelve zodiac animals, such as Tigre the tiger, Jyao the snake and Datt the rabbit. Donbrothers actor Hirofumi Suzuki also joined the cast.",
         ],
         "films": [
             ("Kamen Rider ZEZTZ: Farewell Mission", "2026", "My-Th's first appearance"),

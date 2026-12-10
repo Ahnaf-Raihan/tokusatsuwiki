@@ -17,11 +17,11 @@ HEISEI = [
         ],
         "production": [
             "Kuuga brought Kamen Rider back to weekly TV after more than ten years and moved it to TV Asahi. Producer Shigenori Takatera and head writer Naruhisa Arakawa built the show like a police procedural, with realistic investigations, forensic detail, and violence treated as something serious rather than fun.",
-            "Kuuga's gimmick is <strong>color-coded forms</strong>: Mighty, Dragon, Pegasus, and Titan, each with different abilities and weapons. Form changes became a standard feature of nearly every series that followed.",
+            "Kuuga's gimmick is <strong>color-coded forms</strong>: Mighty, Dragon, Pegasus, and Titan, each with different abilities and weapons. Form changes became a standard feature of nearly every series that followed. Toei had been planning a new Rider show since around 1996. Early titles included Kamen Rider XV and Kamen Rider Gaia, and an early plan for several Riders was folded into one hero with many forms.",
         ],
         "legacy": [
             "Kuuga was the first series of the Heisei era. Its head writer Arakawa returned 26 years later as the head writer of Kamen Rider My-Th.",
-            "A manga retelling written by Toshiki Inoue mixes in elements of Agito, and Titan Manga began publishing it in English in 2021. For the 25th anniversary in 2025, the \"Super Kuuga Exhibition\" toured Japan with Joe Odagiri as its audio guide.",
+            "A manga retelling written by Toshiki Inoue mixes in elements of Agito, and Titan Manga began publishing it in English in 2021. For the 25th anniversary in 2025, the \"Super Kuuga Exhibition\" toured Japan with Joe Odagiri as its audio guide. Kuuga was the first Rider series to air entirely in the Heisei period and the first standalone Rider TV series since Black RX. It was made jointly by Asatsu-DK and Toei.",
         ],
         "films": [
             ("Kamen Rider Kuuga (manga)", "English edition 2021", "a retelling written by Toshiki Inoue, published in English by Titan Manga"),
@@ -51,11 +51,11 @@ HEISEI = [
         ],
         "production": [
             "Agito was written by Toshiki Inoue and kept Kuuga's mature tone while introducing a three-Rider structure.",
-            "The series' gimmick is <strong>three kinds of Rider</strong>, each with a completely different origin: Agito's power is mystical, G3 is a police-built armor suit, and Gills is a biological change in Ryo's body.",
+            "The series' gimmick is <strong>three kinds of Rider</strong>, each with a completely different origin: Agito's power is mystical, G3 is a police-built armor suit, and Gills is a biological change in Ryo's body. It aired on TV Asahi from January 28, 2001 to January 27, 2002, as the franchise's 30th anniversary series. The story is set two years after Kuuga's, in the same world.",
         ],
         "legacy": [
             "Agito splits its story between three heroes who do not fully trust each other. Many later Heisei shows also gave their extra Riders separate goals.",
-            "Its film, <em>Project G4</em>, was described as the first Heisei Rider film and was made for the franchise's 30th anniversary and Toei's 50th. It earned over one billion yen in Japan.",
+            "Its film, <em>Project G4</em>, was described as the first Heisei Rider film and was made for the franchise's 30th anniversary and Toei's 50th. It earned over one billion yen in Japan. Project G4 opened on September 22, 2001, on a double bill with the Gaoranger movie. A PlayStation fighting game based on the series came out on November 29, 2001.",
         ],
         "films": [
             ("Kamen Rider Agito: Project G4", "2001", "the first Heisei Rider film, made for the 30th anniversary"),
@@ -87,11 +87,11 @@ HEISEI = [
         ],
         "production": [
             "Ryuki was written mainly by Yasuko Kobayashi. Its battle royale premise was controversial at the time, since it showed Riders fighting and killing each other.",
-            "The series' gimmick is the <strong>Advent Cards</strong>. Each Rider carries a card deck and loads cards into a visor, such as Ryuki's Drag Visor, to call weapons, special attacks, and the Contract Monster he is partnered with. A TV special, <em>13 Riders</em>, retold the story with a different ending.",
+            "The series' gimmick is the <strong>Advent Cards</strong>. Each Rider carries a card deck and loads cards into a visor, such as Ryuki's Drag Visor, to call weapons, special attacks, and the Contract Monster he is partnered with. A TV special, <em>13 Riders</em>, retold the story with a different ending. Its card theme was inspired by Yu-Gi-Oh. The show was first meant to have 50 Riders, one challenging the hero each week, but the number was cut to 13, and only 10 appear in the TV series.",
         ],
         "legacy": [
             "Ryuki was adapted for American TV as <em>Kamen Rider: Dragon Knight</em>, which won the 2010 Daytime Emmy Award for Outstanding Stunt Coordination.",
-            "Later series such as Gaim and Geats also built their stories around many Riders with conflicting goals.",
+            "Later series such as Gaim and Geats also built their stories around many Riders with conflicting goals. Ryuki moved the franchise's music from Columbia to Avex, which still makes the music today. For the series' 20th anniversary, Ryuki, Knight, Ouja and Ryuga appeared in the 2022 film Kamen Rider Geats x Revice: Movie Battle Royale. A 2002 PlayStation fighting game made all thirteen Riders playable. In 2019 the web sequel Rider Time: Kamen Rider Ryuki brought back the Rider Fight, with several of the original actors.",
         ],
         "films": [
             ("Kamen Rider Ryuki: Episode Final", "2002", "a film that shows an alternate ending after episode 46"),
@@ -123,11 +123,11 @@ HEISEI = [
         ],
         "production": [
             "Toshiki Inoue wrote the entire series. Faiz's suit has glowing red lines, called the Photon Stream, that carry energy around his body.",
-            "Faiz's gimmick is the <strong>Faiz Phone</strong>: the hero transforms by dialing the code 5-5-5 into a mobile phone and slotting it into his belt.",
+            "Faiz's gimmick is the <strong>Faiz Phone</strong>: the hero transforms by dialing the code 5-5-5 into a mobile phone and slotting it into his belt. It aired on TV Asahi from January 26, 2003 to January 18, 2004, alongside Abaranger. Each Rider Gear's phone code is a pun: 5-5-5 sounds like Faiz, Kaixa's 9-1-3 can be read as Ka-I-Sa, and Delta's 3-3-3 stands for the triangle shape of the Greek letter.",
         ],
         "legacy": [
             "Faiz tells a morally gray story, in which many of the monsters are sympathetic and many of the humans are not.",
-            "It received a sequel film, <em>Kamen Rider 555 20th: Paradise Regained</em>, in 2024, with much of the original cast returning.",
+            "It received a sequel film, <em>Kamen Rider 555 20th: Paradise Regained</em>, in 2024, with much of the original cast returning. Its 81-minute movie, Paradise Lost, came out on August 16, 2003, while the series was still airing. The cast reunited in 2014 to promote a Blu-ray release. Outside Japan it aired as Masked Rider 555, with a Tagalog dub in the Philippines and an English dub in Singapore. Writer Toshiki Inoue also wrote a novel version, Deformed Flowers, in 2004.",
         ],
         "films": [
             ("Kamen Rider 555: Paradise Lost", "2003", "a dystopian film written by Toshiki Inoue"),
@@ -158,11 +158,11 @@ HEISEI = [
         ],
         "production": [
             "Blade's rough first half led to a writer change, with Sho Aikawa taking over from Shoji Imai partway through the series. The second half has a tighter story that ends with Kenzaki giving up his humanity to save a friend.",
-            "The gimmick is the <strong>Rouse Cards</strong>, a deck themed on playing cards. Each sealed Undead becomes a card, and the Riders use the cards to power their attacks.",
+            "The gimmick is the <strong>Rouse Cards</strong>, a deck themed on playing cards. Each sealed Undead becomes a card, and the Riders use the cards to power their attacks. It aired on TV Asahi from January 25, 2004 to January 23, 2005. On top of the usual insect theme, each Rider is assigned one suit from a deck of cards.",
         ],
         "legacy": [
             "Blade's early episodes became a long-running fan meme because of muffled dialogue such as \"Ore no karada wa boroboro da\".",
-            "Kousei Amano, who played Garren, later returned to the franchise as Kamen Rider Dawn in ZEZTZ.",
+            "Kousei Amano, who played Garren, later returned to the franchise as Kamen Rider Dawn in ZEZTZ. The film Missing Ace, released on September 11, 2004, gives the story a different ending and jumps four years ahead. Several of the original actors came back as their Riders in the 2015 film Super Hero Taisen GP. A novel by Junichi Miyashita is set 300 years after the finale, with Kenzaki still living as a Joker. A PlayStation 2 game came out on December 9, 2004.",
         ],
         "films": [
             ("Kamen Rider Blade: Missing Ace", "2004", "an alternate story set four years after the series"),
@@ -197,11 +197,11 @@ HEISEI = [
         "production": [
             "Hibiki is the most unusual series of the Heisei era. Its heroes are not called Kamen Riders in the story, and the show focused on training and everyday life rather than constant action.",
             "Partway through, producer Shigenori Takatera was replaced by Shinichiro Shirakura, and writers Tsuyoshi Kida and Shinji Ohishi were replaced by Toshiki Inoue and Shoji Yonemura. The final part shifted to a more traditional style, a change that divided fans.",
-            "The gimmick is <strong>music</strong>. The Oni transform with a tuning fork instead of a belt, and they fight with drums, a trumpet, and a guitar.",
+            "The gimmick is <strong>music</strong>. The Oni transform with a tuning fork instead of a belt, and they fight with drums, a trumpet, and a guitar. It aired from January 30, 2005 to January 22, 2006, alongside Magiranger. In the story the Oni work for Takeshi, a secret group founded two centuries earlier in Yoshino, Nara, and every Oni's name ends in -ki, which means oni.",
         ],
         "legacy": [
             "Hibiki is the best example of a Rider who does not use a transformation belt.",
-            "Its first half spends much of its time on folklore, training, and the bond between Hibiki and Asumu.",
+            "Its first half spends much of its time on folklore, training, and the bond between Hibiki and Asumu. Its PlayStation 2 game, released on December 1, 2005, could be played with the drum controller from the rhythm game Taiko no Tatsujin. In the Philippines it aired with a Tagalog dub as Masked Rider Hibiki from 2009 to 2010. Hobby Japan's Seven Ogres photo story retold the film Hibiki and the Seven Senki.",
         ],
         "films": [
             ("Kamen Rider Hibiki & The Seven Senki", "2005", "a historical story about the war between the Oni and the Makamou"),
@@ -229,15 +229,15 @@ HEISEI = [
         "device": "Kabuto Zecter",
         "synopsis": [
             "Seven years ago, a meteorite struck Tokyo and brought the Worms, aliens who can copy humans perfectly. The secret group ZECT creates insect-themed Masked Rider Systems to fight them. Souji Tendou, an arrogant genius who has trained for this moment, takes the Kabuto Zecter and becomes Kamen Rider Kabuto. When he is not fighting, he lives with his younger sister Juka and cooks excellent meals.",
-            "He is joined by Arata Kagami, a ZECT recruit who eventually becomes Kamen Rider Gatack. Kagami is honest and hot-headed, the opposite of Souji. Together they learn more about the Worms and about what ZECT is really hiding.",
+            "He is joined by Arata Kagami, a ZECT recruit who eventually becomes Kamen Rider Gatack. Kagami is honest and hot-headed, the opposite of Souji. Together they learn more about the Worms and about what ZECT is really hiding. The meteorite landed in the Shibuya district, and Souji spent the seven years since then training and waiting for the Kabuto Zecter to choose him.",
         ],
         "production": [
             "Kabuto was the franchise's 35th anniversary series. The show used stylish effects to film its high-speed fights.",
-            "Its gimmicks are the <strong>Zecters</strong>, insect-shaped devices that attach to each Rider's belt, plus two moves: <strong>Cast Off</strong>, where the Rider sheds heavy armor to reveal a faster form, and <strong>Clock Up</strong>, which lets Riders move at super speed.",
+            "Its gimmicks are the <strong>Zecters</strong>, insect-shaped devices that attach to each Rider's belt, plus two moves: <strong>Cast Off</strong>, where the Rider sheds heavy armor to reveal a faster form, and <strong>Clock Up</strong>, which lets Riders move at super speed. It aired on TV Asahi from January 29, 2006 to January 21, 2007, alongside Boukenger, and ran for 49 episodes.",
         ],
         "legacy": [
             "Souji often points to the sky and says he walks the path of heaven, and the line became his signature.",
-            "Its film, <em>God Speed Love</em>, was released in 2006 for the franchise's 35th anniversary.",
+            "Its film, <em>God Speed Love</em>, was released in 2006 for the franchise's 35th anniversary. The show nods to the franchise's history: its in-story Masked Rider Project began on April 3, 1971, the day the first Kamen Rider episode aired. A 20th anniversary V-Cinema, Inheritor of Heaven, set 20 years after the finale, was scheduled for a limited theatrical release in November 2026. During episodes 23 to 27, a short segment called the 35th Masked Rider Anniversary File looked back at the franchise. Its Clock Up was later parodied in the anime Sgt. Frog.",
         ],
         "films": [
             ("Kamen Rider Kabuto: God Speed Love", "2006", "an alternate story where a meteor has dried up Earth's oceans"),
@@ -271,11 +271,11 @@ HEISEI = [
         ],
         "production": [
             "Den-O was written by Yasuko Kobayashi and leaned heavily into comedy, with the Imagin acting like a bickering found family. Its lighter tone surprised fans after several darker years.",
-            "The gimmick is <strong>possession</strong>: Ryotaro swipes his Rider Pass over his belt, and whichever Imagin is inside him decides which form Den-O takes.",
+            "The gimmick is <strong>possession</strong>: Ryotaro swipes his Rider Pass over his belt, and whichever Imagin is inside him decides which form Den-O takes. It aired on TV Asahi from January 28, 2007 to January 20, 2008, alongside Gekiranger. Takeru Satoh was the first Rider lead born in the Heisei period.",
         ],
         "legacy": [
             "Den-O kept returning in films for years after it ended, including the three-part <em>Cho-Den-O Trilogy</em> in 2010.",
-            "Lead actor Takeru Satoh later starred as Kenshin Himura in the live-action <em>Rurouni Kenshin</em> films.",
+            "Lead actor Takeru Satoh later starred as Kenshin Himura in the live-action <em>Rurouni Kenshin</em> films. Its first film, I'm Born!, came out in August 2007, and the crossover Climax Deka with Kiva earned 730 million yen from theaters and DVD sales. A third film, Final Countdown, followed in October 2008. The Imagin also turned up outside the show, in a 2007 Crayon Shin-chan special set on the DenLiner and in a series of short Imagin Anime videos. The anime Sgt. Frog also parodied the show with frog-themed bullet trains.",
         ],
         "films": [
             ("Kamen Rider Den-O: I'm Born!", "2007", "the story of how Den-O, Zeronos, and the villain Gaoh began"),
@@ -308,11 +308,11 @@ HEISEI = [
         ],
         "production": [
             "Toshiki Inoue wrote the series, which uses two parallel timelines connected by music and family secrets.",
-            "The gimmick is <strong>Kivat-bat the 3rd</strong>, a talking bat whose bite transforms Wataru. Kiva's armor is held in place by chains that keep his power sealed.",
+            "The gimmick is <strong>Kivat-bat the 3rd</strong>, a talking bat whose bite transforms Wataru. Kiva's armor is held in place by chains that keep his power sealed. It premiered on January 27, 2008, alongside Go-onger, and was promoted with horror-film themes. The story is split between Wataru in the present and his father Otoya in 1986, 22 years earlier.",
         ],
         "legacy": [
             "Kiva's father and son structure made it unusual among Rider shows.",
-            "Kouhei Takeda, who played Otoya, later returned to the franchise as Kamen Rider Grease in Build.",
+            "Kouhei Takeda, who played Otoya, later returned to the franchise as Kamen Rider Grease in Build. Kiva and Den-O also starred together in a planetarium show at the Kagoshima Municipal Science Hall in 2009, teaching children about space. A novel by Kenji Konuta, supervised by writer Toshiki Inoue, came out in 2013.",
         ],
         "films": [
             ("Kamen Rider Den-O & Kiva: Climax Deka", "2008", "Kiva's first film appearance, in a crossover with Den-O"),
@@ -339,7 +339,7 @@ HEISEI = [
         "device": "Decadriver and Rider Cards",
         "synopsis": [
             "Tsukasa Kadoya has lost his memories and lives at a photo studio run by Natsumi Hikari and her grandfather. He is told that the worlds of the nine previous Heisei Riders are merging and will destroy each other. Natsumi and her friends travel with him from world to world.",
-            "As Kamen Rider Decade, a Rider who can turn into past Riders, he travels across these alternate worlds to find his purpose and stop the collapse. In each world he takes on a new job, such as a police officer or a student, and helps that world's Rider. Along the way, a man named Narutaki keeps warning everyone that Decade is the destroyer of worlds.",
+            "As Kamen Rider Decade, a Rider who can turn into past Riders, he travels across these alternate worlds to find his purpose and stop the collapse. In each world he takes on a new job, such as a police officer or a student, and helps that world's Rider. Along the way, a man named Narutaki keeps warning everyone that Decade is the destroyer of worlds. Yusuke Onodera, the Kuuga of his own world, joins the group, and so does the thief Daiki Kaito, Kamen Rider Diend.",
         ],
         "production": [
             "Decade was made for the tenth anniversary of the Heisei Riders. Its short 31-episode run let the next series, W, begin in September instead of January, a schedule the franchise still follows. Its cliffhanger ending pushed viewers to see a film, which frustrated many fans.",
@@ -347,7 +347,7 @@ HEISEI = [
         ],
         "legacy": [
             "Decade began the tradition of anniversary series that bring back past Riders, later continued by Zi-O.",
-            "Tsukasa returned as Decade in later crossovers, including Zi-O ten years later.",
+            "Tsukasa returned as Decade in later crossovers, including Zi-O ten years later. Its story was finished in the film The Last Story, part of Movie War 2010, released on December 12, 2009. Tsukasa and Daiki also met the Gokaiger in the 2012 film Super Hero Taisen. Its 2013 novel, The World of Tsukasa Kadoya, was written by Aki Kanehiro and supervised by Toshiki Inoue.",
         ],
         "films": [
             ("Kamen Rider Decade: All Riders vs. Dai-Shocker", "2009", "a crossover with Showa and Heisei Riders that also introduced W"),
@@ -380,11 +380,11 @@ HEISEI = [
         ],
         "production": [
             "W was the first series of the second phase of Heisei Riders and the first to premiere in September. It was written by Riku Sanjo, with Ryuta Tasaki as main director. Its two-episode case format made it easy for new viewers to follow.",
-            "The gimmick is the <strong>Gaia Memories</strong>. Shotaro and Philip each supply a Memory to the Double Driver, and different pairs of Memories give W different forms.",
+            "The gimmick is the <strong>Gaia Memories</strong>. Shotaro and Philip each supply a Memory to the Double Driver, and different pairs of Memories give W different forms. It aired from September 6, 2009 to August 29, 2010, first alongside Shinkenger and then Goseiger. W first appeared at a 10th anniversary live event and in the film All Riders vs. Dai-Shocker before its premiere.",
         ],
         "legacy": [
             "Accel and Eternal later got their own stories in the spin-off <em>Kamen Rider W Returns</em>.",
-            "Its story continued in the manga <em>Fuuto PI</em>, set after the series, which was adapted into an anime that aired from August to October 2022.",
+            "Its story continued in the manga <em>Fuuto PI</em>, set after the series, which was adapted into an anime that aired from August to October 2022. Toei, TV Asahi and Avex ran a tie-in internet radio station, Wind Wave FM, named after a station in the show. The film Begins Night, with Koji Kikkawa as Shotaro's mentor Sokichi Narumi, explains how W came to be. Pro wrestler Hiroshi Tanahashi, a fan of the show, wore a costume based on W at a 2010 match.",
         ],
         "films": [
             ("Kamen Rider W Forever: A to Z / The Gaia Memories of Fate", "2010", "W's film, which introduced Kamen Rider Eternal"),
@@ -417,11 +417,11 @@ HEISEI = [
         ],
         "production": [
             "Yasuko Kobayashi wrote the series, and its themes centered on desire and what people truly want.",
-            "The gimmick is the <strong>Core Medals</strong>. OOO combines three animal medals, one for the head, arms, and legs. The basic combination is TaToBa (hawk, tiger, grasshopper).",
+            "The gimmick is the <strong>Core Medals</strong>. OOO combines three animal medals, one for the head, arms, and legs. The basic combination is TaToBa (hawk, tiger, grasshopper). It aired from September 5, 2010 to August 28, 2011. Its monsters were designed by Yutaka Izubuchi, who designed Agito's Lords, and Tamotsu Shinohara, who designed the monsters of Ryuki, Faiz and Kiva.",
         ],
         "legacy": [
             "The story centers on the partnership between Eiji and Ankh, which the 10th anniversary film returned to.",
-            "A 10th anniversary film, <em>Kamen Rider OOO 10th: Core Medal of Resurrection</em>, was released in March 2022.",
+            "A 10th anniversary film, <em>Kamen Rider OOO 10th: Core Medal of Resurrection</em>, was released in March 2022. Its main film, The Shogun and the 21 Core Medals, came out on August 6, 2011, and gave Fourze his first screen appearance. Writer Nobuhiro Mouri's novel tells the origin of the Core Medals and the Greeed from Ankh's point of view. In the Philippines the series aired with a Tagalog dub from 2014 to 2015.",
         ],
         "films": [
             ("Kamen Rider OOO Wonderful: The Shogun and the 21 Core Medals", "2011", "a trip to the Edo period, which also debuted Fourze"),
@@ -454,10 +454,10 @@ HEISEI = [
         ],
         "production": [
             "Fourze was the 40th anniversary series and was written by Kazuki Nakashima. It also marked 50 years of human spaceflight, and its school setting and friendship theme gave it a bright, energetic tone.",
-            "The gimmick is the <strong>Astro Switches</strong>. There are 40 of them, and Fourze can use up to four at once to add attachments to his arms and legs.",
+            "The gimmick is the <strong>Astro Switches</strong>. There are 40 of them, and Fourze can use up to four at once to add attachments to his arms and legs. It began airing on September 4, 2011. Kazuki Nakashima was known for the anime Gurren Lagann, monster designer Kia Asamiya for the manga Silent Moebius, and main director Koichi Sakamoto had worked on the American Power Rangers.",
         ],
         "legacy": [
-            "Fourze first appeared in the OOO film before his own series began, a handoff that later series repeated.",
+            "Fourze first appeared in the OOO film before his own series began, a handoff that later series repeated. The crossover film Movie War Mega Max, released on December 10, 2011, introduced Kamen Rider Nadeshiko, the first schoolgirl Rider. To promote their 2012 films, Fourze and Crayon Shin-chan aired four short crossover episodes in each other's time slots. A manga version was drawn by Ryo Takamisaki, the artist of MegaMan NT Warrior. Producer Hideaki Tsukada wrote a novel, Ama High Grad-Uation, set after the final episode.",
         ],
         "films": [
             ("Kamen Rider Fourze the Movie: Space, Here We Come!", "2012", "the Kamen Rider Club goes to space, and Wizard makes his debut"),
@@ -483,15 +483,15 @@ HEISEI = [
         "device": "WizarDriver and Wizard Rings",
         "synopsis": [
             "Monsters called Phantoms are born when people with magical potential, called Gates, fall into despair. Haruto Soma was one of many Gates caught in a ritual called the Sabbath, but he refused to give in and came out of it able to use magic.",
-            "As Kamen Rider Wizard, Haruto protects other Gates and tries to be their last hope. He lives at an antique shop called Omokageado with Koyomi, a girl who needs his magic to stay alive. His belt came from a mysterious White Wizard, whose goals stay unclear for much of the series.",
+            "As Kamen Rider Wizard, Haruto protects other Gates and tries to be their last hope. He lives at an antique shop called Omokageado with Koyomi, a girl who needs his magic to stay alive. His belt came from a mysterious White Wizard, whose goals stay unclear for much of the series. The Sabbath took place during a solar eclipse, six months before the series begins.",
         ],
         "production": [
             "Wizard's four elemental forms were tied to gemstones, giving the suits a jewel-like design.",
-            "The gimmick is the <strong>Wizard Rings</strong>. Haruto wears a ring and holds it up to a hand-shaped belt buckle to transform or cast spells.",
+            "The gimmick is the <strong>Wizard Rings</strong>. Haruto wears a ring and holds it up to a hand-shaped belt buckle to transform or cast spells. It began airing on TV Asahi on September 2, 2012, with Tsuyoshi Kida as main writer. The series revolves around magic, rings and gemstones.",
         ],
         "legacy": [
             "Wizard ran 53 episodes, longer than most of its era, so its successor Gaim began in October.",
-            "Wizard first appeared in the Fourze film before his own series started.",
+            "Wizard first appeared in the Fourze film before his own series started. Its 2013 film, In Magic Land, cast Takanori Jinnai as Kamen Rider Sorcerer, and at 54 he was the oldest actor to play a Rider at the time. The Movie War Ultimatum crossover also brought in characters from Ishinomori's Akumaizer 3. In April 2017, TV Japan began airing the series in the United States and Canada. Its novel, written by Tsuyoshi Kida, takes place after the Gaim and Wizard crossover film.",
         ],
         "films": [
             ("Kamen Rider Wizard in Magic Land", "2013", "Haruto is pulled into a world where everyone uses magic"),
@@ -517,15 +517,15 @@ HEISEI = [
         "device": "Sengoku Driver and Lockseeds",
         "synopsis": [
             "In Zawame City, dance teams settle rivalries with Lockseeds, fruit-shaped locks that summon creatures from the strange Helheim Forest. Kouta Kazuraba, who used to dance with Team Gaim, gets a Sengoku Driver. With it, a Lockseed turns him into the armored Kamen Rider Gaim instead of summoning a monster.",
-            "The city's controlling corporation, Yggdrasill, is hiding a terrible truth about Helheim. The forest is spreading into the human world, and the Inves that eat its fruit grow stronger. Kouta's childhood friend Mitsuzane, who becomes Kamen Rider Ryugen, is pulled into Yggdrasill's plans.",
+            "The city's controlling corporation, Yggdrasill, is hiding a terrible truth about Helheim. The forest is spreading into the human world, and the Inves that eat its fruit grow stronger. Kouta's childhood friend Mitsuzane, who becomes Kamen Rider Ryugen, is pulled into Yggdrasill's plans. The dance crews are called Beat Riders, and many of their members play the Inves Game, pitting summoned monsters against each other.",
         ],
         "production": [
             "Gaim was written by Gen Urobuchi, known for the anime Puella Magi Madoka Magica. His darker, plot-driven style created a series with many Riders, shifting alliances, and serious stakes.",
-            "The gimmick is the <strong>Lockseeds</strong>. Each Armored Rider locks a fruit-shaped padlock into the Sengoku Driver to gain fruit-themed samurai armor.",
+            "The gimmick is the <strong>Lockseeds</strong>. Each Armored Rider locks a fruit-shaped padlock into the Sengoku Driver to gain fruit-themed samurai armor. Ryuta Tasaki directed, and the series began on October 6, 2013, alongside Kyoryuger and then ToQger.",
         ],
         "legacy": [
             "Gaim has a large cast of Riders, and many of them change sides during the story.",
-            "Its secondary Riders returned in the <em>Gaim Gaiden</em> spin-off films, starting with Zangetsu and Baron in 2015.",
+            "Its secondary Riders returned in the <em>Gaim Gaiden</em> spin-off films, starting with Zangetsu and Baron in 2015. Its summer film, Great Soccer Battle! Golden Fruits Cup!, was made with Japan's J. League and featured real soccer players. The Movie War Full Throttle crossover with Drive in December 2014 served as Gaim's epilogue.",
         ],
         "films": [
             ("Kamen Rider Gaim: Great Soccer Battle! Golden Fruits Cup!", "2014", "a soccer tournament with a golden fruit as the prize"),
@@ -554,15 +554,15 @@ HEISEI = [
         "device": "Drive Driver (Mr. Belt) and Shift Cars",
         "synopsis": [
             "Robots called Roidmudes cause a Global Freeze that slows down time for humans, then go into hiding by copying human forms. Police detective Shinnosuke Tomari lost his motivation after an accident, and he is moved to a Special Investigations Unit that looks into strange cases.",
-            "A talking belt called Mr. Belt recruits Shinnosuke to become Kamen Rider Drive and investigate crimes connected to the Roidmudes. His partner, officer Kiriko Shijima, keeps him focused. Her brother Go later returns from America as Kamen Rider Mach.",
+            "A talking belt called Mr. Belt recruits Shinnosuke to become Kamen Rider Drive and investigate crimes connected to the Roidmudes. His partner, officer Kiriko Shijima, keeps him focused. Her brother Go later returns from America as Kamen Rider Mach. The accident also crippled a fellow officer. The public calls the time-slowing events Slowdowns, because they leave people unable to move.",
         ],
         "production": [
             "Riku Sanjo returned as head writer after W. Drive is the Rider who drives a car, the Tridoron, instead of riding a motorcycle.",
-            "The gimmick is the <strong>Shift Cars</strong>, small cars that change Drive's form and weapons.",
+            "The gimmick is the <strong>Shift Cars</strong>, small cars that change Drive's form and weapons. It premiered on TV Asahi on October 5, 2014, with Ryuta Tasaki as director.",
         ],
         "legacy": [
             "Drive mixes its fights with police cases, and Chaser, a Roidmude, slowly becomes a hero.",
-            "Chaser and Mach each received their own <em>Drive Saga</em> spin-off film in 2016.",
+            "Chaser and Mach each received their own <em>Drive Saga</em> spin-off film in 2016. Its summer film, Surprise Future, featured a villain called Dark Drive whose car, the NexTridoron, was based on a real Mercedes-AMG GT. The film also gave Ghost his first screen appearance. The Drive Saga spin-offs mixed V-Cinema, audio dramas and web videos, starting with Kamen Rider Chaser in April 2016. A novel, Mach Saga, is set two years after the final episode.",
         ],
         "films": [
             ("Kamen Rider Drive: Surprise Future", "2015", "Shinnosuke faces Dark Drive, a Rider from the future"),
@@ -591,15 +591,15 @@ HEISEI = [
         "device": "Ghost Driver and Eyecons",
         "synopsis": [
             "Takeru Tenkuji grew up at Daitenku Temple, where his late father studied ghosts. Monsters called Ganma kill him, and he comes back as a ghost with 99 days to find a way to live again.",
-            "As Kamen Rider Ghost, he collects 15 Eyecons tied to great historical figures, such as Musashi Miyamoto and Isaac Newton, to bring himself back to life. His childhood friend Akari, a science student, builds tools that let people see the Ganma. The fight leads them to the Ganma's own world and to the reason the Ganma are invading.",
+            "As Kamen Rider Ghost, he collects 15 Eyecons tied to great historical figures, such as Musashi Miyamoto and Isaac Newton, to bring himself back to life. His childhood friend Akari, a science student, builds tools that let people see the Ganma. The fight leads them to the Ganma's own world and to the reason the Ganma are invading. His father had died ten years earlier, and the one who brings Takeru back is a mysterious hermit.",
         ],
         "production": [
             "Takuro Fukuda wrote the series. Its spirit theme and historical heroes made each new form a mini history lesson.",
-            "The gimmick is the <strong>Eyecons</strong>, eyeball-shaped items that hold the souls of famous people. Using one in the Ghost Driver gives Takeru a form based on that hero.",
+            "The gimmick is the <strong>Eyecons</strong>, eyeball-shaped items that hold the souls of famous people. Using one in the Ghost Driver gives Takeru a form based on that hero. It premiered on TV Asahi on October 4, 2015, with Satoshi Morota as director, airing alongside Ninninger and then Zyuohger.",
         ],
         "legacy": [
             "Ghost's message about living life fully gave it a warm, sincere tone.",
-            "Its secondary Rider got a follow-up, <em>Ghost RE:BIRTH: Kamen Rider Specter</em>, in 2017.",
+            "Its secondary Rider got a follow-up, <em>Ghost RE:BIRTH: Kamen Rider Specter</em>, in 2017. Its 2016 film, The 100 Eyecons and Ghost's Fated Moment, came out on August 6 and gave Ex-Aid an early cameo. Takeru's actor, Shun Nishime, returned for Heisei Generations Final in 2017. In Indonesia, the series aired in 2023 on RTV with an Indonesian dub. Writer Takuro Fukuda's novel, Memories to the Future, covers the origin of the Ganma World.",
         ],
         "films": [
             ("Kamen Rider Ghost: The 100 Eyecons and Ghost's Fated Moment", "2016", "a villain tries to gather 100 Eyecons"),
@@ -628,15 +628,15 @@ HEISEI = [
         "device": "Gamer Driver and Rider Gashats",
         "synopsis": [
             "A computer virus called the Bugster infects humans, causes Game Disease, and can turn into monsters. Patients are treated at a secret unit of Seito University Hospital called CR, where only doctors who can use the Rider systems can cure them.",
-            "Emu Hojo, a medical intern who is also a genius gamer, becomes Kamen Rider Ex-Aid to treat patients by beating the Bugsters inside video game stages. He works with, and often clashes with, other doctors who are also Riders. The fight leads him to Genm Corp, the game company that made the Rider systems, and to its president Kuroto Dan.",
+            "Emu Hojo, a medical intern who is also a genius gamer, becomes Kamen Rider Ex-Aid to treat patients by beating the Bugsters inside video game stages. He works with, and often clashes with, other doctors who are also Riders. The fight leads him to Genm Corp, the game company that made the Rider systems, and to its president Kuroto Dan. As a child, Emu was saved from an illness by a doctor, Kyotaro Hinata, who also gave him a WonderSwan game console. That gift started his love of games, and he plays under the name M.",
         ],
         "production": [
             "Yuya Takahashi wrote the series, which became known for intense twists, and its colorful designs are styled after video games.",
-            "The gimmick is the <strong>Rider Gashats</strong>, cartridges that each hold a different video game. Inserting one into the Gamer Driver loads that game's powers, and the Riders level up as the series goes on.",
+            "The gimmick is the <strong>Rider Gashats</strong>, cartridges that each hold a different video game. Inserting one into the Gamer Driver loads that game's powers, and the Riders level up as the series goes on. It was the franchise's 45th anniversary series and premiered on October 2, 2016, alongside Zyuohger and later Kyuranger.",
         ],
         "legacy": [
             "Ex-Aid's short 45-episode run returned the franchise to its schedule of starting in early September.",
-            "The <em>Another Ending</em> spin-off films in 2018 continued the story two years after the movie <em>True Ending</em>.",
+            "The <em>Another Ending</em> spin-off films in 2018 continued the story two years after the movie <em>True Ending</em>. The crossover Ultra Super Hero Taisen, released on March 25, 2017, introduced Kamen Rider True Brave and used the spaceship from the arcade game Xevious. True Ending, set a few days after the final episode, came out on August 5, 2017. Kuroto Dan's actor, Tetsuya Iwanaga, starred in the web series Kamen Rider Genms, a crossover with Zero-One, and its sequel Kamen Rider Outsiders in 2022. Writer Yuya Takahashi's novel, Mighty Novel X, is set three years after Another Ending.",
         ],
         "films": [
             ("Kamen Rider Ex-Aid the Movie: True Ending", "2017", "the story's final chapter, set after the series"),
@@ -667,15 +667,15 @@ HEISEI = [
         "device": "Build Driver and Fullbottles",
         "synopsis": [
             "Ten years ago, the Pandora Box was found on Mars, and it split Japan into three nations, Touto, Hokuto, and Seito, divided by a giant wall. Monsters called Smash appear, created when people are exposed to a gas linked to the Box.",
-            "Sento Kiryu, a genius physicist with amnesia, fights the Smash as Kamen Rider Build while searching for his past. He lives in the basement of a cafe called nascita, run by Soichi Isurugi. He teams up with Ryuga Banjo, a former fighter framed for murder, to find out who is creating the Smash.",
+            "Sento Kiryu, a genius physicist with amnesia, fights the Smash as Kamen Rider Build while searching for his past. He lives in the basement of a cafe called nascita, run by Soichi Isurugi. He teams up with Ryuga Banjo, a former fighter framed for murder, to find out who is creating the Smash. The Pandora Box is an artifact from an ancient Martian civilization, and the wall is called the Skywall. Soichi Isurugi is also the one who gave Sento the Build Driver.",
         ],
         "production": [
             "Shogo Muto wrote the series, which has a serialized war plot.",
-            "The gimmick is the <strong>Fullbottles</strong>. Build puts two bottles into his belt, and matching pairs, such as rabbit and tank, are called Best Matches.",
+            "The gimmick is the <strong>Fullbottles</strong>. Build puts two bottles into his belt, and matching pairs, such as rabbit and tank, are called Best Matches. It premiered on September 3, 2017, and is the first Rider series with a science theme. The rabbit and tank pairing for the main form was suggested by Takahito Omori, who found the combination interesting.",
         ],
         "legacy": [
             "Build's story continued in the <em>New World</em> spin-off films in 2019, which focused on Cross-Z and Grease.",
-            "Kouhei Takeda, who played Grease, had earlier played Otoya Kurenai in Kiva.",
+            "Kouhei Takeda, who played Grease, had earlier played Otoya Kurenai in Kiva. The Smash monsters were designed so their motifs were hard to guess, which made it a surprise when the heroes captured their essence in bottles. A stage show, Final Stage, served as an epilogue to the series. The PlayStation 4 game Climax Fighters, released on December 7, 2017, was the first Kamen Rider game localized for Southeast Asia and Korea, and the Blu-ray set included the spin-off miniseries ROGUE.",
         ],
         "films": [
             ("Kamen Rider Build the Movie: Be the One", "2018", "Cross-Z turns against Sento"),
@@ -707,15 +707,15 @@ HEISEI = [
         "device": "Ziku-Driver and Ridewatches",
         "synopsis": [
             "Sougo Tokiwa is a high school student who lives with his great-uncle, who runs a clock repair shop, and he dreams of becoming a king. Travelers from 2068 tell him he will become Oma Zi-O, a tyrant who rules the world. They cannot agree on whether to help him or stop him.",
-            "Sougo becomes Kamen Rider Zi-O and collects the powers of the previous Heisei Riders while trying to become a good king. He gets each Ridewatch by meeting a past Rider and fighting Another Riders, monsters that steal a Rider's history.",
+            "Sougo becomes Kamen Rider Zi-O and collects the powers of the previous Heisei Riders while trying to become a good king. He gets each Ridewatch by meeting a past Rider and fighting Another Riders, monsters that steal a Rider's history. Sougo was born in 2000. One traveler, Tsukuyomi, warns him that Oma Zi-O is called the Overlord of Time, while another, the resistance fighter Geiz Myokoin, first comes back to stop him.",
         ],
         "production": [
             "Zi-O was the final series of the Heisei era. Kento Shimoyama wrote the series, which celebrated the past 20 years with many returning actors.",
-            "The gimmick is the <strong>Ridewatches</strong>, watch-shaped items that each hold the power of an earlier Heisei Rider. Sougo collects them to unlock armor based on those Riders.",
+            "The gimmick is the <strong>Ridewatches</strong>, watch-shaped items that each hold the power of an earlier Heisei Rider. Sougo collects them to unlock armor based on those Riders. It premiered on September 2, 2018, alongside Lupinranger VS Patranger.",
         ],
         "legacy": [
             "Zi-O closed the Heisei era, which ended in April 2019 when Emperor Akihito stepped down.",
-            "Like Decade ten years earlier, it brought back past Riders to celebrate an anniversary.",
+            "Like Decade ten years earlier, it brought back past Riders to celebrate an anniversary. In its 2019 film, Over Quartzer, the boy band Da Pump played the villains, with vocalist ISSA as Kamen Rider Barlckxs. A web series, Supplementary Plan, posted a new episode the day after each broadcast. Its Nintendo Switch game, Climax Scramble Zi-O, came out on November 29, 2018, and head writer Kento Shimoyama wrote a novel set after the finale in 2021.",
         ],
         "films": [
             ("Kamen Rider Zi-O: Over Quartzer", "2019", "an alternate ending to the series"),

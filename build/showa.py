@@ -57,11 +57,11 @@ SHOWA = [
         ],
         "production": [
             "V3 was planned as a direct continuation of the original show, keeping its writers and producers. It established the idea that each new series introduces a new numbered Rider while the older Riders remain part of the same world and can return as guests.",
-            "The series' gimmick was mystery. Instead of showing all of V3's abilities at once, the show revealed his <strong>26 secret powers</strong> gradually, which gave each new episode a reason to watch for the next trick.",
+            "The series' gimmick was mystery. Instead of showing all of V3's abilities at once, the show revealed his <strong>26 secret powers</strong> gradually, which gave each new episode a reason to watch for the next trick. Every episode opens with a narration introducing Shiro as an altered human who was mortally wounded by Destron. It aired on MBS and NET from February 17, 1973 to February 9, 1974.",
         ],
         "legacy": [
             "V3 also introduced Riderman, who starts out working for the villains and has only part of a Rider's powers. Later series would often give their secondary Riders this kind of mixed loyalty.",
-            "Shiro Kazami was reimagined in the film <em>Kamen Rider: The Next</em> (2007), a sequel to <em>The First</em> that borrows elements from V3. Kazuki Kato, who had played Kamen Rider Drake in <a href=\"kabuto.html\">Kabuto</a>, took the role.",
+            "Shiro Kazami was reimagined in the film <em>Kamen Rider: The Next</em> (2007), a sequel to <em>The First</em> that borrows elements from V3. Kazuki Kato, who had played Kamen Rider Drake in <a href=\"kabuto.html\">Kabuto</a>, took the role. Its first movie was a cinema version of episode 2. In the second, V3 vs. Destron Mutants, Destron goes after a powerful new mineral called satanum.",
         ],
         "films": [
             ("Kamen Rider V3 vs. Destron Mutants", "1973", "a short film set during the series"),
@@ -88,15 +88,15 @@ SHOWA = [
         "device": "Ridol belt",
         "synopsis": [
             "Keisuke Jin is killed by agents of the organization GOD (Government of Darkness). His father, a scientist, saves him by turning him into a Kaizorg, a cyborg designed for underwater exploration. As Kamen Rider X, Keisuke fights GOD's monsters, which are themed on figures from Greek and Roman mythology, along with its security chief Apollo Geist.",
-            "In the second half, the giant King Dark takes command of GOD, and X faces a new set of monsters.",
+            "In the second half, the giant King Dark takes command of GOD, and X faces a new set of monsters. GOD is backed by foreign nations, and its commander gives orders through taped messages that destroy themselves.",
         ],
         "production": [
             "Masaru Igami and Shukei Nagasaka shared the writing. The series used the new word \"Kaizorg\" for its hero instead of the earlier term for a modified human.",
-            "X's gimmick is the <strong>Ridol</strong>, a weapon stored in his belt that changes into four shapes: the Ridol Stick, Ridol Whip, Ridol Rope, and Long Ball.",
+            "X's gimmick is the <strong>Ridol</strong>, a weapon stored in his belt that changes into four shapes: the Ridol Stick, Ridol Whip, Ridol Rope, and Long Ball. Ryo Hayami starred as Keisuke Jin, and Hayato Ichimonji and Shiro Kazami appeared as guests.",
         ],
         "legacy": [
             "With his weapon and his sea-based powers, X was a step away from the original grasshopper formula. Later Showa Riders kept moving in that direction, each with a more distinct power set and look.",
-            "Apollo Geist, X's rival, later returned in modern crossover films as a member of Dai-Shocker.",
+            "Apollo Geist, X's rival, later returned in modern crossover films as a member of Dai-Shocker. The film Five Riders vs. King Dark teamed X with the earlier Riders. In 2009, Hobby Japan magazine retold his story in the photo series Masked Rider X: Son of Zeus.",
         ],
         "films": [
             ("Kamen Rider X: The Five Riders vs. King Dark", "1974", "X teams up with the four earlier Riders"),
@@ -124,11 +124,11 @@ SHOWA = [
         ],
         "production": [
             "Amazon is very different from earlier Riders: he is not a cyborg, he fights by biting and clawing, and his power is mystical rather than scientific. His gimmick is the pair of <strong>Incan armlets</strong>, Gigi and Gaga, which hold the key to his strength.",
-            "The series was cut short at 24 episodes, the shortest run in the franchise, because MBS changed its network affiliation in 1975, which forced a reshuffle of its programming.",
+            "The series was cut short at 24 episodes, the shortest run in the franchise, because MBS changed its network affiliation in 1975, which forced a reshuffle of its programming. Amazon was the first Rider not based on a grasshopper. His look came from a large lizard such as a Komodo dragon.",
         ],
         "legacy": [
             "Amazon's feral, animalistic style was so distinctive that it was reimagined decades later as <em>Kamen Rider Amazons</em>, a darker series for adults. It ran for two seasons on Amazon Prime Video from 2016 to 2017 and is known as <em>Amazon Riders</em> outside Japan.",
-            "The Amazons story is set in its own world, separate from the main Kamen Rider timeline, and its two seasons were later re-edited into films.",
+            "The Amazons story is set in its own world, separate from the main Kamen Rider timeline, and its two seasons were later re-edited into films. In 2004, a Hobby Japan photo story called Pre-Stage served as a prologue to the series. Amazons was made for the franchise's 45th anniversary, as a joint project between Toei and Amazon.",
         ],
         "films": [
             ("Kamen Rider Amazon: The Movie", "1975", "a theatrical version of episode 16"),
@@ -153,14 +153,14 @@ SHOWA = [
         "device": "Electlar belt",
         "synopsis": [
             "After his best friend is killed by the organization Black Satan, Shigeru Jo lets the group turn him into an electric-powered cyborg so he can destroy it from the inside. As Kamen Rider Stronger, he fights alongside Yuriko Misaki, who is also a cyborg and fights as Electro-Wave Human Tackle.",
-            "After Black Satan falls, Stronger faces the Delza Army, and in the finale all seven Riders up to that point unite for the final battle.",
+            "After Black Satan falls, Stronger faces the Delza Army, and in the finale all seven Riders up to that point unite for the final battle. The friend was Goro Numata, and Shigeru escapes before Black Satan can brainwash him. The Delza Army is formed by General Shadow, a Black Satan officer who fights with the Shadow Sword and a playing-card attack called Trump Shoot.",
         ],
         "production": [
             "Stronger was designed as a heroic, bombastic show with a loud, confident lead. It was intended as the last Kamen Rider series for a while, and its finale gathering all seven Riders served as a send-off before the franchise went on a break from 1976 to 1979.",
-            "The series' upgrade gimmick is <strong>Charge Up</strong>. After surgery in episode 31, Stronger can power up into a stronger form, but he must use the extra power within a minute or he will explode.",
+            "The series' upgrade gimmick is <strong>Charge Up</strong>. After surgery in episode 31, Stronger can power up into a stronger form, but he must use the extra power within a minute or he will explode. It aired on TBS and MBS from April 5 to December 27, 1975.",
         ],
         "legacy": [
-            "Tackle was one of the first women to fight beside a Kamen Rider as a hero, and she gives her life protecting Stronger.",
+            "Tackle was one of the first women to fight beside a Kamen Rider as a hero, and she gives her life protecting Stronger. The Delza Army's supreme commander turns out to be the true form of the Shocker leader. A week after the finale, on January 3, 1976, the 45-minute special All Together! Seven Kamen Riders!! looked back on every Rider so far.",
         ],
         "films": [
             ("Kamen Rider Stronger: The Movie", "1975", "a short theatrical film written by Masaru Igami"),
@@ -186,7 +186,7 @@ SHOWA = [
         "device": "Tornado belt",
         "synopsis": [
             "The organization Neo-Shocker kidnaps college student Hiroshi Tsukuba and turns him into a cyborg. He is freed by the scientist who designed him and becomes a new Kamen Rider who can fly through the air using the Sailing Jump.",
-            "As the series goes on, the seven earlier Riders return one by one to help him, passing on their experience to the new hero.",
+            "As the series goes on, the seven earlier Riders return one by one to help him, passing on their experience to the new hero. Neo-Shocker plans to wipe out two-thirds of humanity, and its Japan branch is the only one failing, because of Sky Rider. Its great leader is an alien dragon from Dark Nebula B-26.",
         ],
         "production": [
             "After a three-year break, the franchise returned with a back-to-basics series that was simply titled \"Kamen Rider\" in Japan. Fans and later official material call it Skyrider to tell it apart from the 1971 show. Its first episodes deliberately echo the original's darker tone.",
@@ -195,7 +195,7 @@ SHOWA = [
         ],
         "legacy": [
             "Skyrider brought the franchise back to TV after a break, something that happened again with Black in 1987 and Kuuga in 2000.",
-            "Genjiro Tani carried over into <a href=\"super-1.html\">Super-1</a>, linking the two series.",
+            "Genjiro Tani carried over into <a href=\"super-1.html\">Super-1</a>, linking the two series. Before the premiere, the TV special Immortal Kamen Rider Special introduced him on September 8, 1979. The 1980 film Eight Riders vs. Gingaoh teams him with all seven earlier Riders, and the series was later retitled New Kamen Rider. In the Philippines, RPN-9 aired it with an English dub as New Masked Rider from 1982 to 1983.",
         ],
         "films": [
             ("Kamen Rider: Eight Riders vs. Galaxy King", "1980", "Skyrider and the seven earlier Riders face an alien king allied with Neo-Shocker"),
@@ -219,14 +219,14 @@ SHOWA = [
         "device": "Converter belt and Five Hands",
         "synopsis": [
             "Kazuya Oki volunteers to become a cyborg designed for planetary exploration in space. When the Dogma Kingdom attacks the lab and kills the scientists, Kazuya trains in Chinese martial arts and fights Dogma as Kamen Rider Super-1.",
-            "Guided by his mentor Genjiro Tani, he defeats Dogma and then faces a second enemy, Jin Dogma.",
+            "Guided by his mentor Genjiro Tani, he defeats Dogma and then faces a second enemy, Jin Dogma. Kazuya had volunteered for the surgery so he could survive in space without a bulky suit. Dogma's leader, Emperor Terror Macro, eventually turns into Kaiser Crow to fight Super-1 himself.",
         ],
         "production": [
             "Takashi Ezure was the main writer, with Masaru Igami writing some episodes.",
-            "Super-1's gimmick is the <strong>Five Hands</strong>: swappable gauntlets that give him different powers, such as the red Power Hands for super strength. The idea of switching tools for different powers became central to later Rider toys.",
+            "Super-1's gimmick is the <strong>Five Hands</strong>: swappable gauntlets that give him different powers, such as the red Power Hands for super strength. The idea of switching tools for different powers became central to later Rider toys. It aired on MBS from October 17, 1980 to October 3, 1981.",
         ],
         "legacy": [
-            "Super-1 was the last full-length Showa series of its run. After it ended, the franchise left regular TV until Kamen Rider Black in 1987, apart from the 1984 ZX special.",
+            "Super-1 was the last full-length Showa series of its run. After it ended, the franchise left regular TV until Kamen Rider Black in 1987, apart from the 1984 ZX special. Its 1981 movie, produced by Toru Hirayama, has Super-1 protect children from a mountain village that Dogma attacked to steal the Flying Dragon Fortress. RPN-9 aired it in the Philippines as Masked Rider Super One from 1983 to 1984. It also reached Indonesia in 1995 on RCTI, with new theme songs in place of the originals.",
         ],
         "films": [
             ("Kamen Rider Super-1: The Movie", "1981", "an original film written by Takashi Ezure, with the earlier Riders returning to help"),
@@ -250,7 +250,7 @@ SHOWA = [
         "special": True,
         "synopsis": [
             "Ryo Murasame and his sister are attacked by the Badan Empire. His sister is killed, and Ryo is rebuilt into a cyborg whose body is almost entirely mechanical, with his memories wiped so he can serve Badan. When his memories return, he turns on his creators as Kamen Rider ZX, the tenth Rider, fighting with ninja-style weapons and techniques.",
-            "In the TV special, Badan launches a plan to conquer the world, and ZX is joined by all nine Riders before him for a final battle.",
+            "In the TV special, Badan launches a plan to conquer the world, and ZX is joined by all nine Riders before him for a final battle. When they first meet, he mistakes V3, Riderman and Super-1 for enemies. Badan's doomsday weapon is the Space Break System, and the Riders stop it by cutting off its supply of a substance called Badancium 84.",
         ],
         "production": [
             "ZX was never a TV series. After Super-1 ended in 1981, Toei and Ishinomori kept the brand alive without a weekly show by introducing a new Rider through children's magazines such as Terebi Magazine, as photo stories, and through stage shows and toys starting in 1982.",
@@ -258,7 +258,7 @@ SHOWA = [
         ],
         "legacy": [
             "Because of his unusual origin, ZX is the only Showa Rider who is officially numbered among the main Riders but has no series of his own. He has appeared in later crossover films, and he is a favorite trivia answer among fans.",
-            "The manga <em>Kamen Rider Spirits</em> by Kenichi Muraeda, which began in 2001, gave ZX a much bigger role. Its second arc retells his origin and focuses on him.",
+            "The manga <em>Kamen Rider Spirits</em> by Kenichi Muraeda, which began in 2001, gave ZX a much bigger role. Its second arc retells his origin and focuses on him. Badan came back years later in ToQger vs. Kamen Rider Gaim and Heisei Rider vs. Showa Rider.",
         ],
         "films": [
             ("Birth of the 10th! Kamen Riders All Together!!", "1984", "the one-hour TV special that debuted ZX"),
@@ -283,7 +283,7 @@ SHOWA = [
         "device": "Kingstone (inside the body)",
         "synopsis": [
             "On their 19th birthday, Kotaro Minami and his adopted brother Nobuhiko are kidnapped by Gorgom, a cult ruled by a Creation King who must be replaced every 50,000 years. The two brothers are chosen as Century Kings and implanted with Kingstones, so that one can kill the other and become the next Creation King. Kotaro escapes before his mind is erased and becomes Kamen Rider Black.",
-            "Nobuhiko is brainwashed into Shadow Moon, and Kotaro fights Gorgom both to stop its plans and to save his brother, leading to a tragic duel between the two.",
+            "Nobuhiko is brainwashed into Shadow Moon, and Kotaro fights Gorgom both to stop its plans and to save his brother, leading to a tragic duel between the two. Gorgom killed Kotaro's real parents, and the boys were both born during a solar eclipse, which marks them as Black Sun and Shadow Moon.",
         ],
         "production": [
             "Black was a reboot that stood apart from the earlier Riders, with a darker, more grounded tone and a design that looked more like a living insect than a costume. It was a deliberate return to the horror roots of the 1971 show.",
@@ -291,7 +291,7 @@ SHOWA = [
         ],
         "legacy": [
             "Black was reimagined in 2022 as <em>Kamen Rider Black Sun</em>, a mature ten-episode streaming series directed by Kazuya Shiraishi.",
-            "Shadow Moon returned to fight Kotaro again in <a href=\"black-rx.html\">Black RX</a>.",
+            "Shadow Moon returned to fight Kotaro again in <a href=\"black-rx.html\">Black RX</a>. For release outside Japan, Toei calls the series Masked Rider Black. Its Famicom Disk System game, Showdown with Shadow Moon, came out on April 15, 1988, and Ishinomori himself plays a fisherman in that year's movie, Hurry to Onigashima. Black also appears on the cover of Powerman 5000's 1994 EP True Force.",
         ],
         "films": [
             ("Kamen Rider Black: Hurry to Onigashima", "1988", "Kotaro rescues children kidnapped by Gorgom"),
@@ -321,11 +321,11 @@ SHOWA = [
         ],
         "production": [
             "RX was the first time a Rider starred in two series in a row. The Showa period of Japanese history ended in January 1989 while RX was on air, but the series is still counted as the final entry in the franchise's Showa era. Takashi Ezure was the main writer.",
-            "RX's gimmick is <strong>form changes</strong>: in a fight he can switch between RX, the armored Robo Rider, and the liquid Bio Rider to match the enemy.",
+            "RX's gimmick is <strong>form changes</strong>: in a fight he can switch between RX, the armored Robo Rider, and the liquid Bio Rider to match the enemy. It aired on MBS, TBS and other JNN stations from October 23, 1988 to September 24, 1989. It was also the first TV series since the 1984 ZX special to team its hero up with the earlier Riders.",
         ],
         "legacy": [
             "RX has a reputation among fans for how overpowered its hero is, since he gains new forms for almost every problem. After it ended, the franchise moved to films such as Shin Kamen Rider: Prologue (1992), Kamen Rider ZO (1993), and Kamen Rider J (1994) before returning to TV with Kuuga in 2000.",
-            "RX's footage was used for Saban's <em>Masked Rider</em> (1995 to 1996) in the United States, which told a new story about an alien prince named Dex living with an American family.",
+            "RX's footage was used for Saban's <em>Masked Rider</em> (1995 to 1996) in the United States, which told a new story about an alien prince named Dex living with an American family. A short 3D film, Run All Over the World, played at the Coal History Village in Yubari in 1989 and put all four of Kotaro's Rider forms on screen together, with Tetsuo Kurata voicing each one. From 2002 to 2003 Hobby Japan ran After 0, a photo story set after the finale.",
         ],
         "films": [
             ("Saban's Masked Rider", "1995–1996", "an American TV adaptation built on RX's action footage"),
