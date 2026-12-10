@@ -156,6 +156,16 @@ def section(heading, paragraphs, raw=False):
     return f'<section id="{anchor}"><h2>{esc(heading)}</h2>{text}</section>'
 
 
+def films_list(films):
+    # films is a list of (title, year, note) tuples; the section is skipped if there are none
+    if not films:
+        return ""
+    items = ""
+    for title, year, note in films:
+        items += f"<li><em>{esc(title)}</em> ({esc(year)}): {esc(note)}</li>"
+    return f'<section id="films-and-spin-offs"><h2>Films and spin-offs</h2><ul class="films">{items}</ul></section>'
+
+
 def rider_image(series_slug, rider_name):
     # File name for a Rider's card image, e.g. agito + "Kamen Rider Gills" -> agito-kamen-rider-gills
     return series_slug + "-" + re.sub(r"[^a-z0-9]+", "-", rider_name.lower()).strip("-")
@@ -206,15 +216,23 @@ def series_page(s, index):
         ("Transformation", s["device"]),
     ]
 
+    # "legacy" replaces the old "background" key; series not updated yet still use "background"
+    legacy = s.get("legacy", s.get("background", []))
+    headings = ["Synopsis", "Production", "Legacy"]
+    if s.get("films"):
+        headings.append("Films and spin-offs")
+    headings.append("Riders")
+
     body = f"""<p class="breadcrumb"><a href="../index.html">Home</a> › <a href="../kamen-rider.html">Kamen Rider</a> › <a href="../kamen-rider.html#{s["era"].lower()}">{s["era"]} era</a></p>
 <h1>{esc(s["title"])}</h1>
 <p class="subtitle"><span lang="ja">{esc(s["jp"])}</span> · {esc(s["years"])}</p>
 {notice}
 {infobox(root, s["title"], s["slug"], rows, series_credit(s))}
-{contents_box(["Synopsis", "Production", "Background", "Riders"])}
-{section("Synopsis", s["synopsis"])}
-{section("Production", s["production"])}
-{section("Background", s["background"])}
+{contents_box(headings)}
+{section("Synopsis", s["synopsis"], raw=True)}
+{section("Production", s["production"], raw=True)}
+{section("Legacy", legacy, raw=True)}
+{films_list(s.get("films", []))}
 {rider_cards(s["slug"], s["riders"])}
 <nav class="series-nav">{previous_link}{next_link}</nav>
 """

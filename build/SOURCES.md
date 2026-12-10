@@ -42,3 +42,16 @@ Main URLs used to check the facts on each page. Every new fact was looked up bef
 ## index.html
 
 - No new facts. The featured series box reuses the text already on the series page.
+
+## Showa series pages
+
+- Kamen Rider (1971): https://www.wikipedia.com/wiki/Kamen_Rider_(1971_TV_series), https://kamenrider.fandom.com/wiki/Typhoon_(Rider_1), https://wikipedia.com/wiki/Kamen_Rider_vs._Shocker, https://pro.imdb.com/title/tt28743377/, https://Www.Wikipedia.org/wiki/Kamen_Rider:_The_First, https://Www.Wikipedia.org/wiki/Kamen_Rider_1_(film)
+- V3: https://en.wikipedia.org/wiki/Kamen_Rider_V3, https://toy.bandai.co.jp/series/rider/item/detail/13402/?wovn=en, https://www.imdb.com/title/tt0156676/, https://Www.Wikipedia.org/wiki/Kamen_Rider_The_Next
+- X: https://Www.Wikipedia.org/wiki/Kamen_Rider_X, https://Animenewsnetwork.Com/encyclopedia/anime.php?id=3775, https://kamenrider.fandom.com/wiki/Keisuke_Jin, https://cdn.animenewsnetwork.com/encyclopedia/anime.php?id=3824
+- Amazon: https://en.wikipedia.org/wiki/Kamen_Rider_Amazon, https://www.animenewsnetwork.com/encyclopedia/anime.php?id=3776, https://thetvdb.com/movies/kamen-rider-amazon-the-movie, https://en.wikipedia.org/wiki/Kamen_Rider_Amazons
+- Stronger: https://en.wikipedia.org/wiki/Kamen_Rider_Stronger, https://animenewsnetwork.com/encyclopedia/anime.php?id=3826
+- Skyrider: https://Www.Wikipedia.org/wiki/Skyrider_(Kamen_Rider), https://kamenrider.fandom.com/wiki/Hiroshi_Tsukuba, https://kamenrider.fandom.com/wiki/Kamen_Rider_The_Movie:_8_Riders_VS_GingaOh
+- Super-1: https://wikipedia.com/wiki/Kamen_Rider_Super-1, https://www.animenewsnetwork.com/encyclopedia/people.php?id=97205, https://animenewsnetwork.com/encyclopedia/anime.php?id=3828
+- ZX: https://en.wikipedia.org/wiki/Kamen_Rider_Spirits
+- Black: https://wikipedia.com/wiki/Kohtaro_Minami, https://kamenrider.fandom.com/wiki/Terrifying!_The_Phantom_House_of_Devil_Pass, https://en.wikipedia.org/wiki/Kamen_Rider_Black_Sun
+- Black RX: https://en.wikipedia.org/wiki/Kamen_Rider_Black_RX, https://www.animenewsnetwork.com/encyclopedia/people.php?id=97205, https://wikipedia.com/wiki/Saban%27s_Masked_Rider
