@@ -36,13 +36,35 @@ menuButton.addEventListener("click", function () {
   sidebar.classList.toggle("open");
 });
 
-// Keep the current era open in the sidebar and highlight the current page
+// Sidebar face previews: place each face right after the last word of the series name.
+// (The CSS can't do this alone because the scrolling sidebar would clip it.)
+for (const link of sidebar.querySelectorAll(".era a")) {
+  function placeFace() {
+    const face = link.querySelector(".face");
+    if (!face) {
+      return;
+    }
+    // Measure the name text (the link's first child), using its last line if it wraps
+    const name = document.createRange();
+    name.selectNodeContents(link.firstChild);
+    const lines = name.getClientRects();
+    const lastLine = lines[lines.length - 1];
+    face.style.left = lastLine.right + 8 + "px";
+    face.style.top = lastLine.top + lastLine.height / 2 + "px";
+  }
+  link.addEventListener("mouseenter", placeFace);
+  link.addEventListener("focus", placeFace);
+}
+
+// Highlight the current page in the sidebar and open every dropdown
+// around it (its era and its franchise)
 for (const link of sidebar.querySelectorAll("a")) {
   if (link.href === window.location.href) {
     link.classList.add("current");
-    const era = link.closest("details");
-    if (era) {
-      era.open = true;
+    let dropdown = link.closest("details");
+    while (dropdown) {
+      dropdown.open = true;
+      dropdown = dropdown.parentElement.closest("details");
     }
   }
 }

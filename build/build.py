@@ -1,5 +1,6 @@
 import html
 import os
+import re
 
 from showa import SHOWA
 from heisei import HEISEI
@@ -15,9 +16,24 @@ ERAS = [
     ("Reiwa", "2019–present", REIWA),
 ]
 
+# Franchises shown in the sidebar. Each era is (name, years, list of series).
+# A franchise with no eras shows as a plain link. To add Super Sentai or
+# Ultraman series later, give them eras here just like Kamen Rider.
+FRANCHISES = [
+    {"name": "Kamen Rider", "page": "kamen-rider.html", "eras": ERAS},
+    {"name": "Super Sentai", "page": "super-sentai.html", "eras": []},
+    {"name": "Ultraman", "page": "ultraman.html", "eras": []},
+]
+
 
 def esc(text):
     return html.escape(text, quote=True)
+
+
+def face(root, slug):
+    # Hidden helmet image that pops up when the series link is hovered (see .face in the CSS).
+    # If the file is missing, the image removes itself.
+    return f'<img class="face" src="{root}images/faces/{slug}.jpg" alt="" loading="lazy" onerror="this.remove()">'
 
 
 def sidebar(root):
@@ -26,13 +42,21 @@ def sidebar(root):
     lines.append(f'<a href="{root}index.html">Home</a>')
     lines.append(f'<a href="{root}tokusatsu.html">Tokusatsu</a>')
     lines.append('<p class="side-label">Franchises</p>')
-    lines.append(f'<a href="{root}kamen-rider.html">Kamen Rider</a>')
-    lines.append(f'<a href="{root}super-sentai.html">Super Sentai</a>')
-    lines.append(f'<a href="{root}ultraman.html">Ultraman</a>')
-    for era, years, series_list in ERAS:
-        lines.append(f'<details><summary>{era} Riders</summary>')
-        for s in series_list:
-            lines.append(f'<a href="{root}series/{s["slug"]}.html">{esc(s["title"])}</a>')
+    for franchise in FRANCHISES:
+        link = f'<a href="{root}{franchise["page"]}">{franchise["name"]}</a>'
+
+        # No series pages yet: just a link, no dropdown
+        if not franchise["eras"]:
+            lines.append(f'<div class="franchise-link">{link}</div>')
+            continue
+
+        # Franchise dropdown: the name opens the page, the arrow opens the list
+        lines.append(f'<details class="franchise"><summary>{link}</summary>')
+        for era, years, series_list in franchise["eras"]:
+            lines.append(f'<details class="era"><summary>{era} <span class="years">{years}</span></summary>')
+            for s in series_list:
+                lines.append(f'<a href="{root}series/{s["slug"]}.html">{esc(s["title"])}{face(root, s["slug"])}</a>')
+            lines.append('</details>')
         lines.append('</details>')
     lines.append('</nav>')
     return "\n".join(lines)
@@ -68,7 +92,8 @@ def page(title, root, body):
 </main>
 </div>
 <footer class="footer">
-  <p>Henshin Wiki is a student project. Kamen Rider, Super Sentai, and Project R.E.D. are trademarks of Ishimori Productions and Toei. Ultraman is a trademark of Tsuburaya Productions. Images belong to their respective owners.</p>
+  <p>Henshin Wiki is a non-commercial student fan project. It is not affiliated with Toei, Ishimori Productions, TV Asahi, or Tsuburaya Productions. Kamen Rider, Super Sentai, and Project R.E.D. are trademarks of Ishimori Productions and Toei. Ultraman is a trademark of Tsuburaya Productions.</p>
+  <p>All images are copyright of their owners. They are shown in reduced size to identify each subject alongside original commentary, which we believe is fair use. If you own an image and want it removed, open an issue on this site's GitHub repository and it will be taken down.</p>
 </footer>
 <script src="{root}js/pages.js"></script>
 <script src="{root}js/script.js"></script>
@@ -77,21 +102,34 @@ def page(title, root, body):
 """
 
 
-def image_slot(root, name, alt):
+def image_slot(root, name, alt, credit):
+    # The credit only shows when the image exists (see .image-credit in the CSS)
     return f"""<figure class="image-slot">
   <span class="image-hint">Add image<br><code>images/{name}.jpg</code></span>
   <img src="{root}images/{name}.jpg" alt="{esc(alt)}" onerror="this.remove()">
+  <figcaption class="image-credit">{esc(credit)}</figcaption>
 </figure>"""
 
 
-def infobox(root, title, image_name, rows):
+# Copyright lines for series images, as printed on the official Kamen Rider site
+SHOWA_CREDIT = "© Ishimori Pro / Toei"
+TV_ASAHI_CREDIT = "© Ishimori Pro / TV Asahi / ADK EM / Toei"
+
+
+def series_credit(s):
+    if s["era"] == "Showa":
+        return SHOWA_CREDIT
+    return TV_ASAHI_CREDIT
+
+
+def infobox(root, title, image_name, rows, credit):
     row_html = ""
     for label, value in rows:
         if value:
             row_html += f"<tr><th>{esc(label)}</th><td>{esc(value)}</td></tr>\n"
     return f"""<aside class="infobox">
 <h2 class="infobox-title">{esc(title)}</h2>
-{image_slot(root, image_name, title)}
+{image_slot(root, image_name, title, credit)}
 <table>
 {row_html}</table>
 </aside>"""
@@ -118,12 +156,22 @@ def section(heading, paragraphs, raw=False):
     return f'<section id="{anchor}"><h2>{esc(heading)}</h2>{text}</section>'
 
 
-def rider_cards(riders):
+def rider_image(series_slug, rider_name):
+    # File name for a Rider's card image, e.g. agito + "Kamen Rider Gills" -> agito-kamen-rider-gills
+    return series_slug + "-" + re.sub(r"[^a-z0-9]+", "-", rider_name.lower()).strip("-")
+
+
+def rider_cards(series_slug, riders):
     cards = ""
     for r in riders:
         played = f' · played by {esc(r["actor"])}' if r["actor"] else ""
         role_class = r["role"].lower().replace(" ", "-")
+        # Riders get a full-body image; allies who are not Riders do not
+        image = ""
+        if r["role"] != "Hero ally":
+            image = f'<img class="rider-image" src="../images/riders/{rider_image(series_slug, r["name"])}.jpg" alt="{esc(r["name"])}" loading="lazy" onerror="this.remove()">'
         cards += f"""<article class="rider-card {role_class}">
+{image}
 <p class="rider-role">{esc(r["role"])}</p>
 <h3>{esc(r["name"])}</h3>
 <p class="rider-user">{esc(r["user"])}{played}</p>
@@ -162,12 +210,12 @@ def series_page(s, index):
 <h1>{esc(s["title"])}</h1>
 <p class="subtitle"><span lang="ja">{esc(s["jp"])}</span> · {esc(s["years"])}</p>
 {notice}
-{infobox(root, s["title"], s["slug"], rows)}
+{infobox(root, s["title"], s["slug"], rows, series_credit(s))}
 {contents_box(["Synopsis", "Production", "Background", "Riders"])}
 {section("Synopsis", s["synopsis"])}
 {section("Production", s["production"])}
 {section("Background", s["background"])}
-{rider_cards(s["riders"])}
+{rider_cards(s["slug"], s["riders"])}
 <nav class="series-nav">{previous_link}{next_link}</nav>
 """
     return page(s["title"], root, body)
@@ -176,7 +224,7 @@ def series_page(s, index):
 def series_table(series_list):
     rows = ""
     for s in series_list:
-        rows += f'<tr><td><a href="series/{s["slug"]}.html">{esc(s["title"])}</a></td><td>{esc(s["years"])}</td><td>{esc(s["motif"])}</td></tr>'
+        rows += f'<tr><td><a href="series/{s["slug"]}.html">{esc(s["title"])}{face("", s["slug"])}</a></td><td>{esc(s["years"])}</td><td>{esc(s["motif"])}</td></tr>'
     return f'<table class="series-table"><thead><tr><th>Series</th><th>Years</th><th>Motif</th></tr></thead><tbody>{rows}</tbody></table>'
 
 
@@ -193,7 +241,7 @@ def hub_page(data, filename):
 
     body = f"""<p class="breadcrumb"><a href="index.html">Home</a> › {esc(data["title"])}</p>
 <h1>{esc(data["title"])}</h1>
-{infobox(root, data["title"], data["image"], data["infobox"])}
+{infobox(root, data["title"], data["image"], data["infobox"], data["image_credit"])}
 <p class="lead">{data["lead"]}</p>
 {contents_box(headings)}
 {sections_html}
@@ -202,12 +250,33 @@ def hub_page(data, filename):
         f.write(page(data["title"], root, body))
 
 
+# Series shown in the home page spotlight. Change the slug to feature another series.
+FEATURED = "my-th"
+
+
+def featured_series():
+    s = next(s for s in ALL_SERIES if s["slug"] == FEATURED)
+    return f"""<section class="featured">
+<h2>Featured series</h2>
+<a class="featured-card" href="series/{s["slug"]}.html">
+  <img src="images/{s["slug"]}.jpg" alt="{esc(s["title"])}" onerror="this.remove()">
+  <div>
+    <small>{esc(s["era"])} era · {esc(s["years"])}</small>
+    <strong>{esc(s["title"])}</strong>
+    <p>{esc(s["synopsis"][0])}</p>
+    <p class="featured-gimmick"><b>Transformation:</b> {esc(s["device"])}</p>
+    <span class="featured-more">Read more ›</span>
+  </div>
+</a>
+</section>"""
+
+
 def home_page():
     era_blocks = ""
     for era, years, series_list in ERAS:
         links = ""
         for s in series_list:
-            links += f'<a href="series/{s["slug"]}.html">{esc(s["title"].replace("Kamen Rider ", ""))}</a>'
+            links += f'<a href="series/{s["slug"]}.html">{esc(s["title"].replace("Kamen Rider ", ""))}{face("", s["slug"])}</a>'
         era_blocks += f'<div class="era-block"><h3>{era} <span>{years}</span></h3><div class="chips">{links}</div></div>'
 
     body = f"""<section class="hero">
@@ -218,9 +287,14 @@ def home_page():
 <div class="portal-grid">
   <a class="portal" href="tokusatsu.html"><small>Start here</small><strong>Tokusatsu</strong><span>The genre, its history, and the henshin hero.</span></a>
   <a class="portal red" href="kamen-rider.html"><small>Toei · 1971</small><strong>Kamen Rider</strong><span>Motorcycle-riding heroes who transform with belts.</span></a>
-  <a class="portal" href="super-sentai.html"><small>Toei · 1975–2026</small><strong>Super Sentai</strong><span>Color-coded teams and giant robots.</span></a>
+  <a class="portal" href="super-sentai.html"><small>Toei · 1975–2026</small><strong>Super Sentai</strong><span>Color-coded heroes in teams with giant robots.</span></a>
   <a class="portal green" href="ultraman.html"><small>Tsuburaya · 1966</small><strong>Ultraman</strong><span>Giants of light from the M78 Nebula.</span></a>
 </div>
+<section class="about">
+<h2>About this wiki</h2>
+<p>Henshin Wiki is a student fan project that explains Japanese special-effects heroes to people who are new to them. Every Kamen Rider series has its own page covering the story, how the show was made, its legacy, and its heroes, with a focus on each series' transformation gimmick. Start with <a href="tokusatsu.html">Tokusatsu</a> for the basics, or jump straight to any series below.</p>
+</section>
+{featured_series()}
 <h2>Every Kamen Rider series</h2>
 {era_blocks}
 """
